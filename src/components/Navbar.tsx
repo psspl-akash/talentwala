@@ -53,7 +53,7 @@ export function Navbar() {
             </button>
             <button
               type="button"
-              className="cursor-pointer rounded-[5px] border border-[#111111] bg-[#111111] px-5 py-[6px] text-[14px] font-semibold text-white"
+              className="cursor-pointer rounded-[5px] border border-[#eb212d] bg-[#eb212d] px-5 py-[6px] text-[14px] font-semibold text-white"
             >
               Login
             </button>
@@ -103,7 +103,7 @@ export function Navbar() {
               </button>
               <button
                 type="button"
-                className="w-full cursor-pointer rounded-[5px] border border-[#111111] bg-[#111111] px-5 py-[6px] text-[14px] font-semibold text-white"
+                className="w-full cursor-pointer rounded-[5px] border border-[#eb212d] bg-[#eb212d] px-5 py-[6px] text-[14px] font-semibold text-white"
               >
                 Login
               </button>

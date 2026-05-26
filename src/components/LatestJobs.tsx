@@ -3,280 +3,257 @@
 import { useState } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import { MapPin, Briefcase, IndianRupee, Bookmark } from "lucide-react";
 
 const DEPARTMENTS = [
-  "All",
-  "Production",
-  "Design",
-  "Maintenance",
-  "Store / Inventory",
-  "Research & Development",
-  "Sales",
-  "Executive Management",
-  "Warehouse",
-  "Finance & Accounts",
-  "Marketing",
-  "Purchase",
-  "Engineering",
-  "Quality",
-  "Automation",
-  "Logistics & Fleet",
-  "Supply Chain",
-  "Human Resources",
-  "EHS",
-  "Tool Room",
-  "Calibration",
-  "EDP / IT",
-  "Admin",
+  "All", "Production", "Design", "Maintenance", "Store / Inventory",
+  "Research & Development", "Sales", "Executive Management", "Warehouse",
+  "Finance & Accounts", "Marketing", "Purchase", "Engineering", "Quality",
+  "Automation", "Logistics & Fleet", "Supply Chain", "Human Resources",
+  "EHS", "Tool Room", "Calibration", "EDP / IT", "Admin",
 ];
 
-interface Job {
-  id: string;
+// Pastel header colors cycling: purple, blue, peach, green
+const HEADER_COLORS = [
+  "rgb(244, 229, 255)",
+  "rgb(229, 244, 255)",
+  "rgb(255, 236, 229)",
+  "rgb(216, 246, 203)",
+];
+
+interface JobCard {
   title: string;
   company: string;
   logo: string;
-  location: string;
   experience: string;
   salary: string;
+  location: string;
   department: string;
-  postedAt: string;
-  vacancies: number;
-  isSponsored: boolean;
+  posted: string;
+  jobType: string;
+  sponsored?: boolean;
 }
 
-const jobs: Job[] = [
+const JOBS: JobCard[] = [
   {
-    id: "1",
-    title: "Production Manager",
-    company: "Acro Tech Centre Pvt Ltd",
-    logo: "/images/companies/acro-tech.png",
-    location: "Ahmedabad",
-    experience: "5-10 Years",
-    salary: "₹4-6 LPA",
+    title: "Engineer – Electrical Maintenance",
+    company: "Agile Machineries Pvt Ltd",
+    logo: "/images/companies/agile-machineries.jpg",
+    experience: "0–2 Years",
+    salary: "16,000 – 20,000 Per Month",
+    location: "Ahmedabad, Gujarat",
+    department: "Maintenance",
+    posted: "6 Days Ago",
+    jobType: "Full-time",
+    sponsored: true,
+  },
+  {
+    title: "Senior Technician – Maintenance",
+    company: "Clean Combustion Pvt Ltd.",
+    logo: "/images/companies/clean-combustion.png",
+    experience: "3–6 Years",
+    salary: "Best in Industry",
+    location: "Surat, Gujarat",
+    department: "Maintenance",
+    posted: "3 Days Ago",
+    jobType: "Full-time",
+  },
+  {
+    title: "Machine Operator",
+    company: "Metal Products",
+    logo: "/images/companies/metal-products.png",
+    experience: "1–3 Years",
+    salary: "10,000 – 15,000 Per Month",
+    location: "Mumbai, Maharashtra",
     department: "Production",
-    postedAt: "2 days ago",
-    vacancies: 2,
-    isSponsored: true,
+    posted: "1 Day Ago",
+    jobType: "Full-time",
   },
   {
-    id: "2",
-    title: "QA Engineer",
-    company: "Kanhai Foods Limited",
-    logo: "/images/companies/kanhai-foods.jpg",
-    location: "Surat",
-    experience: "2-5 Years",
-    salary: "₹3-5 LPA",
-    department: "Quality",
-    postedAt: "1 day ago",
-    vacancies: 3,
-    isSponsored: false,
+    title: "Engineer / Executive – Production",
+    company: "Parth Equipment Ltd.",
+    logo: "/images/companies/parth-equipment.png",
+    experience: "2–5 Years",
+    salary: "14,000 – 22,000 Per Month",
+    location: "Vadodara, Gujarat",
+    department: "Production",
+    posted: "4 Days Ago",
+    jobType: "Full-time",
   },
   {
-    id: "3",
-    title: "Maintenance Technician",
+    title: "Vice President – Sales",
     company: "Globe Star Engineers India Pvt Ltd",
     logo: "/images/companies/globe-star-engineers.jpg",
-    location: "Mumbai",
-    experience: "3-7 Years",
-    salary: "₹2-4 LPA",
-    department: "Maintenance",
-    postedAt: "3 days ago",
-    vacancies: 5,
-    isSponsored: false,
-  },
-  {
-    id: "4",
-    title: "Sales Executive",
-    company: "Multiplast Polymer Private Limited",
-    logo: "/images/companies/multiplast-polymer.jpg",
-    location: "Delhi",
-    experience: "1-3 Years",
-    salary: "₹2.5-4 LPA",
+    experience: "10+ Years",
+    salary: "12 L – 15 L Per Year",
+    location: "Delhi, India",
     department: "Sales",
-    postedAt: "Today",
-    vacancies: 4,
-    isSponsored: false,
+    posted: "2 Days Ago",
+    jobType: "Full-time",
+    sponsored: true,
   },
   {
-    id: "5",
-    title: "Purchase Officer",
-    company: "Heavy Metal & Tubes (India) Pvt. Ltd.",
-    logo: "/images/companies/heavy-metal-tubes.jpg",
-    location: "Pune",
-    experience: "2-4 Years",
-    salary: "₹3-5 LPA",
-    department: "Purchase",
-    postedAt: "5 days ago",
-    vacancies: 1,
-    isSponsored: false,
-  },
-  {
-    id: "6",
-    title: "HR Manager",
-    company: "Siskon Ventures Pvt. Ltd.",
-    logo: "/images/companies/siskon-ventures.jpg",
-    location: "Rajkot",
-    experience: "4-8 Years",
-    salary: "₹4-7 LPA",
-    department: "Human Resources",
-    postedAt: "1 week ago",
-    vacancies: 2,
-    isSponsored: true,
+    title: "Accounts Executive",
+    company: "NuGen Machineries Ltd",
+    logo: "/images/companies/nugen-machineries.png",
+    experience: "2–4 Years",
+    salary: "25,000 – 30,000 Per Month",
+    location: "Pune, Maharashtra",
+    department: "Finance & Accounts",
+    posted: "Today",
+    jobType: "Full-time",
   },
 ];
 
-function JobCard({ job }: { job: Job }) {
+function JobCardItem({ job, colorIndex }: { job: JobCard; colorIndex: number }) {
+  const headerBg = HEADER_COLORS[colorIndex % HEADER_COLORS.length];
+
   return (
     <div
-      className="bg-white rounded-xl p-5"
-      style={{
-        border: "1px solid #dddddd",
-        boxShadow: "rgba(38,50,145,0.08) 0px 4px 20px 0px",
-      }}
+      className="rounded-[10px] overflow-hidden flex flex-col"
+      style={{ border: "2px solid #dddddd", background: "#ffffff" }}
     >
-      {/* Top row */}
-      <div className="flex justify-between items-start mb-3">
-        <div className="flex gap-[10px] items-center">
-          <Image
-            src={job.logo}
-            alt={`${job.company} logo`}
-            width={40}
-            height={40}
-            className="object-contain rounded-lg bg-gray-100 shrink-0"
-          />
-          <div>
-            <p
-              className="leading-tight"
-              style={{ fontSize: "16px", fontWeight: 600, color: "#111111" }}
+      {/* Card Header */}
+      <div className="relative px-4 pt-3 pb-10" style={{ backgroundColor: headerBg }}>
+        <div className="flex items-center justify-between mb-1">
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              className="text-[#999999] hover:text-[#263291] transition-colors"
+              aria-label="Bookmark"
             >
-              {job.title}
-            </p>
-            <p
-              className="leading-tight mt-0.5"
-              style={{ fontSize: "13px", color: "#666666" }}
+              <Bookmark className="w-4 h-4" />
+            </button>
+            <span className="text-[12px] text-[#666666]">Posted {job.posted}</span>
+          </div>
+          <div className="flex items-center gap-1">
+            <span
+              className="text-[11px] font-medium px-2 py-[2px] rounded-full text-white"
+              style={{ backgroundColor: "#263291" }}
             >
-              {job.company}
-            </p>
+              {job.jobType}
+            </span>
+            <span
+              className="text-[11px] font-medium px-2 py-[2px] rounded-full text-white"
+              style={{ backgroundColor: "#263291" }}
+            >
+              Onsite
+            </span>
           </div>
         </div>
-        {job.isSponsored && (
-          <span
-            className="shrink-0 ml-2"
-            style={{
-              background:
-                "linear-gradient(90deg, #263291 0.01%, #eb212d 100.01%)",
-              color: "white",
-              fontSize: "10px",
-              padding: "2px 8px",
-              borderRadius: "10px",
-              whiteSpace: "nowrap",
+
+        {/* Company logo circle */}
+        <div
+          className="absolute bottom-0 left-4 translate-y-1/2 w-[56px] h-[56px] rounded-full bg-white flex items-center justify-center overflow-hidden"
+          style={{ border: "2px solid #dddddd", boxShadow: "0 2px 8px rgba(38,50,145,0.12)" }}
+        >
+          <Image
+            src={job.logo}
+            alt={job.company}
+            width={48}
+            height={48}
+            className="object-contain w-full h-full"
+            style={{ width: "auto", height: "auto" }}
+            onError={(e) => {
+              const t = e.currentTarget as HTMLImageElement;
+              t.style.display = "none";
+              const parent = t.parentElement;
+              if (parent) {
+                parent.innerHTML = `<span style="font-size:16px;font-weight:700;color:#263291">${job.company.charAt(0)}</span>`;
+              }
             }}
+          />
+        </div>
+      </div>
+
+      {/* Card Body */}
+      <div className="pt-8 px-4 pb-4 flex flex-col flex-1 gap-2">
+        <h3 className="text-[15px] font-semibold leading-tight" style={{ color: "#111111" }}>
+          {job.title}
+        </h3>
+        <p className="text-[13px]" style={{ color: "#666666" }}>
+          {job.company}
+        </p>
+
+        <div className="flex flex-col gap-[6px] mt-1">
+          <div className="flex items-center gap-2 text-[13px]" style={{ color: "#555555" }}>
+            <Briefcase className="w-3.5 h-3.5 flex-shrink-0 text-[#263291]" />
+            <span>{job.experience}</span>
+          </div>
+          <div className="flex items-center gap-2 text-[13px]" style={{ color: "#555555" }}>
+            <IndianRupee className="w-3.5 h-3.5 flex-shrink-0 text-[#263291]" />
+            <span>{job.salary}</span>
+          </div>
+          <div className="flex items-center gap-2 text-[13px]" style={{ color: "#555555" }}>
+            <MapPin className="w-3.5 h-3.5 flex-shrink-0 text-[#263291]" />
+            <span>{job.location}</span>
+          </div>
+        </div>
+
+        <div className="mt-auto pt-3">
+          <button
+            type="button"
+            className="w-full text-[13px] font-semibold py-2 rounded-[5px] border transition-colors hover:bg-[#263291] hover:text-white hover:border-[#263291]"
+            style={{ borderColor: "#dddddd", color: "#263291" }}
           >
-            Sponsored
-          </span>
-        )}
-      </div>
-
-      {/* Tags row */}
-      <div className="flex flex-wrap gap-2 mb-3">
-        {[job.location, job.experience, job.salary, job.department].map(
-          (tag) => (
-            <span
-              key={tag}
-              style={{
-                fontSize: "12px",
-                padding: "4px 10px",
-                borderRadius: "50px",
-                border: "1px solid #dddddd",
-                color: "#666666",
-                background: "#f5f5f5",
-              }}
-            >
-              {tag}
-            </span>
-          )
-        )}
-      </div>
-
-      {/* Footer row */}
-      <div className="flex justify-between items-center">
-        <span style={{ fontSize: "12px", color: "#999999" }}>
-          Posted {job.postedAt}
-        </span>
-        <span style={{ fontSize: "12px", color: "#666666", fontWeight: 500 }}>
-          {job.vacancies} {job.vacancies === 1 ? "Vacancy" : "Vacancies"}
-        </span>
+            Quick Apply
+          </button>
+        </div>
       </div>
     </div>
   );
 }
 
 export function LatestJobs() {
-  const [activeTab, setActiveTab] = useState("All");
+  const [selectedDept, setSelectedDept] = useState("All");
+
+  const displayed = selectedDept === "All"
+    ? JOBS
+    : JOBS.filter((j) => j.department === selectedDept);
+
+  const showJobs = displayed.length > 0 ? displayed : JOBS;
 
   return (
-    <section style={{ padding: "40px 0", background: "white" }}>
+    <section className="latest-jobs-section" style={{ padding: "40px 0" }}>
       <div className="max-w-[1260px] mx-auto px-3">
         {/* Header row */}
-        <div className="flex items-center justify-between mb-6">
-          <h2
-            style={{ fontSize: "36px", fontWeight: 400, color: "#111111" }}
-          >
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-5">
+          <h2 className="text-[36px] font-normal" style={{ color: "#111111" }}>
             Latest Jobs
           </h2>
-          <div className="flex items-center gap-2">
-            <span style={{ fontSize: "14px", color: "#666666" }}>
-              Popular Departments
-            </span>
-          </div>
+          <span className="text-[13px]" style={{ color: "#666666" }}>
+            Popular Departments
+          </span>
         </div>
 
         {/* Department tabs */}
         <div
-          className="flex flex-row gap-2"
-          style={{ overflowX: "auto", scrollbarWidth: "none" }}
+          className="flex flex-row gap-2 mb-6 pb-2"
+          style={{ overflowX: "auto", scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
-          {DEPARTMENTS.map((dept) => (
-            <button
-              key={dept}
-              onClick={() => setActiveTab(dept)}
-              className={cn(
-                "shrink-0 transition-colors",
-                activeTab === dept
-                  ? "text-white"
-                  : "bg-transparent hover:border-[#263291] hover:text-[#263291]"
-              )}
-              style={
-                activeTab === dept
-                  ? {
-                      background: "#263291",
-                      color: "white",
-                      borderRadius: "20px",
-                      padding: "6px 16px",
-                      fontSize: "13px",
-                      whiteSpace: "nowrap",
-                      border: "1px solid #263291",
-                    }
-                  : {
-                      background: "transparent",
-                      color: "#666666",
-                      border: "1px solid #dddddd",
-                      borderRadius: "20px",
-                      padding: "6px 16px",
-                      fontSize: "13px",
-                      whiteSpace: "nowrap",
-                    }
-              }
-            >
-              {dept}
-            </button>
-          ))}
+          {DEPARTMENTS.map((dept) => {
+            const isActive = selectedDept === dept;
+            return (
+              <button
+                key={dept}
+                onClick={() => setSelectedDept(dept)}
+                className={cn(
+                  "flex-shrink-0 text-[13px] px-4 py-[6px] rounded-[20px] whitespace-nowrap transition-colors",
+                  isActive
+                    ? "bg-[#263291] text-white border border-[#263291]"
+                    : "bg-transparent text-[#666666] border border-[#dddddd] hover:border-[#263291] hover:text-[#263291]"
+                )}
+              >
+                {dept}
+              </button>
+            );
+          })}
         </div>
 
         {/* Jobs grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
-          {jobs.map((job) => (
-            <JobCard key={job.id} job={job} />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {showJobs.map((job, idx) => (
+            <JobCardItem key={`${job.title}-${idx}`} job={job} colorIndex={idx} />
           ))}
         </div>
       </div>
