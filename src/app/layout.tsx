@@ -1,20 +1,56 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Bricolage_Grotesque } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
+  variable: "--font-bricolage",
+  display: "swap",
+  axes: ["opsz"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+export const viewport: Viewport = {
+  themeColor: "#263291",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
+};
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  metadataBase: new URL("https://talentwale.com"),
+  title: "India's #1 AI-Powered Job Site for Manufacturing Industries",
+  description:
+    "Find jobs in your city on Talentwale.com – India's 1st AI-powered job portal for manufacturing industries. Apply now for the latest vacancies and openings!",
+  openGraph: {
+    type: "website",
+    title: "India's #1 AI-Powered Job Site for Manufacturing Industries",
+    description:
+      "Find jobs in your city on Talentwale.com – India's 1st AI-powered job portal for manufacturing industries. Apply now for the latest vacancies and openings!",
+    url: "https://talentwale.com",
+    siteName: "Talentwale",
+    images: [
+      {
+        url: "/seo/default-og-image.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "India's #1 AI-Powered Job Site for Manufacturing Industries",
+    description:
+      "Find jobs in your city on Talentwale.com – India's 1st AI-powered job portal for manufacturing industries.",
+    site: "@Talentwale",
+    images: ["/seo/default-og-image.jpg"],
+  },
+  icons: {
+    icon: "/seo/favicon.ico",
+    apple: "/seo/apple-touch-icon.png",
+  },
+  robots: "index, follow",
 };
 
 export default function RootLayout({
@@ -23,10 +59,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${bricolage.variable} h-full`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
