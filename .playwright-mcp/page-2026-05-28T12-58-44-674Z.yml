@@ -1,0 +1,1056 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - button "Toggle navigation" [ref=e9] [cursor=pointer]:
+        - generic [ref=e10]: ☰
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - button "" [ref=e15] [cursor=pointer]:
+        - generic [ref=e16]: 
+      - heading "Top Jobs" [level=2] [ref=e19]
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "Filters (1)" [level=4] [ref=e23]:
+              - text: Filters
+              - generic [ref=e24]: (1)
+            - button "Clear all" [ref=e25] [cursor=pointer]
+          - generic [ref=e27]:
+            - generic [ref=e28]: Engineering
+            - button "Remove Engineering filter" [ref=e29] [cursor=pointer]:
+              - generic [ref=e30]: 
+          - separator
+        - generic [ref=e31]:
+          - heading "Industry Preference" [level=5] [ref=e32]
+          - textbox "Search industry" [ref=e33]
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - checkbox "All (200)" [ref=e36] [cursor=pointer]
+              - generic [ref=e37] [cursor=pointer]: All (200)
+            - generic [ref=e38]:
+              - checkbox "Engineering (97) " [checked] [ref=e39] [cursor=pointer]
+              - generic [ref=e40] [cursor=pointer]: Engineering (97) 
+            - generic [ref=e41]:
+              - checkbox "Plastic (32)" [ref=e42] [cursor=pointer]
+              - generic [ref=e43] [cursor=pointer]: Plastic (32)
+            - generic [ref=e44]:
+              - checkbox "Food Processing (23)" [ref=e45] [cursor=pointer]
+              - generic [ref=e46] [cursor=pointer]: Food Processing (23)
+            - generic [ref=e47]:
+              - checkbox "Other (22)" [ref=e48] [cursor=pointer]
+              - generic [ref=e49] [cursor=pointer]: Other (22)
+            - generic [ref=e50]:
+              - checkbox "Electronics (22)" [ref=e51] [cursor=pointer]
+              - generic [ref=e52] [cursor=pointer]: Electronics (22)
+            - generic [ref=e53]:
+              - checkbox "Metal (20)" [ref=e54] [cursor=pointer]
+              - generic [ref=e55] [cursor=pointer]: Metal (20)
+            - generic [ref=e56]:
+              - checkbox "Pharmaceutical (19)" [ref=e57] [cursor=pointer]
+              - generic [ref=e58] [cursor=pointer]: Pharmaceutical (19)
+            - generic [ref=e59]:
+              - checkbox "Chemicals (16)" [ref=e60] [cursor=pointer]
+              - generic [ref=e61] [cursor=pointer]: Chemicals (16)
+            - generic [ref=e62]:
+              - checkbox "Electricals (15)" [ref=e63] [cursor=pointer]
+              - generic [ref=e64] [cursor=pointer]: Electricals (15)
+            - generic [ref=e65]:
+              - checkbox "Textile (15)" [ref=e66] [cursor=pointer]
+              - generic [ref=e67] [cursor=pointer]: Textile (15)
+            - generic [ref=e68]:
+              - checkbox "Packaging (12)" [ref=e69] [cursor=pointer]
+              - generic [ref=e70] [cursor=pointer]: Packaging (12)
+            - generic [ref=e71]:
+              - checkbox "Renewable Energy (9)" [ref=e72] [cursor=pointer]
+              - generic [ref=e73] [cursor=pointer]: Renewable Energy (9)
+            - generic [ref=e74]:
+              - checkbox "Construction (7)" [ref=e75] [cursor=pointer]
+              - generic [ref=e76] [cursor=pointer]: Construction (7)
+            - generic [ref=e77]:
+              - checkbox "Automobile (6)" [ref=e78] [cursor=pointer]
+              - generic [ref=e79] [cursor=pointer]: Automobile (6)
+            - generic [ref=e80]:
+              - checkbox "Petroleum (6)" [ref=e81] [cursor=pointer]
+              - generic [ref=e82] [cursor=pointer]: Petroleum (6)
+            - generic [ref=e83]:
+              - checkbox "Cement (5)" [ref=e84] [cursor=pointer]
+              - generic [ref=e85] [cursor=pointer]: Cement (5)
+            - generic [ref=e86]:
+              - checkbox "Casting & Foundry (5)" [ref=e87] [cursor=pointer]
+              - generic [ref=e88] [cursor=pointer]: Casting & Foundry (5)
+            - generic [ref=e89]:
+              - checkbox "Glass (4)" [ref=e90] [cursor=pointer]
+              - generic [ref=e91] [cursor=pointer]: Glass (4)
+            - generic [ref=e92]:
+              - checkbox "Leather (4)" [ref=e93] [cursor=pointer]
+              - generic [ref=e94] [cursor=pointer]: Leather (4)
+            - generic [ref=e95]:
+              - checkbox "Furniture (3)" [ref=e96] [cursor=pointer]
+              - generic [ref=e97] [cursor=pointer]: Furniture (3)
+            - generic [ref=e98]:
+              - checkbox "Rubber (3)" [ref=e99] [cursor=pointer]
+              - generic [ref=e100] [cursor=pointer]: Rubber (3)
+            - generic [ref=e101]:
+              - checkbox "Paper (3)" [ref=e102] [cursor=pointer]
+              - generic [ref=e103] [cursor=pointer]: Paper (3)
+            - generic [ref=e104]:
+              - checkbox "Jewellery (3)" [ref=e105] [cursor=pointer]
+              - generic [ref=e106] [cursor=pointer]: Jewellery (3)
+            - generic [ref=e107]:
+              - checkbox "Ceramics (2)" [ref=e108] [cursor=pointer]
+              - generic [ref=e109] [cursor=pointer]: Ceramics (2)
+            - generic [ref=e110]:
+              - checkbox "Appliances (2)" [ref=e111] [cursor=pointer]
+              - generic [ref=e112] [cursor=pointer]: Appliances (2)
+            - generic [ref=e113]:
+              - checkbox "Mining (2)" [ref=e114] [cursor=pointer]
+              - generic [ref=e115] [cursor=pointer]: Mining (2)
+        - generic [ref=e116]:
+          - heading "Seniority Level" [level=5] [ref=e117]
+          - generic [ref=e118]:
+            - checkbox "All (97) " [checked] [ref=e119] [cursor=pointer]
+            - generic [ref=e120] [cursor=pointer]: All (97) 
+          - generic [ref=e121]:
+            - checkbox "Leadership Role (4)" [ref=e122] [cursor=pointer]
+            - generic [ref=e123] [cursor=pointer]: Leadership Role (4)
+          - generic [ref=e124]:
+            - checkbox "Management Role (12)" [ref=e125] [cursor=pointer]
+            - generic [ref=e126] [cursor=pointer]: Management Role (12)
+          - generic [ref=e127]:
+            - checkbox "Executive / Engineer Role (64)" [ref=e128] [cursor=pointer]
+            - generic [ref=e129] [cursor=pointer]: Executive / Engineer Role (64)
+          - generic [ref=e130]:
+            - checkbox "Operator / Technician Role (17)" [ref=e131] [cursor=pointer]
+            - generic [ref=e132] [cursor=pointer]: Operator / Technician Role (17)
+        - generic [ref=e133]:
+          - heading "Companies" [level=5] [ref=e134]
+          - textbox "Search company" [ref=e135]
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - checkbox "All (97) " [checked] [ref=e138] [cursor=pointer]
+              - generic [ref=e139] [cursor=pointer]: All (97) 
+            - generic [ref=e140]:
+              - checkbox "Siskon Ventures Pvt. Ltd. (7)" [ref=e141] [cursor=pointer]
+              - generic [ref=e142] [cursor=pointer]: Siskon Ventures Pvt. Ltd. (7)
+            - generic [ref=e143]:
+              - checkbox "Pipext International (4)" [ref=e144] [cursor=pointer]
+              - generic [ref=e145] [cursor=pointer]: Pipext International (4)
+            - generic [ref=e146]:
+              - checkbox "Yash Filters Private Limited (4)" [ref=e147] [cursor=pointer]
+              - generic [ref=e148] [cursor=pointer]: Yash Filters Private Limited (4)
+            - generic [ref=e149]:
+              - checkbox "Yantra design Pvt. Ltd. (4)" [ref=e150] [cursor=pointer]
+              - generic [ref=e151] [cursor=pointer]: Yantra design Pvt. Ltd. (4)
+            - generic [ref=e152]:
+              - checkbox "Felix Wmc Private Limited (4)" [ref=e153] [cursor=pointer]
+              - generic [ref=e154] [cursor=pointer]: Felix Wmc Private Limited (4)
+            - generic [ref=e155]:
+              - checkbox "SHRIKE INTERNATIONAL (3)" [ref=e156] [cursor=pointer]
+              - generic [ref=e157] [cursor=pointer]: SHRIKE INTERNATIONAL (3)
+            - generic [ref=e158]:
+              - checkbox "Parasmani Engineering (3)" [ref=e159] [cursor=pointer]
+              - generic [ref=e160] [cursor=pointer]: Parasmani Engineering (3)
+            - generic [ref=e161]:
+              - checkbox "KEC Bearings Pvt. Ltd. (2)" [ref=e162] [cursor=pointer]
+              - generic [ref=e163] [cursor=pointer]: KEC Bearings Pvt. Ltd. (2)
+            - generic [ref=e164]:
+              - checkbox "FLUID POWER ENGINEERS (2)" [ref=e165] [cursor=pointer]
+              - generic [ref=e166] [cursor=pointer]: FLUID POWER ENGINEERS (2)
+            - generic [ref=e167]:
+              - checkbox "Janatics Global Solutions Pvt Ltd (2)" [ref=e168] [cursor=pointer]
+              - generic [ref=e169] [cursor=pointer]: Janatics Global Solutions Pvt Ltd (2)
+            - generic [ref=e170]:
+              - checkbox "Aquascape Engineers Pvt Ltd. (2)" [ref=e171] [cursor=pointer]
+              - generic [ref=e172] [cursor=pointer]: Aquascape Engineers Pvt Ltd. (2)
+            - generic [ref=e173]:
+              - checkbox "Aqua Engineering (2)" [ref=e174] [cursor=pointer]
+              - generic [ref=e175] [cursor=pointer]: Aqua Engineering (2)
+            - generic [ref=e176]:
+              - checkbox "MTB Filter Pvt Ltd (2)" [ref=e177] [cursor=pointer]
+              - generic [ref=e178] [cursor=pointer]: MTB Filter Pvt Ltd (2)
+            - generic [ref=e179]:
+              - checkbox "Milestone Pneumatics (2)" [ref=e180] [cursor=pointer]
+              - generic [ref=e181] [cursor=pointer]: Milestone Pneumatics (2)
+            - generic [ref=e182]:
+              - checkbox "Ferromag Technologies Pvt. Ltd. (2)" [ref=e183] [cursor=pointer]
+              - generic [ref=e184] [cursor=pointer]: Ferromag Technologies Pvt. Ltd. (2)
+            - generic [ref=e185]:
+              - checkbox "KVS Drivesystems Pvt Ltd. (2)" [ref=e186] [cursor=pointer]
+              - generic [ref=e187] [cursor=pointer]: KVS Drivesystems Pvt Ltd. (2)
+            - generic [ref=e188]:
+              - checkbox "Kryfs (2)" [ref=e189] [cursor=pointer]
+              - generic [ref=e190] [cursor=pointer]: Kryfs (2)
+            - generic [ref=e191]:
+              - checkbox "Ktex Nonwovens Pvt Ltd (2)" [ref=e192] [cursor=pointer]
+              - generic [ref=e193] [cursor=pointer]: Ktex Nonwovens Pvt Ltd (2)
+            - generic [ref=e194]:
+              - checkbox "EIE Instruments Private Limited (2)" [ref=e195] [cursor=pointer]
+              - generic [ref=e196] [cursor=pointer]: EIE Instruments Private Limited (2)
+            - generic [ref=e197]:
+              - checkbox "Hexagon Product Development Pvt. Ltd. (2)" [ref=e198] [cursor=pointer]
+              - generic [ref=e199] [cursor=pointer]: Hexagon Product Development Pvt. Ltd. (2)
+            - generic [ref=e200]:
+              - checkbox "Nuvya Corporation (2)" [ref=e201] [cursor=pointer]
+              - generic [ref=e202] [cursor=pointer]: Nuvya Corporation (2)
+            - generic [ref=e203]:
+              - checkbox "Clean Combustion Pvt Ltd. (1)" [ref=e204] [cursor=pointer]
+              - generic [ref=e205] [cursor=pointer]: Clean Combustion Pvt Ltd. (1)
+            - generic [ref=e206]:
+              - checkbox "Akar Industries (1)" [ref=e207] [cursor=pointer]
+              - generic [ref=e208] [cursor=pointer]: Akar Industries (1)
+            - generic [ref=e209]:
+              - checkbox "Parth Equipment Ltd. (1)" [ref=e210] [cursor=pointer]
+              - generic [ref=e211] [cursor=pointer]: Parth Equipment Ltd. (1)
+            - generic [ref=e212]:
+              - checkbox "Bhagwati Engineering Works (1)" [ref=e213] [cursor=pointer]
+              - generic [ref=e214] [cursor=pointer]: Bhagwati Engineering Works (1)
+            - generic [ref=e215]:
+              - checkbox "Balaji Hydro Tech (1)" [ref=e216] [cursor=pointer]
+              - generic [ref=e217] [cursor=pointer]: Balaji Hydro Tech (1)
+            - generic [ref=e218]:
+              - checkbox "Kitten Enterprises Private Limited (1)" [ref=e219] [cursor=pointer]
+              - generic [ref=e220] [cursor=pointer]: Kitten Enterprises Private Limited (1)
+            - generic [ref=e221]:
+              - checkbox "H. K. Graphics (1)" [ref=e222] [cursor=pointer]
+              - generic [ref=e223] [cursor=pointer]: H. K. Graphics (1)
+            - generic [ref=e224]:
+              - checkbox "Precision Sintered Products (1)" [ref=e225] [cursor=pointer]
+              - generic [ref=e226] [cursor=pointer]: Precision Sintered Products (1)
+            - generic [ref=e227]:
+              - checkbox "Pavan Tractors (1)" [ref=e228] [cursor=pointer]
+              - generic [ref=e229] [cursor=pointer]: Pavan Tractors (1)
+            - generic [ref=e230]:
+              - checkbox "Shivshakti Metal (1)" [ref=e231] [cursor=pointer]
+              - generic [ref=e232] [cursor=pointer]: Shivshakti Metal (1)
+            - generic [ref=e233]:
+              - checkbox "Acro Tech Centre Pvt Ltd (1)" [ref=e234] [cursor=pointer]
+              - generic [ref=e235] [cursor=pointer]: Acro Tech Centre Pvt Ltd (1)
+            - generic [ref=e236]:
+              - checkbox "Bendtech Engineers (1)" [ref=e237] [cursor=pointer]
+              - generic [ref=e238] [cursor=pointer]: Bendtech Engineers (1)
+            - generic [ref=e239]:
+              - checkbox "Triangle Wirecut (1)" [ref=e240] [cursor=pointer]
+              - generic [ref=e241] [cursor=pointer]: Triangle Wirecut (1)
+            - generic [ref=e242]:
+              - checkbox "NuGen Machineries Ltd (1)" [ref=e243] [cursor=pointer]
+              - generic [ref=e244] [cursor=pointer]: NuGen Machineries Ltd (1)
+            - generic [ref=e245]:
+              - checkbox "Grace Renewable Energy Limited (1)" [ref=e246] [cursor=pointer]
+              - generic [ref=e247] [cursor=pointer]: Grace Renewable Energy Limited (1)
+            - generic [ref=e248]:
+              - checkbox "Toolmech Private Limited (1)" [ref=e249] [cursor=pointer]
+              - generic [ref=e250] [cursor=pointer]: Toolmech Private Limited (1)
+            - generic [ref=e251]:
+              - checkbox "Indian Engineering Company (1)" [ref=e252] [cursor=pointer]
+              - generic [ref=e253] [cursor=pointer]: Indian Engineering Company (1)
+            - generic [ref=e254]:
+              - checkbox "Conveline Systems Private Limited (1)" [ref=e255] [cursor=pointer]
+              - generic [ref=e256] [cursor=pointer]: Conveline Systems Private Limited (1)
+            - generic [ref=e257]:
+              - checkbox "Zeeta Electrical Engineering Pvt. Ltd. (1)" [ref=e258] [cursor=pointer]
+              - generic [ref=e259] [cursor=pointer]: Zeeta Electrical Engineering Pvt. Ltd. (1)
+            - generic [ref=e260]:
+              - checkbox "Globe Star Engineers India Pvt Ltd (1)" [ref=e261] [cursor=pointer]
+              - generic [ref=e262] [cursor=pointer]: Globe Star Engineers India Pvt Ltd (1)
+            - generic [ref=e263]:
+              - checkbox "Kanubhai & Sons (1)" [ref=e264] [cursor=pointer]
+              - generic [ref=e265] [cursor=pointer]: Kanubhai & Sons (1)
+            - generic [ref=e266]:
+              - checkbox "Unison Controls Pvt Ltd (1)" [ref=e267] [cursor=pointer]
+              - generic [ref=e268] [cursor=pointer]: Unison Controls Pvt Ltd (1)
+            - generic [ref=e269]:
+              - checkbox "Perfect Industrial Services (1)" [ref=e270] [cursor=pointer]
+              - generic [ref=e271] [cursor=pointer]: Perfect Industrial Services (1)
+            - generic [ref=e272]:
+              - checkbox "Bhoomi Agro Hitech PVt LTd (1)" [ref=e273] [cursor=pointer]
+              - generic [ref=e274] [cursor=pointer]: Bhoomi Agro Hitech PVt LTd (1)
+            - generic [ref=e275]:
+              - checkbox "Endeavour Instrument Private Limited (1)" [ref=e276] [cursor=pointer]
+              - generic [ref=e277] [cursor=pointer]: Endeavour Instrument Private Limited (1)
+            - generic [ref=e278]:
+              - checkbox "CE Industrial Services Pvt Ltd (1)" [ref=e279] [cursor=pointer]
+              - generic [ref=e280] [cursor=pointer]: CE Industrial Services Pvt Ltd (1)
+            - generic [ref=e281]:
+              - checkbox "Aahaan polycare Pvt Ltd (1)" [ref=e282] [cursor=pointer]
+              - generic [ref=e283] [cursor=pointer]: Aahaan polycare Pvt Ltd (1)
+            - generic [ref=e284]:
+              - checkbox "Anjaneya Enterprises (1)" [ref=e285] [cursor=pointer]
+              - generic [ref=e286] [cursor=pointer]: Anjaneya Enterprises (1)
+            - generic [ref=e287]:
+              - checkbox "J K Engitech Pvt. Ltd. (1)" [ref=e288] [cursor=pointer]
+              - generic [ref=e289] [cursor=pointer]: J K Engitech Pvt. Ltd. (1)
+            - generic [ref=e290]:
+              - checkbox "Masta Bearing Housing Pvt Ltd (1)" [ref=e291] [cursor=pointer]
+              - generic [ref=e292] [cursor=pointer]: Masta Bearing Housing Pvt Ltd (1)
+            - generic [ref=e293]:
+              - checkbox "Shekhat Rollform (1)" [ref=e294] [cursor=pointer]
+              - generic [ref=e295] [cursor=pointer]: Shekhat Rollform (1)
+            - generic [ref=e296]:
+              - checkbox "Candid Components LLP (1)" [ref=e297] [cursor=pointer]
+              - generic [ref=e298] [cursor=pointer]: Candid Components LLP (1)
+            - generic [ref=e299]:
+              - checkbox "Steel Equipment (1)" [ref=e300] [cursor=pointer]
+              - generic [ref=e301] [cursor=pointer]: Steel Equipment (1)
+            - generic [ref=e302]:
+              - checkbox "Venus Compressor Pvt Ltd (1)" [ref=e303] [cursor=pointer]
+              - generic [ref=e304] [cursor=pointer]: Venus Compressor Pvt Ltd (1)
+            - generic [ref=e305]:
+              - checkbox "Mayur Food Industries (1)" [ref=e306] [cursor=pointer]
+              - generic [ref=e307] [cursor=pointer]: Mayur Food Industries (1)
+            - generic [ref=e308]:
+              - checkbox "Meteoric Engineering (1)" [ref=e309] [cursor=pointer]
+              - generic [ref=e310] [cursor=pointer]: Meteoric Engineering (1)
+            - generic [ref=e311]:
+              - checkbox "Optopixel PVT LTD (1)" [ref=e312] [cursor=pointer]
+              - generic [ref=e313] [cursor=pointer]: Optopixel PVT LTD (1)
+            - generic [ref=e314]:
+              - checkbox "Floral Colours & Stationery Pvt. Ltd. (1)" [ref=e315] [cursor=pointer]
+              - generic [ref=e316] [cursor=pointer]: Floral Colours & Stationery Pvt. Ltd. (1)
+            - generic [ref=e317]:
+              - checkbox "Ganesh Industries (1)" [ref=e318] [cursor=pointer]
+              - generic [ref=e319] [cursor=pointer]: Ganesh Industries (1)
+            - generic [ref=e320]:
+              - checkbox "Shree Amba Extrusion (1)" [ref=e321] [cursor=pointer]
+              - generic [ref=e322] [cursor=pointer]: Shree Amba Extrusion (1)
+        - generic [ref=e323]:
+          - heading "Company type" [level=5] [ref=e324]
+          - generic [ref=e325]:
+            - checkbox "All (97) " [checked] [ref=e326] [cursor=pointer]
+            - generic [ref=e327] [cursor=pointer]: All (97) 
+          - generic [ref=e328]:
+            - checkbox "MNC (1)" [ref=e329] [cursor=pointer]
+            - generic [ref=e330] [cursor=pointer]: MNC (1)
+          - generic [ref=e331]:
+            - checkbox "Large Scale Industry (8)" [ref=e332] [cursor=pointer]
+            - generic [ref=e333] [cursor=pointer]: Large Scale Industry (8)
+          - generic [ref=e334]:
+            - checkbox "Medium Scale Industry (40)" [ref=e335] [cursor=pointer]
+            - generic [ref=e336] [cursor=pointer]: Medium Scale Industry (40)
+          - generic [ref=e337]:
+            - checkbox "Small Scale Industry (48)" [ref=e338] [cursor=pointer]
+            - generic [ref=e339] [cursor=pointer]: Small Scale Industry (48)
+        - generic [ref=e340]:
+          - heading "Location" [level=5] [ref=e341]
+          - textbox "Search location" [ref=e342]
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - checkbox "All (97) " [checked] [ref=e345] [cursor=pointer]
+              - generic [ref=e346] [cursor=pointer]: All (97) 
+            - generic [ref=e347]:
+              - checkbox "Ahmedabad (62)" [ref=e348] [cursor=pointer]
+              - generic [ref=e349] [cursor=pointer]: Ahmedabad (62)
+            - generic [ref=e350]:
+              - checkbox "Rajkot (11)" [ref=e351] [cursor=pointer]
+              - generic [ref=e352] [cursor=pointer]: Rajkot (11)
+            - generic [ref=e353]:
+              - checkbox "Surat (5)" [ref=e354] [cursor=pointer]
+              - generic [ref=e355] [cursor=pointer]: Surat (5)
+            - generic [ref=e356]:
+              - checkbox "Kachchh (3)" [ref=e357] [cursor=pointer]
+              - generic [ref=e358] [cursor=pointer]: Kachchh (3)
+            - generic [ref=e359]:
+              - checkbox "Mehsana (3)" [ref=e360] [cursor=pointer]
+              - generic [ref=e361] [cursor=pointer]: Mehsana (3)
+            - generic [ref=e362]:
+              - checkbox "Patan (2)" [ref=e363] [cursor=pointer]
+              - generic [ref=e364] [cursor=pointer]: Patan (2)
+            - generic [ref=e365]:
+              - checkbox "Pune (2)" [ref=e366] [cursor=pointer]
+              - generic [ref=e367] [cursor=pointer]: Pune (2)
+            - generic [ref=e368]:
+              - checkbox "Vadodara (2)" [ref=e369] [cursor=pointer]
+              - generic [ref=e370] [cursor=pointer]: Vadodara (2)
+            - generic [ref=e371]:
+              - checkbox "Daman (1)" [ref=e372] [cursor=pointer]
+              - generic [ref=e373] [cursor=pointer]: Daman (1)
+            - generic [ref=e374]:
+              - checkbox "Gautam Buddha Nagar (1)" [ref=e375] [cursor=pointer]
+              - generic [ref=e376] [cursor=pointer]: Gautam Buddha Nagar (1)
+            - generic [ref=e377]:
+              - checkbox "Jamnagar (1)" [ref=e378] [cursor=pointer]
+              - generic [ref=e379] [cursor=pointer]: Jamnagar (1)
+            - generic [ref=e380]:
+              - checkbox "Meerut (1)" [ref=e381] [cursor=pointer]
+              - generic [ref=e382] [cursor=pointer]: Meerut (1)
+            - generic [ref=e383]:
+              - checkbox "Raipur (1)" [ref=e384] [cursor=pointer]
+              - generic [ref=e385] [cursor=pointer]: Raipur (1)
+        - generic [ref=e386]:
+          - heading "Department" [level=5] [ref=e387]
+          - textbox "Search department" [ref=e388]
+          - generic [ref=e389]:
+            - generic [ref=e390]:
+              - checkbox "All (96) " [checked] [ref=e391] [cursor=pointer]
+              - generic [ref=e392] [cursor=pointer]: All (96) 
+            - generic [ref=e393]:
+              - checkbox "Sales (31)" [ref=e394] [cursor=pointer]
+              - generic [ref=e395] [cursor=pointer]: Sales (31)
+            - generic [ref=e396]:
+              - checkbox "Production (24)" [ref=e397] [cursor=pointer]
+              - generic [ref=e398] [cursor=pointer]: Production (24)
+            - generic [ref=e399]:
+              - checkbox "Design (7)" [ref=e400] [cursor=pointer]
+              - generic [ref=e401] [cursor=pointer]: Design (7)
+            - generic [ref=e402]:
+              - checkbox "Maintenance (6)" [ref=e403] [cursor=pointer]
+              - generic [ref=e404] [cursor=pointer]: Maintenance (6)
+            - generic [ref=e405]:
+              - checkbox "Purchase (5)" [ref=e406] [cursor=pointer]
+              - generic [ref=e407] [cursor=pointer]: Purchase (5)
+            - generic [ref=e408]:
+              - checkbox "Quality (5)" [ref=e409] [cursor=pointer]
+              - generic [ref=e410] [cursor=pointer]: Quality (5)
+            - generic [ref=e411]:
+              - checkbox "Finance & Accounts (4)" [ref=e412] [cursor=pointer]
+              - generic [ref=e413] [cursor=pointer]: Finance & Accounts (4)
+            - generic [ref=e414]:
+              - checkbox "Marketing (4)" [ref=e415] [cursor=pointer]
+              - generic [ref=e416] [cursor=pointer]: Marketing (4)
+            - generic [ref=e417]:
+              - checkbox "Engineering (3)" [ref=e418] [cursor=pointer]
+              - generic [ref=e419] [cursor=pointer]: Engineering (3)
+            - generic [ref=e420]:
+              - checkbox "Automation (3)" [ref=e421] [cursor=pointer]
+              - generic [ref=e422] [cursor=pointer]: Automation (3)
+            - generic [ref=e423]:
+              - checkbox "Human Resources (1)" [ref=e424] [cursor=pointer]
+              - generic [ref=e425] [cursor=pointer]: Human Resources (1)
+            - generic [ref=e426]:
+              - checkbox "Store / Inventory (1)" [ref=e427] [cursor=pointer]
+              - generic [ref=e428] [cursor=pointer]: Store / Inventory (1)
+            - generic [ref=e429]:
+              - checkbox "Supply Chain (1)" [ref=e430] [cursor=pointer]
+              - generic [ref=e431] [cursor=pointer]: Supply Chain (1)
+            - generic [ref=e432]:
+              - checkbox "Admin (1)" [ref=e433] [cursor=pointer]
+              - generic [ref=e434] [cursor=pointer]: Admin (1)
+        - generic [ref=e435]:
+          - heading "Posted Date" [level=5] [ref=e436]
+          - generic [ref=e437]:
+            - checkbox "Any Date " [checked] [ref=e438] [cursor=pointer]
+            - generic [ref=e439] [cursor=pointer]: Any Date 
+          - generic [ref=e440]:
+            - checkbox "Today" [ref=e441] [cursor=pointer]
+            - generic [ref=e442] [cursor=pointer]: Today
+          - generic [ref=e443]:
+            - checkbox "Last 2 Days" [ref=e444] [cursor=pointer]
+            - generic [ref=e445] [cursor=pointer]: Last 2 Days
+          - generic [ref=e446]:
+            - checkbox "Last 7 Days" [ref=e447] [cursor=pointer]
+            - generic [ref=e448] [cursor=pointer]: Last 7 Days
+        - generic [ref=e449]:
+          - heading "Employment Type" [level=5] [ref=e450]
+          - generic [ref=e451]:
+            - checkbox "Full-Time (97)" [ref=e452] [cursor=pointer]
+            - generic [ref=e453] [cursor=pointer]: Full-Time (97)
+        - generic [ref=e454]:
+          - heading "Work Type" [level=5] [ref=e455]
+          - generic [ref=e456]:
+            - checkbox "On-Site (95)" [ref=e457] [cursor=pointer]
+            - generic [ref=e458] [cursor=pointer]: On-Site (95)
+          - generic [ref=e459]:
+            - checkbox "Remote (2)" [ref=e460] [cursor=pointer]
+            - generic [ref=e461] [cursor=pointer]: Remote (2)
+        - generic [ref=e462]:
+          - heading "Gender Preference" [level=5] [ref=e463]
+          - generic [ref=e464]:
+            - checkbox "Any (97) " [checked] [ref=e465] [cursor=pointer]
+            - generic [ref=e466] [cursor=pointer]: Any (97) 
+          - generic [ref=e467]:
+            - checkbox "Male (31)" [ref=e468] [cursor=pointer]
+            - generic [ref=e469] [cursor=pointer]: Male (31)
+          - generic [ref=e470]:
+            - checkbox "Female (2)" [ref=e471] [cursor=pointer]
+            - generic [ref=e472] [cursor=pointer]: Female (2)
+        - generic [ref=e473]:
+          - heading "Annual Salary" [level=5] [ref=e474]
+          - generic [ref=e475]:
+            - checkbox "0 - 3 lakhs (69)" [ref=e476] [cursor=pointer]
+            - generic [ref=e477] [cursor=pointer]: 0 - 3 lakhs (69)
+          - generic [ref=e478]:
+            - checkbox "3 - 6 lakhs (55)" [ref=e479] [cursor=pointer]
+            - generic [ref=e480] [cursor=pointer]: 3 - 6 lakhs (55)
+          - generic [ref=e481]:
+            - checkbox "6 - 10 lakhs (6)" [ref=e482] [cursor=pointer]
+            - generic [ref=e483] [cursor=pointer]: 6 - 10 lakhs (6)
+          - generic [ref=e484]:
+            - checkbox "10 - 15 lakhs (4)" [ref=e485] [cursor=pointer]
+            - generic [ref=e486] [cursor=pointer]: 10 - 15 lakhs (4)
+          - generic [ref=e487]:
+            - checkbox "15 - 25 lakhs (1)" [ref=e488] [cursor=pointer]
+            - generic [ref=e489] [cursor=pointer]: 15 - 25 lakhs (1)
+        - generic [ref=e490]:
+          - heading "Experience" [level=5] [ref=e491]
+          - generic [ref=e492]:
+            - checkbox "0 - 2 Years (62)" [ref=e493] [cursor=pointer]
+            - generic [ref=e494] [cursor=pointer]: 0 - 2 Years (62)
+          - generic [ref=e495]:
+            - checkbox "3 - 5 Years (79)" [ref=e496] [cursor=pointer]
+            - generic [ref=e497] [cursor=pointer]: 3 - 5 Years (79)
+          - generic [ref=e498]:
+            - checkbox "6 - 10 Years (38)" [ref=e499] [cursor=pointer]
+            - generic [ref=e500] [cursor=pointer]: 6 - 10 Years (38)
+          - generic [ref=e501]:
+            - checkbox "10+ Years (13)" [ref=e502] [cursor=pointer]
+            - generic [ref=e503] [cursor=pointer]: 10+ Years (13)
+    - generic [ref=e505]:
+      - generic [ref=e506]:
+        - generic [ref=e507]: Found 97 Jobs / 493 Vacancies
+        - button "Sort by Oldest First" [ref=e508] [cursor=pointer]:
+          - text: Sort by
+          - generic "Oldest First" [ref=e509]: 
+      - generic [ref=e511]:
+        - generic [ref=e512]:
+          - generic [ref=e513]:
+            - generic [ref=e514]:
+              - button "" [ref=e515] [cursor=pointer]:
+                - generic [ref=e516]: 
+              - paragraph [ref=e518]: Posted a Week Ago
+            - generic [ref=e519]:
+              - generic [ref=e520]:
+                - generic [ref=e521]: Full-time
+                - generic [ref=e522]: Onsite
+              - img "Senior Engineer / Executive - Production" [ref=e524]
+            - img [ref=e526]
+          - generic [ref=e540]:
+            - link "Senior Engineer / Executive - Production" [ref=e541] [cursor=pointer]:
+              - /url: /job-details?jid=JPRO266BZYG
+            - paragraph [ref=e543]: Parasmani Engineering
+            - generic [ref=e545]:
+              - generic [ref=e547]:
+                - generic [ref=e548]: 
+                - generic [ref=e549]: 3-10 Years
+              - generic [ref=e551]:
+                - generic [ref=e552]: 
+                - generic [ref=e553]: 35,000 – 45,000 Per Month
+              - generic [ref=e555]:
+                - generic [ref=e556]: 
+                - generic [ref=e557]: Male
+              - generic [ref=e559]:
+                - generic [ref=e560]: 
+                - generic [ref=e561]: Viramgam, Gujarat, India
+              - generic [ref=e563]:
+                - generic [ref=e564]: 
+                - generic [ref=e565]: Key Responsibilities:Oversee and manage daily production operations at Parasmani Engineering's metal fabrication facility in Ahmedabad, Gujarat, ensuring strict adherence to production schedules and quality standards for diverse metal products.Implement, monitor, and optimize manufacturing processes, focusing on efficiency, cost reduction, and waste minimization within a dynamic industrial environment.Lead, train, and mentor a team of production technicians and operators, fostering a strong culture of safety, quality craftsmanship, and continuous improvement across the production floor.Conduct rigorous quality control checks on raw materials, in-process components, and finished metal goods, ensuring full compliance with engineering specifications and customer expectations.Collaborate proactively with maintenance and engineering teams to ensure optimal performance, preventive maintenance, and quick resolution of equipment issues for continuous production flow.Prepare comprehensive production reports, analyze key performance indicators (KPIs), and present actionable insights to senior management for strategic decision-making and process enhancement.Drive initiatives for process innovation and contribute to the development of new manufacturing techniques, strengthening Parasmani Engineering's position in the competitive metal industry.Essential Requirements:Bachelor's degree in Mechanical Engineering, Production Engineering, or a closely related field from an accredited institution.Minimum 3 years and maximum 10 years of experience required.Proven track record in a production leadership or executive role within the metal manufacturing, heavy engineering, or a similar industrial operations sector.Deep understanding of industrial machinery, metal fabrication processes (e.g., cutting, bending, welding, finishing), and safety protocols prevalent in the manufacturing environment.Proficiency in implementing quality management systems (e.g., ISO, Lean Manufacturing principles) and familiarity with ERP/MRP systems suitable for a company of Parasmani Engineering's size.Exceptional leadership, problem-solving, and communication skills, with the ability to manage a team effectively and drive operational excellence.
+            - generic [ref=e567]:
+              - button " Quick Apply" [ref=e568] [cursor=pointer]:
+                - generic [ref=e569]: 
+                - text: Quick Apply
+              - paragraph [ref=e570]: "Vacancy: 1"
+        - generic [ref=e571]:
+          - generic [ref=e572]:
+            - generic [ref=e573]:
+              - button "" [ref=e574] [cursor=pointer]:
+                - generic [ref=e575]: 
+              - paragraph [ref=e577]: Posted a Week Ago
+            - generic [ref=e578]:
+              - generic [ref=e579]:
+                - generic [ref=e580]: Full-time
+                - generic [ref=e581]: Onsite
+              - img "Senior Quality Engineer" [ref=e583]
+            - img [ref=e585]
+          - generic [ref=e599]:
+            - link "Senior Quality Engineer" [ref=e600] [cursor=pointer]:
+              - /url: /job-details?jid=JQUA261K517
+            - paragraph [ref=e602]: Parasmani Engineering
+            - generic [ref=e604]:
+              - generic [ref=e606]:
+                - generic [ref=e607]: 
+                - generic [ref=e608]: 3-10 Years
+              - generic [ref=e610]:
+                - generic [ref=e611]: 
+                - generic [ref=e612]: 40,000 – 50,000 Per Month
+              - generic [ref=e614]:
+                - generic [ref=e615]: 
+                - generic [ref=e616]: Male
+              - generic [ref=e618]:
+                - generic [ref=e619]: 
+                - generic [ref=e620]: Viramgam, Gujarat, India
+              - generic [ref=e622]:
+                - generic [ref=e623]: 
+                - generic [ref=e624]: Role OverviewWe are looking for a Senior QC Engineer with experience in structural steel fabrication to ensure quality control across all stages of production including cutting, fitting, welding, and painting.Key ResponsibilitiesPerform stage-wise inspection of fabrication (fit-up, welding, drilling, finishing)Conduct visual inspection of welds as per applicable standardsEnsure compliance with drawings, specifications, and tolerancesMaintain inspection reports and quality documentationCoordinate with production team to resolve quality issuesMonitor surface preparation and painting qualitySupport third-party/client inspections when requiredRequirements3–5 years experience in structural steel / PEB fabricationKnowledge of AWS D1.1 welding codeAbility to read and interpret fabrication drawingsFamiliarity with inspection tools and quality documentationUnderstanding of welding defects and corrective actionsDetail-oriented and disciplined work approach
+            - generic [ref=e626]:
+              - button " Quick Apply" [ref=e627] [cursor=pointer]:
+                - generic [ref=e628]: 
+                - text: Quick Apply
+              - paragraph [ref=e629]: "Vacancy: 1"
+        - generic [ref=e631]:
+          - heading "Find the Right Job for You" [level=3] [ref=e632]
+          - heading "Create your account and start connecting with top employers today." [level=3] [ref=e633]
+          - button "Create Account " [ref=e634] [cursor=pointer]:
+            - text: Create Account
+            - generic [ref=e635]: 
+        - generic [ref=e636]:
+          - generic [ref=e637]:
+            - generic [ref=e638]:
+              - button "" [ref=e639] [cursor=pointer]:
+                - generic [ref=e640]: 
+              - paragraph [ref=e642]: Posted a Week Ago
+            - generic [ref=e643]:
+              - generic [ref=e644]:
+                - generic [ref=e645]: Full-time
+                - generic [ref=e646]: Onsite
+              - img "HR Manager" [ref=e648]
+            - img [ref=e650]
+          - generic [ref=e664]:
+            - link "HR Manager" [ref=e665] [cursor=pointer]:
+              - /url: /job-details?jid=JHUM266EN2Q
+            - paragraph [ref=e667]: Acro Tech Centre Pvt Ltd
+            - generic [ref=e669]:
+              - generic [ref=e671]:
+                - generic [ref=e672]: 
+                - generic [ref=e673]: 3-7 Years
+              - generic [ref=e675]:
+                - generic [ref=e676]: 
+                - generic [ref=e677]: 20,000 – 30,000 Per Month
+              - generic [ref=e679]:
+                - generic [ref=e680]: 
+                - generic [ref=e681]: Odhav, Ahmedabad, Gujarat
+              - generic [ref=e683]:
+                - generic [ref=e684]: 
+                - generic [ref=e685]: Develop and implement HR strategies and initiatives aligned with company objectivesManage the recruitment and onboarding processOversee employee relations and resolve workplace conflictsMaintain HR policies and ensure legal complianceAdminister compensation, benefits, and payroll coordinationConduct performance management and employee evaluationsIdentify training and development needsMaintain employee records and HR databasesSupport diversity, equity, and inclusion initiativesHandle disciplinary procedures and employee grievancesPrepare HR reports and workforce analyticsEnsure workplace health, safety, and employee well-being
+            - generic [ref=e687]:
+              - button " Quick Apply" [ref=e688] [cursor=pointer]:
+                - generic [ref=e689]: 
+                - text: Quick Apply
+              - paragraph [ref=e690]: "Vacancy: 1"
+        - generic [ref=e691]:
+          - generic [ref=e692]:
+            - generic [ref=e693]:
+              - button "" [ref=e694] [cursor=pointer]:
+                - generic [ref=e695]: 
+              - paragraph [ref=e697]: Posted a Week Ago
+            - generic [ref=e698]:
+              - generic [ref=e699]:
+                - generic [ref=e700]: Full-time
+                - generic [ref=e701]: Onsite
+              - img "Senior Executive - Purchase" [ref=e703]
+            - img [ref=e705]
+          - generic [ref=e719]:
+            - link "Senior Executive - Purchase" [ref=e720] [cursor=pointer]:
+              - /url: /job-details?jid=JPUR2635SJ1
+            - paragraph [ref=e722]: Parasmani Engineering
+            - generic [ref=e724]:
+              - generic [ref=e726]:
+                - generic [ref=e727]: 
+                - generic [ref=e728]: 2-5 Years
+              - generic [ref=e730]:
+                - generic [ref=e731]: 
+                - generic [ref=e732]: 35,000 – 45,000 Per Month
+              - generic [ref=e734]:
+                - generic [ref=e735]: 
+                - generic [ref=e736]: Ahmedabad, Gujarat, India
+              - generic [ref=e738]:
+                - generic [ref=e739]: 
+                - generic [ref=e740]: Key Responsibilities:Oversee the complete procurement lifecycle for raw materials, industrial components, and MRO items critical to Parasmani Engineering's metal fabrication operations in Viramgam, Gujarat.Strategically source and evaluate suppliers, focusing on cost, quality, and delivery performance for specialized metal products and engineering parts.Negotiate contracts and terms with vendors, ensuring optimal pricing, lead times, and adherence to quality standards essential for our precision manufacturing processes.Collaborate cross-functionally with production, quality assurance, and engineering teams to accurately forecast material needs and maintain optimal inventory levels, minimizing operational disruptions.Implement and continuously refine procurement policies and procedures to enhance efficiency and compliance within a dynamic, mid-sized company environment (21-50 employees).Drive initiatives for cost reduction and value engineering, contributing directly to Parasmani Engineering's profitability while upholding product integrity.Essential Requirements:Minimum 2 years and maximum 5 years of experience required in a purchase or procurement role.Demonstrated experience in strategic sourcing and vendor management, specifically within the metal manufacturing, heavy engineering, or industrial components sector.Proven negotiation skills with a track record of securing favorable terms and managing supplier relationships effectively for industrial-grade materials.Solid understanding of supply chain management principles, inventory control, and quality systems relevant to a manufacturing environment.Proficiency with ERP/MRP systems (e.g., SAP, Oracle, Tally ERP) for managing purchase orders, inventory, and supplier data.Strong analytical abilities, excellent communication skills, and the capacity to work effectively both independently and as part of a small, dedicated team.
+            - generic [ref=e742]:
+              - button " Quick Apply" [ref=e743] [cursor=pointer]:
+                - generic [ref=e744]: 
+                - text: Quick Apply
+              - paragraph [ref=e745]: "Vacancy: 1"
+        - generic [ref=e747]:
+          - heading "Find the Right Job for You" [level=3] [ref=e748]
+          - heading "Create your account and start connecting with top employers today." [level=3] [ref=e749]
+          - button "Create Account " [ref=e750] [cursor=pointer]:
+            - text: Create Account
+            - generic [ref=e751]: 
+        - generic [ref=e752]:
+          - generic [ref=e753]:
+            - generic [ref=e754]:
+              - button "" [ref=e755] [cursor=pointer]:
+                - generic [ref=e756]: 
+              - paragraph [ref=e758]: Posted a Week Ago
+            - generic [ref=e759]:
+              - generic [ref=e760]:
+                - generic [ref=e761]: Full-time
+                - generic [ref=e762]: Onsite
+              - img "Engineer / Executive - Production" [ref=e764]
+            - img [ref=e766]
+          - generic [ref=e780]:
+            - link "Engineer / Executive - Production" [ref=e781] [cursor=pointer]:
+              - /url: /job-details?jid=JPRO263W4CS
+            - paragraph [ref=e783]: Parth Equipment Ltd.
+            - generic [ref=e785]:
+              - generic [ref=e787]:
+                - generic [ref=e788]: 
+                - generic [ref=e789]: 0-3 Years
+              - generic [ref=e791]:
+                - generic [ref=e792]: 
+                - generic [ref=e793]: 14,000 – 22,000 Per Month
+              - generic [ref=e795]:
+                - generic [ref=e796]: 
+                - generic [ref=e797]: Vatva GIDC, Ahmedabad, Gujarat
+              - generic [ref=e799]:
+                - generic [ref=e800]: 
+                - generic [ref=e801]: . Develop and manage vendors for mechanical components, fabrication work, machining parts, electrical items, and engineering materials.• Identify new suppliers for cost-effective and quality procurement.• Conduct vendor evaluation based on quality, delivery, capacity, pricing, and service performance.• Coordinate with design, production, purchase, QC, and stores departments for vendor requirements.• Ensure timely development of vendors for machine manufacturing and project requirements.• Visit vendor facilities for technical discussion, process evaluation, and capability assessment.• Follow up with vendors for material delivery, pending orders, and production status.• Negotiate rates, lead time, payment terms, and commercial conditions with suppliers.• Monitor vendor quality performance and coordinate corrective actions for rejection issues.• Develop alternate vendors to reduce dependency and improve supply chain efficiency.• Maintain records of approved vendors, quotations, comparisons, and performance reports.• Support cost reduction and continuous improvement activities through vendor development.• Coordinate with QC team for inspection and vendor quality improvement activities.• Maintain strong professional relationships with vendors and suppliers.
+            - generic [ref=e803]:
+              - button " Quick Apply" [ref=e804] [cursor=pointer]:
+                - generic [ref=e805]: 
+                - text: Quick Apply
+              - paragraph [ref=e806]: "Vacancies: 3"
+        - generic [ref=e807]:
+          - generic [ref=e808]:
+            - generic [ref=e809]:
+              - button "" [ref=e810] [cursor=pointer]:
+                - generic [ref=e811]: 
+              - paragraph [ref=e813]: Posted a Week Ago
+            - generic [ref=e814]:
+              - generic [ref=e815]:
+                - generic [ref=e816]: Full-time
+                - generic [ref=e817]: Onsite
+              - img "Engineer - Mechanical Maintenance" [ref=e819]
+            - img [ref=e821]
+          - generic [ref=e835]:
+            - link "Engineer - Mechanical Maintenance" [ref=e836] [cursor=pointer]:
+              - /url: /job-details?jid=JMAI266J3K7
+            - paragraph [ref=e838]: Floral Colours & Stationery Pvt. Ltd.
+            - generic [ref=e840]:
+              - generic [ref=e842]:
+                - generic [ref=e843]: 
+                - generic [ref=e844]: 2+ Years
+              - generic [ref=e846]:
+                - generic [ref=e847]: 
+                - generic [ref=e848]: 35,000 – 45,000 Per Month
+              - generic [ref=e850]:
+                - generic [ref=e851]: 
+                - generic [ref=e852]: Male
+              - generic [ref=e854]:
+                - generic [ref=e855]: 
+                - generic [ref=e856]: Daman, Dadra and Nagar Haveli and Daman and Diu, India
+              - generic [ref=e858]:
+                - generic [ref=e859]: 
+                - generic [ref=e860]: Key Responsibilities:Lead and execute comprehensive preventative and corrective maintenance programs for all machinesSpecialise in the inspection, diagnosis, troubleshooting, and repair of critical Plastic Machinery, Extrusion Machinery, and associated Die & Moulds, optimising their performance and longevity.Implement robust maintenance strategies to enhance the reliability of production assets, contributing to the efficiency of our 11-20 employee strong team in a fast-paced industrial setting.Maintain detailed maintenance records, manage spare parts inventory for key plastic manufacturing equipment, and contribute to continuous improvement initiatives within the Maintenance department.Adhere strictly to all safety protocols and quality standards, ensuring a safe working environment and compliance with industrial regulations applicable to our operations in Dadra and Nagar Haveli and Daman and Diu.Essential Requirements:Minimum 2 years of experience required.A Diploma or Bachelor’s degree in Mechanical Engineering or a related technical field, demonstrating a strong foundation in engineering principles applicable to industrial operations.Proven hands-on experience in the maintenance and repair of Plastic Machinery, Extrusion Machinery, and Die & Moulds, preferably gained within a high-volume manufacturing setting in the plastic industry.Exceptional diagnostic and problem-solving skills for complex mechanical, hydraulic, and pneumatic systems common in the plastic manufacturing environment.Ability to interpret technical manuals, schematics, and engineering drawings effectively for precision maintenance tasks.Proactive approach to identifying potential equipment failures and implementing corrective actions to mitigate downtime.Commitment to maintaining high safety standards and an understanding of industrial safety practices relevant to a small but dynamic manufacturing company like Floral Colours & Stationery Pvt. Ltd. in Daman, India.
+            - generic [ref=e862]:
+              - button " Quick Apply" [ref=e863] [cursor=pointer]:
+                - generic [ref=e864]: 
+                - text: Quick Apply
+              - paragraph [ref=e865]: "Vacancy: 1"
+        - generic [ref=e867]:
+          - heading "Find the Right Job for You" [level=3] [ref=e868]
+          - heading "Create your account and start connecting with top employers today." [level=3] [ref=e869]
+          - button "Create Account " [ref=e870] [cursor=pointer]:
+            - text: Create Account
+            - generic [ref=e871]: 
+        - generic [ref=e872]:
+          - generic [ref=e873]:
+            - generic [ref=e874]:
+              - button "" [ref=e875] [cursor=pointer]:
+                - generic [ref=e876]: 
+              - paragraph [ref=e878]: Posted a Week Ago
+            - generic [ref=e879]:
+              - generic [ref=e880]:
+                - generic [ref=e881]: Full-time
+                - generic [ref=e882]: Onsite
+              - img "Sales Executive" [ref=e884]
+            - img [ref=e886]
+          - generic [ref=e900]:
+            - link "Sales Executive" [ref=e901] [cursor=pointer]:
+              - /url: /job-details?jid=JMAR2674XHE
+            - paragraph [ref=e903]: H. K. Graphics
+            - generic [ref=e905]:
+              - generic [ref=e907]:
+                - generic [ref=e908]: 
+                - generic [ref=e909]: 4-8 Years
+              - generic [ref=e911]:
+                - generic [ref=e912]: 
+                - generic [ref=e913]: 5,000 – 10,000 Per Month
+              - generic [ref=e915]:
+                - generic [ref=e916]: 
+                - generic [ref=e917]: Odhav, Ahmedabad, Gujarat
+              - generic [ref=e919]:
+                - generic [ref=e920]: 
+                - generic [ref=e921]: TELE CALLING AND MARKETING
+            - generic [ref=e923]:
+              - button " Quick Apply" [ref=e924] [cursor=pointer]:
+                - generic [ref=e925]: 
+                - text: Quick Apply
+              - paragraph [ref=e926]: "Vacancy: 1"
+        - generic [ref=e927]:
+          - generic [ref=e928]:
+            - generic [ref=e929]:
+              - button "" [ref=e930] [cursor=pointer]:
+                - generic [ref=e931]: 
+              - paragraph [ref=e933]: Posted a Week Ago
+            - generic [ref=e934]:
+              - generic [ref=e935]:
+                - generic [ref=e936]: Full-time
+                - generic [ref=e937]: Onsite
+              - img "QA Engineer" [ref=e939]
+            - img [ref=e941]
+          - generic [ref=e955]:
+            - link "QA Engineer" [ref=e956] [cursor=pointer]:
+              - /url: /job-details?jid=JQUA2640HR7
+            - paragraph [ref=e958]: Hexagon Product Development Pvt. Ltd.
+            - generic [ref=e960]:
+              - generic [ref=e962]:
+                - generic [ref=e963]: 
+                - generic [ref=e964]: 2-4 Years
+              - generic [ref=e966]:
+                - generic [ref=e967]: 
+                - generic [ref=e968]: 25,000 – 30,000 Per Month
+              - generic [ref=e970]:
+                - generic [ref=e971]: 
+                - generic [ref=e972]: Male
+              - generic [ref=e974]:
+                - generic [ref=e975]: 
+                - generic [ref=e976]: Vatva GIDC, Ahmedabad, Gujarat
+              - generic [ref=e978]:
+                - generic [ref=e979]: 
+                - generic [ref=e980]: As a QA Engineer, you will be part of the QA team. Your primary focus will be on ensuring good Quality of our machine parts as per drawing and aesthetic requirement, preparing QA Plan and IR, Coordinate with vendor and design for deviation review, Supervising fitter / helper for Assembly / Sub Assembly of machine if required, follow up with vendor for rework / rejection replacement, Doing QC in ERP etc.
+            - generic [ref=e982]:
+              - button " Quick Apply" [ref=e983] [cursor=pointer]:
+                - generic [ref=e984]: 
+                - text: Quick Apply
+              - paragraph [ref=e985]: "Vacancy: 1"
+        - generic [ref=e987]:
+          - heading "Find the Right Job for You" [level=3] [ref=e988]
+          - heading "Create your account and start connecting with top employers today." [level=3] [ref=e989]
+          - button "Create Account " [ref=e990] [cursor=pointer]:
+            - text: Create Account
+            - generic [ref=e991]: 
+        - generic [ref=e992]:
+          - generic [ref=e993]:
+            - generic [ref=e994]:
+              - button "" [ref=e995] [cursor=pointer]:
+                - generic [ref=e996]: 
+              - paragraph [ref=e998]: Posted a Week Ago
+            - generic [ref=e999]:
+              - generic [ref=e1000]:
+                - generic [ref=e1001]: Full-time
+                - generic [ref=e1002]: Onsite
+              - img "Design Engineer" [ref=e1004]
+            - img [ref=e1006]
+          - generic [ref=e1020]:
+            - link "Design Engineer" [ref=e1021] [cursor=pointer]:
+              - /url: /job-details?jid=JDES26617WR
+            - paragraph [ref=e1023]: J K Engitech Pvt. Ltd.
+            - generic [ref=e1025]:
+              - generic [ref=e1027]:
+                - generic [ref=e1028]: 
+                - generic [ref=e1029]: 5-12 Years
+              - generic [ref=e1031]:
+                - generic [ref=e1032]: 
+                - generic [ref=e1033]: 40,000 – 1.5 L Per Month
+              - generic [ref=e1035]:
+                - generic [ref=e1036]: 
+                - generic [ref=e1037]: Male
+              - generic [ref=e1039]:
+                - generic [ref=e1040]: 
+                - generic [ref=e1041]: Chadasana, Gujarat, India
+              - generic [ref=e1043]:
+                - generic [ref=e1044]: 
+                - generic [ref=e1045]: Job DescriptionWe are looking for an experienced Design Engineer with strong expertise in SolidWorks for designing and developing mechanical components and assemblies. The candidate should have experience in product design, manufacturing drawings, and coordination with production teams.Key ResponsibilitiesCreate 3D models and assemblies using SolidWorks.Prepare manufacturing and fabrication drawings.Develop product concepts and detailed designs.Coordinate with production and quality teams.Ensure design accuracy and manufacturability.Modify existing designs as per project requirements.Maintain proper design documentation.Required SkillsStrong command of SolidWorks software.Knowledge of mechanical design and fabrication processes.Ability to read and prepare engineering drawings.Good analytical and problem-solving skills.Experience in sheet metal and assembly design preferred.
+            - generic [ref=e1047]:
+              - button " Quick Apply" [ref=e1048] [cursor=pointer]:
+                - generic [ref=e1049]: 
+                - text: Quick Apply
+              - paragraph [ref=e1050]: "Vacancies: 3"
+        - generic [ref=e1051]:
+          - generic [ref=e1052]:
+            - generic [ref=e1053]:
+              - button "" [ref=e1054] [cursor=pointer]:
+                - generic [ref=e1055]: 
+              - paragraph [ref=e1057]: Posted a Week Ago
+            - generic [ref=e1058]:
+              - generic [ref=e1059]:
+                - generic [ref=e1060]: Full-time
+                - generic [ref=e1061]: Onsite
+              - img "Senior Technician – Maintenance" [ref=e1063]
+            - img [ref=e1065]
+          - generic [ref=e1079]:
+            - link "Senior Technician – Maintenance" [ref=e1080] [cursor=pointer]:
+              - /url: /job-details?jid=JMAI262V8FK
+            - paragraph [ref=e1082]: Clean Combustion Pvt Ltd.
+            - generic [ref=e1084]:
+              - generic [ref=e1086]:
+                - generic [ref=e1087]: 
+                - generic [ref=e1088]: 4-7 Years
+              - generic [ref=e1090]:
+                - generic [ref=e1091]: 
+                - generic [ref=e1092]: Best in industry
+              - generic [ref=e1094]:
+                - generic [ref=e1095]: 
+                - generic [ref=e1096]: Vatva GIDC, Ahmedabad, Gujarat
+              - generic [ref=e1098]:
+                - generic [ref=e1099]: 
+                - generic [ref=e1100]: Key Responsibilities:Perform scheduled preventative maintenance and crucial corrective repairs on industrial machinery and heavy & light engineering equipment within Clean Combustion Pvt Ltd.'s manufacturing facility in Ahmedabad, Gujarat.Diagnose complex mechanical, electrical, and hydraulic faults across diverse production lines, ensuring minimal downtime in our fast-paced engineering environment.Execute installations, calibrations, and commissioning of new equipment, optimizing performance and adhering to stringent industrial standards.Contribute to continuous improvement initiatives, recommending enhancements for machinery reliability and operational efficiency relevant to our specialized combustion engineering products.Maintain accurate records of all maintenance activities, inventory of spare parts, and generate comprehensive reports for management.Adhere strictly to all safety regulations and company policies, fostering a secure working environment for a team of 21-50 employees.Essential Requirements:Minimum 4 years and maximum 7 years of experience required.ITI / Diploma in Mechanical, Electrical, or Mechatronics Engineering from a recognized institution.Proven technical expertise in the maintenance, troubleshooting, and repair of industrial machinery and heavy & light engineering equipment, specifically within a manufacturing or industrial setup.Strong understanding of electrical control systems, PLCs (e.g., Siemens, Allen-Bradley), pneumatic, and hydraulic systems relevant to high-temperature or combustion-related processes.Demonstrated ability to read and interpret technical manuals, schematics, and engineering drawings with precision.Excellent problem-solving skills, a proactive approach to maintenance challenges, and the capability to work independently or as part of a smaller, dedicated team at our Ahmedabad site.Proficiency in diagnosing issues with pumps, motors, gearboxes, blowers, and burner components often found in combustion engineering applications.
+            - generic [ref=e1102]:
+              - button " Quick Apply" [ref=e1103] [cursor=pointer]:
+                - generic [ref=e1104]: 
+                - text: Quick Apply
+              - paragraph [ref=e1105]: "Vacancy: 1"
+        - generic [ref=e1107]:
+          - heading "Find the Right Job for You" [level=3] [ref=e1108]
+          - heading "Create your account and start connecting with top employers today." [level=3] [ref=e1109]
+          - button "Create Account " [ref=e1110] [cursor=pointer]:
+            - text: Create Account
+            - generic [ref=e1111]: 
+      - list [ref=e1113]:
+        - listitem [ref=e1114]:
+          - generic:
+            - generic: ‹
+            - generic: Previous
+        - listitem [ref=e1115]:
+          - generic [ref=e1116]:
+            - text: "1"
+            - generic [ref=e1117]: (current)
+        - listitem [ref=e1118]:
+          - button "2" [ref=e1119] [cursor=pointer]
+        - listitem [ref=e1120]:
+          - button "3" [ref=e1121] [cursor=pointer]
+        - listitem [ref=e1122]:
+          - button "4" [ref=e1123] [cursor=pointer]
+        - listitem [ref=e1124]:
+          - button "5" [ref=e1125] [cursor=pointer]
+        - listitem [ref=e1126]:
+          - generic:
+            - generic: …
+            - generic: More
+        - listitem [ref=e1127]:
+          - button "10" [ref=e1128] [cursor=pointer]
+        - listitem [ref=e1129]:
+          - button "Next" [ref=e1130] [cursor=pointer]:
+            - generic [ref=e1131]: ›
+            - generic [ref=e1132]: Next
+  - contentinfo [ref=e1133]:
+    - generic [ref=e1134]:
+      - generic [ref=e1135]:
+        - generic [ref=e1136]:
+          - heading "Jobs by Industries" [level=3] [ref=e1137]
+          - list [ref=e1139]:
+            - listitem [ref=e1140]:
+              - link "Engineering" [ref=e1141] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1142]:
+              - link "Metal" [ref=e1143] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1144]:
+              - link "Textile" [ref=e1145] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1146]:
+              - link "Plastic" [ref=e1147] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1148]:
+              - link "Food Processing" [ref=e1149] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1150]:
+              - link "Chemicals" [ref=e1151] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1152]:
+              - link "Electronics" [ref=e1153] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1154]:
+              - link "Pharmaceutical" [ref=e1155] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1156]:
+              - link "Packaging" [ref=e1157] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1158]:
+              - link "Electricals" [ref=e1159] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1160]:
+              - link "Casting & Foundry" [ref=e1161] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1162]:
+              - link "Cement" [ref=e1163] [cursor=pointer]:
+                - /url: javascript:void(0)
+        - generic [ref=e1164]:
+          - heading "Jobs by Locations" [level=3] [ref=e1165]
+          - list [ref=e1167]:
+            - listitem [ref=e1168]:
+              - link "Jobs in Ahmedabad" [ref=e1169] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1170]:
+              - link "Jobs in Dahod" [ref=e1171] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1172]:
+              - link "Jobs in Gandhinagar" [ref=e1173] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1174]:
+              - link "Jobs in Mumbai City" [ref=e1175] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1176]:
+              - link "Jobs in New Delhi" [ref=e1177] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1178]:
+              - link "Jobs in Raipur" [ref=e1179] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1180]:
+              - link "Jobs in Rajkot" [ref=e1181] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1182]:
+              - link "Jobs in Surat" [ref=e1183] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1184]:
+              - link "Jobs in Thane" [ref=e1185] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1186]:
+              - link "Jobs in Udaipur" [ref=e1187] [cursor=pointer]:
+                - /url: javascript:void(0)
+      - generic [ref=e1188]:
+        - generic [ref=e1189]:
+          - link "footer-logo" [ref=e1190] [cursor=pointer]:
+            - /url: /
+            - img "footer-logo" [ref=e1191]
+          - paragraph [ref=e1192]: Welcome to India’s first artificial intelligence-powered job platform designed exclusively for the manufacturing and industrial sectors.
+          - list [ref=e1193]:
+            - listitem [ref=e1194]:
+              - link [ref=e1195] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/talentwale/
+            - listitem [ref=e1196]:
+              - link [ref=e1197] [cursor=pointer]:
+                - /url: https://www.instagram.com/talentwale.official/
+            - listitem [ref=e1198]:
+              - link [ref=e1199] [cursor=pointer]:
+                - /url: https://www.facebook.com/talentwale.official
+            - listitem [ref=e1200]:
+              - link [ref=e1201] [cursor=pointer]:
+                - /url: https://www.youtube.com/@TalentwaleOfficial
+        - generic [ref=e1202]:
+          - heading "Useful Links" [level=3] [ref=e1203]
+          - list [ref=e1204]:
+            - listitem [ref=e1205]:
+              - link "About us" [ref=e1206] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e1207]:
+              - link "Terms & Conditions" [ref=e1208] [cursor=pointer]:
+                - /url: /terms-and-conditions
+            - listitem [ref=e1209]:
+              - link "Privacy Policy" [ref=e1210] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e1211]:
+              - link "Contact us" [ref=e1212] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=e1213]:
+              - link "For Agencies " [ref=e1214] [cursor=pointer]:
+                - /url: /agency-login
+                - text: For Agencies
+                - generic [ref=e1215]: 
+        - generic [ref=e1216]:
+          - generic [ref=e1217]:
+            - 'heading "For Employers : Hire on the go" [level=4] [ref=e1218]'
+            - paragraph [ref=e1219]: Get real time updates on our App
+            - generic [ref=e1220]:
+              - link "Get it on Google Play" [ref=e1221] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.employer.employer
+                - img "Get it on Google Play" [ref=e1222]
+              - link "Download on the App Store" [ref=e1223] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/talentwale-employer/id6757378998
+                - img "Download on the App Store" [ref=e1224]
+          - generic [ref=e1226]:
+            - 'heading "For Candidates : Apply on the go" [level=4] [ref=e1227]'
+            - paragraph [ref=e1228]: Get real time updates on our App
+            - generic [ref=e1229]:
+              - link "Get it on Google Play" [ref=e1230] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.jobseeker
+                - img "Get it on Google Play" [ref=e1231]
+              - link "Download on the App Store" [ref=e1232] [cursor=pointer]:
+                - /url: https://apps.apple.com/in/app/talentwale-jobseeker/id6752120066
+                - img "Download on the App Store" [ref=e1233]
+      - paragraph [ref=e1235]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - link "Open helpline" [ref=e1236] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e1238]: Helpline

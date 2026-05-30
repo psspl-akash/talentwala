@@ -1,0 +1,292 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - button "Toggle navigation" [ref=e9] [cursor=pointer]:
+        - generic [ref=e10]: ☰
+  - main [ref=e11]:
+    - generic [ref=e16]:
+      - 'heading "India’s #1 AI-Powered Job Platform for Manufacturing Sector." [level=1] [ref=e17]'
+      - generic [ref=e18]:
+        - heading "In which industry you are looking for job?" [level=3] [ref=e19]
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - checkbox "Engineering" [ref=e22] [cursor=pointer]
+            - generic [ref=e23] [cursor=pointer]: Engineering
+          - generic [ref=e24]:
+            - checkbox "Metal" [ref=e25] [cursor=pointer]
+            - generic [ref=e26] [cursor=pointer]: Metal
+          - generic [ref=e27]:
+            - checkbox "Textile" [ref=e28] [cursor=pointer]
+            - generic [ref=e29] [cursor=pointer]: Textile
+          - generic [ref=e30]:
+            - checkbox "Plastic" [ref=e31] [cursor=pointer]
+            - generic [ref=e32] [cursor=pointer]: Plastic
+          - generic [ref=e33]:
+            - checkbox "Food Processing" [ref=e34] [cursor=pointer]
+            - generic [ref=e35] [cursor=pointer]: Food Processing
+          - generic [ref=e36]:
+            - checkbox "Chemicals" [ref=e37] [cursor=pointer]
+            - generic [ref=e38] [cursor=pointer]: Chemicals
+          - generic [ref=e39]:
+            - checkbox "Other" [ref=e40] [cursor=pointer]
+            - generic [ref=e41] [cursor=pointer]: Other
+        - button "Next" [ref=e43] [cursor=pointer]
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e47]: 
+            - generic [ref=e48]: Industry
+          - generic [ref=e49]:
+            - generic [ref=e51]: 
+            - generic [ref=e52]: Experience
+          - generic [ref=e53]:
+            - generic [ref=e55]: 
+            - generic [ref=e56]: Location
+          - generic [ref=e57]:
+            - generic [ref=e59]: 
+            - generic [ref=e60]: Department
+    - generic [ref=e63]:
+      - heading "Your dream job in Manufacturing Industry is just a step away." [level=2] [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e68]: 
+          - generic [ref=e70]:
+            - log [ref=e72]
+            - generic [ref=e74]:
+              - generic [ref=e75]: Select companies / skills / designations
+              - combobox [ref=e77]
+        - generic [ref=e80]:
+          - log [ref=e82]
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - generic [ref=e85]: Select industries
+              - combobox [ref=e87]
+            - img [ref=e90]
+        - generic [ref=e94]:
+          - log [ref=e96]
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - generic [ref=e99]: Select locations
+              - combobox [ref=e101]
+            - img [ref=e104]
+        - button "Search" [disabled]
+    - generic [ref=e109]:
+      - button " Leadership Directors, Heads, VP and other leadership positions" [ref=e110] [cursor=pointer]:
+        - generic [ref=e112]: 
+        - generic [ref=e113]:
+          - heading "Leadership" [level=3] [ref=e114]
+          - paragraph [ref=e115]: Directors, Heads, VP and other leadership positions
+        - generic [ref=e117]: 
+      - button " Management Managers, Team Leads & Department management roles" [ref=e118] [cursor=pointer]:
+        - generic [ref=e120]: 
+        - generic [ref=e121]:
+          - heading "Management" [level=3] [ref=e122]
+          - paragraph [ref=e123]: Managers, Team Leads & Department management roles
+        - generic [ref=e125]: 
+      - button " Executive/Engineer Technical experts, engineers & professional contributors" [ref=e126] [cursor=pointer]:
+        - generic [ref=e128]: 
+        - generic [ref=e129]:
+          - heading "Executive/Engineer" [level=3] [ref=e130]
+          - paragraph [ref=e131]: Technical experts, engineers & professional contributors
+        - generic [ref=e133]: 
+      - button " Operator/Technician Skilled operators handling technical & field operations" [ref=e134] [cursor=pointer]:
+        - generic [ref=e136]: 
+        - generic [ref=e137]:
+          - heading "Operator/Technician" [level=3] [ref=e138]
+          - paragraph [ref=e139]: Skilled operators handling technical & field operations
+        - generic [ref=e141]: 
+    - generic [ref=e143]:
+      - heading "Industries work for you" [level=2] [ref=e144]
+      - generic [ref=e145]: No Industries Found
+    - generic [ref=e147]:
+      - heading "Latest Jobs" [level=2] [ref=e148]
+      - generic [ref=e150]:
+        - heading "Popular Departments" [level=6] [ref=e151]:
+          - text: Popular
+          - text: Departments
+        - generic [ref=e152] [cursor=pointer]: All
+      - generic [ref=e153]:
+        - img [ref=e165]
+        - img [ref=e203]
+        - img [ref=e241]
+        - img [ref=e279]
+    - generic [ref=e309]:
+      - generic [ref=e310]:
+        - heading "Turn Your Skills Into Opportunities" [level=2] [ref=e311]
+        - paragraph [ref=e312]: Discover a platform built to connect you with the right employers, faster and smarter.
+      - generic [ref=e313]:
+        - heading "Why Join Us?" [level=3] [ref=e314]
+        - list [ref=e315]:
+          - listitem [ref=e316]: Access Diverse Opportunities across leading industries that match your skills and aspirations.
+          - listitem [ref=e317]: Apply with Ease using our intuitive, mobile-friendly interface.
+          - listitem [ref=e318]: Showcase Your Profile with a professional, standout resume.
+          - listitem [ref=e319]: Get Tailored Job Matches designed to fit your career goals.
+          - listitem [ref=e320]: Connect Directly With Employers for a faster, smoother hiring journey.
+      - button "Know More " [ref=e321] [cursor=pointer]:
+        - text: Know More
+        - generic [ref=e322]: 
+    - generic [ref=e326]:
+      - generic [ref=e327]:
+        - heading "Hire the Right Talent, Faster and Smarter" [level=2] [ref=e328]
+        - paragraph [ref=e329]: Empower your hiring with intelligent tools, targeted filters, and a pool of pre-qualified candidates ready to contribute.
+      - generic [ref=e330]:
+        - heading "Why Choose Us?" [level=3] [ref=e331]
+        - list [ref=e332]:
+          - listitem [ref=e333]: Access Qualified Talent Instantly from diverse industries and skill levels.
+          - listitem [ref=e334]: Streamline Your Hiring with an efficient, end-to-end recruitment process.
+          - listitem [ref=e335]: Boost Your Employer Brand with customizable, standout company profiles.
+          - listitem [ref=e336]: Recruit Cost-Effectively with solutions tailored to your hiring needs.
+          - listitem [ref=e337]: Simplify Communication & Scheduling for a smoother candidate experience.
+      - button "Know More " [ref=e338] [cursor=pointer]:
+        - text: Know More
+        - generic [ref=e339]: 
+    - heading "Top companies trust us" [level=2] [ref=e342]
+    - generic [ref=e349]:
+      - heading "What our Customers say" [level=2] [ref=e350]
+      - generic [ref=e352]:
+        - generic [ref=e354]:
+          - generic [ref=e357]:
+            - generic [ref=e358]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e359]:
+              - img [ref=e361]
+              - generic [ref=e362]:
+                - heading [level=3] [ref=e363]: Mr. Manoj Gada
+                - paragraph [ref=e364]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e367]:
+            - generic [ref=e368]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e369]:
+              - img [ref=e371]
+              - generic [ref=e372]:
+                - heading [level=3] [ref=e373]: Mr. Gnayak Varia
+                - paragraph [ref=e374]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - generic [ref=e377]:
+            - generic [ref=e378]: “In the steel tube and pipe manufacturing industry, finding people who understand production precision and metallurgical quality has always been challenging. Through TalentWale, we discovered professionals who had prior exposure to the steel sector and could handle our specialized machinery and QA requirements. Their platform has made our recruitment structured, faster, and industry-relevant.”
+            - generic [ref=e379]:
+              - img "Heavy Metal & Tubes" [ref=e381]
+              - generic [ref=e382]:
+                - heading "Mr. Nikhil Jain" [level=3] [ref=e383]
+                - paragraph [ref=e384]: HoD, Heavy Metal & Tubes Pvt. Ltd.
+          - generic [ref=e387]:
+            - generic [ref=e388]: “Being in the field of hydraulics and mechanical systems, our operations demand technically sound engineers and production staff with strong problem-solving skills. TalentWale helped us connect with candidates who already had domain experience in hydraulic assembly and maintenance. It’s refreshing to finally have a portal built exclusively for manufacturing companies like ours.”
+            - generic [ref=e389]:
+              - img [ref=e391]
+              - generic [ref=e392]:
+                - heading [level=3] [ref=e393]: Mr. Sanjay Jain
+                - paragraph [ref=e394]: Director, Siskon Ventures Pvt. Ltd.
+          - generic [ref=e397]:
+            - generic [ref=e398]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e399]:
+              - img [ref=e401]
+              - generic [ref=e402]:
+                - heading [level=3] [ref=e403]: Mr. Jagdish
+                - paragraph [ref=e404]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e407]:
+            - generic [ref=e408]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e409]:
+              - img [ref=e411]
+              - generic [ref=e412]:
+                - heading [level=3] [ref=e413]: Mr. Satish Prajapati
+                - paragraph [ref=e414]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e417]:
+            - generic [ref=e418]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e419]:
+              - img [ref=e421]
+              - generic [ref=e422]:
+                - heading [level=3] [ref=e423]: Mr. Manoj Gada
+                - paragraph [ref=e424]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e427]:
+            - generic [ref=e428]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e429]:
+              - img [ref=e431]
+              - generic [ref=e432]:
+                - heading [level=3] [ref=e433]: Mr. Gnayak Varia
+                - paragraph [ref=e434]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - generic [ref=e437]:
+            - generic [ref=e438]: “In the steel tube and pipe manufacturing industry, finding people who understand production precision and metallurgical quality has always been challenging. Through TalentWale, we discovered professionals who had prior exposure to the steel sector and could handle our specialized machinery and QA requirements. Their platform has made our recruitment structured, faster, and industry-relevant.”
+            - generic [ref=e439]:
+              - img [ref=e441]
+              - generic [ref=e442]:
+                - heading [level=3] [ref=e443]: Mr. Nikhil Jain
+                - paragraph [ref=e444]: HoD, Heavy Metal & Tubes Pvt. Ltd.
+          - generic [ref=e447]:
+            - generic [ref=e448]: “Being in the field of hydraulics and mechanical systems, our operations demand technically sound engineers and production staff with strong problem-solving skills. TalentWale helped us connect with candidates who already had domain experience in hydraulic assembly and maintenance. It’s refreshing to finally have a portal built exclusively for manufacturing companies like ours.”
+            - generic [ref=e449]:
+              - img [ref=e451]
+              - generic [ref=e452]:
+                - heading [level=3] [ref=e453]: Mr. Sanjay Jain
+                - paragraph [ref=e454]: Director, Siskon Ventures Pvt. Ltd.
+          - generic [ref=e457]:
+            - generic [ref=e458]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e459]:
+              - img [ref=e461]
+              - generic [ref=e462]:
+                - heading [level=3] [ref=e463]: Mr. Jagdish
+                - paragraph [ref=e464]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e467]:
+            - generic [ref=e468]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e469]:
+              - img [ref=e471]
+              - generic [ref=e472]:
+                - heading [level=3] [ref=e473]: Mr. Satish Prajapati
+                - paragraph [ref=e474]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e477]:
+            - generic [ref=e478]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e479]:
+              - img [ref=e481]
+              - generic [ref=e482]:
+                - heading [level=3] [ref=e483]: Mr. Manoj Gada
+                - paragraph [ref=e484]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e487]:
+            - generic [ref=e488]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e489]:
+              - img [ref=e491]
+              - generic [ref=e492]:
+                - heading [level=3] [ref=e493]: Mr. Gnayak Varia
+                - paragraph [ref=e494]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+        - list [ref=e495]:
+          - listitem [ref=e496] [cursor=pointer]:
+            - button "1" [ref=e497]
+          - listitem [ref=e498] [cursor=pointer]:
+            - button "2" [ref=e499]
+          - listitem [ref=e500] [cursor=pointer]:
+            - button "3" [ref=e501]
+          - listitem [ref=e502] [cursor=pointer]:
+            - button "4" [ref=e503]
+          - listitem [ref=e504] [cursor=pointer]:
+            - button "5" [ref=e505]
+          - listitem [ref=e506] [cursor=pointer]:
+            - button "6" [ref=e507]
+    - generic [ref=e511]:
+      - heading "Create your free job profile on talentwale.com today and unlock exclusive career opportunities pursued by industry peers" [level=2] [ref=e512]
+      - button "Register Now " [ref=e514] [cursor=pointer]:
+        - text: Register Now
+        - generic [ref=e515]: 
+  - contentinfo [ref=e516]:
+    - generic [ref=e517]:
+      - generic [ref=e556]:
+        - generic [ref=e557]:
+          - 'heading "For Employers : Hire on the go" [level=4] [ref=e558]'
+          - paragraph [ref=e559]: Get real time updates on our App
+          - generic [ref=e560]:
+            - link "Get it on Google Play" [ref=e561] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.talentwale.employer.employer
+              - img "Get it on Google Play" [ref=e562]
+            - link "Download on the App Store" [ref=e563] [cursor=pointer]:
+              - /url: https://apps.apple.com/us/app/talentwale-employer/id6757378998
+              - img "Download on the App Store" [ref=e564]
+        - generic [ref=e566]:
+          - 'heading "For Candidates : Apply on the go" [level=4] [ref=e567]'
+          - paragraph [ref=e568]: Get real time updates on our App
+          - generic [ref=e569]:
+            - link "Get it on Google Play" [ref=e570] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.talentwale.jobseeker
+              - img "Get it on Google Play" [ref=e571]
+            - link "Download on the App Store" [ref=e572] [cursor=pointer]:
+              - /url: https://apps.apple.com/in/app/talentwale-jobseeker/id6752120066
+              - img "Download on the App Store" [ref=e573]
+      - paragraph [ref=e575]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - link "Open helpline" [ref=e576] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e578]: Helpline

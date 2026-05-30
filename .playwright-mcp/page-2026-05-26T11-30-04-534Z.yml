@@ -1,0 +1,831 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "For Employers" [ref=e12] [cursor=pointer]
+          - button "For Candidates" [ref=e14] [cursor=pointer]
+        - generic [ref=e15]:
+          - button "Post a Job" [ref=e16] [cursor=pointer]
+          - button "Login" [ref=e17] [cursor=pointer]
+  - main [ref=e18]:
+    - generic [ref=e21]:
+      - generic [ref=e23]:
+        - 'heading "India’s #1 AI-Powered Job Platform for Manufacturing Sector." [level=1] [ref=e24]'
+        - generic [ref=e25]:
+          - heading "In which industry you are looking for job?" [level=3] [ref=e26]
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - checkbox "Engineering" [ref=e29] [cursor=pointer]
+              - generic [ref=e30] [cursor=pointer]: Engineering
+            - generic [ref=e31]:
+              - checkbox "Metal" [ref=e32] [cursor=pointer]
+              - generic [ref=e33] [cursor=pointer]: Metal
+            - generic [ref=e34]:
+              - checkbox "Textile" [ref=e35] [cursor=pointer]
+              - generic [ref=e36] [cursor=pointer]: Textile
+            - generic [ref=e37]:
+              - checkbox "Plastic" [ref=e38] [cursor=pointer]
+              - generic [ref=e39] [cursor=pointer]: Plastic
+            - generic [ref=e40]:
+              - checkbox "Food Processing" [ref=e41] [cursor=pointer]
+              - generic [ref=e42] [cursor=pointer]: Food Processing
+            - generic [ref=e43]:
+              - checkbox "Chemicals" [ref=e44] [cursor=pointer]
+              - generic [ref=e45] [cursor=pointer]: Chemicals
+            - generic [ref=e46]:
+              - checkbox "Other" [ref=e47] [cursor=pointer]
+              - generic [ref=e48] [cursor=pointer]: Other
+          - button "Next" [ref=e50] [cursor=pointer]
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e54]: 
+              - generic [ref=e55]: Industry
+            - generic [ref=e56]:
+              - generic [ref=e58]: 
+              - generic [ref=e59]: Experience
+            - generic [ref=e60]:
+              - generic [ref=e62]: 
+              - generic [ref=e63]: Location
+            - generic [ref=e64]:
+              - generic [ref=e66]: 
+              - generic [ref=e67]: Department
+      - generic [ref=e69]:
+        - img "banner-image" [ref=e70]
+        - img [ref=e73]
+        - generic [ref=e75]: 3-5 Years Experience
+        - generic [ref=e77]: Ahmedabad
+        - generic [ref=e79]: Production
+    - generic [ref=e82]:
+      - heading "Your dream job in Manufacturing Industry is just a step away." [level=2] [ref=e83]
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - generic [ref=e87]: 
+          - generic [ref=e89]:
+            - log [ref=e91]
+            - generic [ref=e93]:
+              - generic [ref=e94]: Select companies / skills / designations
+              - combobox [ref=e96]
+        - generic [ref=e99]:
+          - log [ref=e101]
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - generic [ref=e104]: Select industries
+              - combobox [ref=e106]
+            - img [ref=e109]
+        - generic [ref=e113]:
+          - log [ref=e115]
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: Select locations
+              - combobox [ref=e120]
+            - img [ref=e123]
+        - button "Search" [disabled]
+    - generic [ref=e128]:
+      - button " Leadership Directors, Heads, VP and other leadership positions" [ref=e129] [cursor=pointer]:
+        - generic [ref=e131]: 
+        - generic [ref=e132]:
+          - heading "Leadership" [level=3] [ref=e133]
+          - paragraph [ref=e134]: Directors, Heads, VP and other leadership positions
+        - generic [ref=e136]: 
+      - button " Management Managers, Team Leads & Department management roles" [ref=e137] [cursor=pointer]:
+        - generic [ref=e139]: 
+        - generic [ref=e140]:
+          - heading "Management" [level=3] [ref=e141]
+          - paragraph [ref=e142]: Managers, Team Leads & Department management roles
+        - generic [ref=e144]: 
+      - button " Executive/Engineer Technical experts, engineers & professional contributors" [ref=e145] [cursor=pointer]:
+        - generic [ref=e147]: 
+        - generic [ref=e148]:
+          - heading "Executive/Engineer" [level=3] [ref=e149]
+          - paragraph [ref=e150]: Technical experts, engineers & professional contributors
+        - generic [ref=e152]: 
+      - button " Operator/Technician Skilled operators handling technical & field operations" [ref=e153] [cursor=pointer]:
+        - generic [ref=e155]: 
+        - generic [ref=e156]:
+          - heading "Operator/Technician" [level=3] [ref=e157]
+          - paragraph [ref=e158]: Skilled operators handling technical & field operations
+        - generic [ref=e160]: 
+    - generic [ref=e162]:
+      - heading "Industries work for you" [level=2] [ref=e163]
+      - generic [ref=e164]:
+        - generic [ref=e166]:
+          - link [ref=e169] [cursor=pointer]:
+            - /url: /
+            - img [ref=e170]
+            - heading [level=3] [ref=e171]: Paper
+          - link [ref=e174] [cursor=pointer]:
+            - /url: /
+            - img [ref=e175]
+            - heading [level=3] [ref=e176]: Leather
+          - link [ref=e179] [cursor=pointer]:
+            - /url: /
+            - img [ref=e180]
+            - heading [level=3] [ref=e181]: Jewellery
+          - link [ref=e184] [cursor=pointer]:
+            - /url: /
+            - img [ref=e185]
+            - heading [level=3] [ref=e186]: Construction
+          - link [ref=e189] [cursor=pointer]:
+            - /url: /
+            - img [ref=e190]
+            - heading [level=3] [ref=e191]: Automobile
+          - link "Engineering Engineering" [ref=e194] [cursor=pointer]:
+            - /url: /
+            - img "Engineering" [ref=e195]
+            - heading "Engineering" [level=3] [ref=e196]
+          - link "Metal Metal" [ref=e199] [cursor=pointer]:
+            - /url: /
+            - img "Metal" [ref=e200]
+            - heading "Metal" [level=3] [ref=e201]
+          - link "Textile Textile" [ref=e204] [cursor=pointer]:
+            - /url: /
+            - img "Textile" [ref=e205]
+            - heading "Textile" [level=3] [ref=e206]
+          - link "Plastic Plastic" [ref=e209] [cursor=pointer]:
+            - /url: /
+            - img "Plastic" [ref=e210]
+            - heading "Plastic" [level=3] [ref=e211]
+          - link "Food Processing Food Processing" [ref=e214] [cursor=pointer]:
+            - /url: /
+            - img "Food Processing" [ref=e215]
+            - heading "Food Processing" [level=3] [ref=e216]
+          - link [ref=e219] [cursor=pointer]:
+            - /url: /
+            - img [ref=e220]
+            - heading [level=3] [ref=e221]: Chemicals
+          - link [ref=e224] [cursor=pointer]:
+            - /url: /
+            - img [ref=e225]
+            - heading [level=3] [ref=e226]: Electronics
+          - link [ref=e229] [cursor=pointer]:
+            - /url: /
+            - img [ref=e230]
+            - heading [level=3] [ref=e231]: Pharmaceutical
+          - link [ref=e234] [cursor=pointer]:
+            - /url: /
+            - img [ref=e235]
+            - heading [level=3] [ref=e236]: Packaging
+          - link [ref=e239] [cursor=pointer]:
+            - /url: /
+            - img [ref=e240]
+            - heading [level=3] [ref=e241]: Electricals
+          - link [ref=e244] [cursor=pointer]:
+            - /url: /
+            - img [ref=e245]
+            - heading [level=3] [ref=e246]: Casting & Foundry
+          - link [ref=e249] [cursor=pointer]:
+            - /url: /
+            - img [ref=e250]
+            - heading [level=3] [ref=e251]: Cement
+          - link [ref=e254] [cursor=pointer]:
+            - /url: /
+            - img [ref=e255]
+            - heading [level=3] [ref=e256]: Mining
+          - link [ref=e259] [cursor=pointer]:
+            - /url: /
+            - img [ref=e260]
+            - heading [level=3] [ref=e261]: Petroleum
+          - link [ref=e264] [cursor=pointer]:
+            - /url: /
+            - img [ref=e265]
+            - heading [level=3] [ref=e266]: Renewable Energy
+          - link [ref=e269] [cursor=pointer]:
+            - /url: /
+            - img [ref=e270]
+            - heading [level=3] [ref=e271]: Appliances
+          - link [ref=e274] [cursor=pointer]:
+            - /url: /
+            - img [ref=e275]
+            - heading [level=3] [ref=e276]: Rubber
+          - link [ref=e279] [cursor=pointer]:
+            - /url: /
+            - img [ref=e280]
+            - heading [level=3] [ref=e281]: Furniture
+          - link [ref=e284] [cursor=pointer]:
+            - /url: /
+            - img [ref=e285]
+            - heading [level=3] [ref=e286]: Ceramics
+          - link [ref=e289] [cursor=pointer]:
+            - /url: /
+            - img [ref=e290]
+            - heading [level=3] [ref=e291]: Glass
+          - link [ref=e294] [cursor=pointer]:
+            - /url: /
+            - img [ref=e295]
+            - heading [level=3] [ref=e296]: Paper
+          - link [ref=e299] [cursor=pointer]:
+            - /url: /
+            - img [ref=e300]
+            - heading [level=3] [ref=e301]: Leather
+          - link [ref=e304] [cursor=pointer]:
+            - /url: /
+            - img [ref=e305]
+            - heading [level=3] [ref=e306]: Jewellery
+          - link [ref=e309] [cursor=pointer]:
+            - /url: /
+            - img [ref=e310]
+            - heading [level=3] [ref=e311]: Construction
+          - link [ref=e314] [cursor=pointer]:
+            - /url: /
+            - img [ref=e315]
+            - heading [level=3] [ref=e316]: Automobile
+          - link [ref=e319] [cursor=pointer]:
+            - /url: /
+            - img [ref=e320]
+            - heading [level=3] [ref=e321]: Engineering
+          - link [ref=e324] [cursor=pointer]:
+            - /url: /
+            - img [ref=e325]
+            - heading [level=3] [ref=e326]: Metal
+          - link [ref=e329] [cursor=pointer]:
+            - /url: /
+            - img [ref=e330]
+            - heading [level=3] [ref=e331]: Textile
+          - link [ref=e334] [cursor=pointer]:
+            - /url: /
+            - img [ref=e335]
+            - heading [level=3] [ref=e336]: Plastic
+          - link [ref=e339] [cursor=pointer]:
+            - /url: /
+            - img [ref=e340]
+            - heading [level=3] [ref=e341]: Food Processing
+          - link [ref=e344] [cursor=pointer]:
+            - /url: /
+            - img [ref=e345]
+            - heading [level=3] [ref=e346]: Chemicals
+          - link [ref=e349] [cursor=pointer]:
+            - /url: /
+            - img [ref=e350]
+            - heading [level=3] [ref=e351]: Electronics
+          - link [ref=e354] [cursor=pointer]:
+            - /url: /
+            - img [ref=e355]
+            - heading [level=3] [ref=e356]: Pharmaceutical
+          - link [ref=e359] [cursor=pointer]:
+            - /url: /
+            - img [ref=e360]
+            - heading [level=3] [ref=e361]: Packaging
+          - link [ref=e364] [cursor=pointer]:
+            - /url: /
+            - img [ref=e365]
+            - heading [level=3] [ref=e366]: Electricals
+          - link [ref=e369] [cursor=pointer]:
+            - /url: /
+            - img [ref=e370]
+            - heading [level=3] [ref=e371]: Casting & Foundry
+          - link [ref=e374] [cursor=pointer]:
+            - /url: /
+            - img [ref=e375]
+            - heading [level=3] [ref=e376]: Cement
+          - link [ref=e379] [cursor=pointer]:
+            - /url: /
+            - img [ref=e380]
+            - heading [level=3] [ref=e381]: Mining
+          - link [ref=e384] [cursor=pointer]:
+            - /url: /
+            - img [ref=e385]
+            - heading [level=3] [ref=e386]: Petroleum
+          - link [ref=e389] [cursor=pointer]:
+            - /url: /
+            - img [ref=e390]
+            - heading [level=3] [ref=e391]: Renewable Energy
+          - link [ref=e394] [cursor=pointer]:
+            - /url: /
+            - img [ref=e395]
+            - heading [level=3] [ref=e396]: Appliances
+          - link [ref=e399] [cursor=pointer]:
+            - /url: /
+            - img [ref=e400]
+            - heading [level=3] [ref=e401]: Rubber
+          - link [ref=e404] [cursor=pointer]:
+            - /url: /
+            - img [ref=e405]
+            - heading [level=3] [ref=e406]: Furniture
+          - link [ref=e409] [cursor=pointer]:
+            - /url: /
+            - img [ref=e410]
+            - heading [level=3] [ref=e411]: Ceramics
+          - link [ref=e414] [cursor=pointer]:
+            - /url: /
+            - img [ref=e415]
+            - heading [level=3] [ref=e416]: Glass
+          - link [ref=e419] [cursor=pointer]:
+            - /url: /
+            - img [ref=e420]
+            - heading [level=3] [ref=e421]: Paper
+          - link [ref=e424] [cursor=pointer]:
+            - /url: /
+            - img [ref=e425]
+            - heading [level=3] [ref=e426]: Leather
+          - link [ref=e429] [cursor=pointer]:
+            - /url: /
+            - img [ref=e430]
+            - heading [level=3] [ref=e431]: Jewellery
+          - link [ref=e434] [cursor=pointer]:
+            - /url: /
+            - img [ref=e435]
+            - heading [level=3] [ref=e436]: Construction
+          - link [ref=e439] [cursor=pointer]:
+            - /url: /
+            - img [ref=e440]
+            - heading [level=3] [ref=e441]: Automobile
+        - list [ref=e442]:
+          - listitem [ref=e443] [cursor=pointer]:
+            - button "1" [ref=e444]
+          - listitem [ref=e445] [cursor=pointer]:
+            - button "2" [ref=e446]
+          - listitem [ref=e447] [cursor=pointer]:
+            - button "3" [ref=e448]
+          - listitem [ref=e449] [cursor=pointer]:
+            - button "4" [ref=e450]
+          - listitem [ref=e451] [cursor=pointer]:
+            - button "5" [ref=e452]
+    - generic [ref=e454]:
+      - heading "Latest Jobs" [level=2] [ref=e455]
+      - generic [ref=e457]:
+        - heading "Popular Departments" [level=6] [ref=e458]:
+          - text: Popular
+          - text: Departments
+        - generic [ref=e459] [cursor=pointer]: All
+      - generic [ref=e460]:
+        - img [ref=e472]
+        - img [ref=e510]
+        - img [ref=e548]
+        - img [ref=e586]
+    - generic [ref=e616]:
+      - generic [ref=e617]:
+        - heading "Turn Your Skills Into Opportunities" [level=2] [ref=e618]
+        - paragraph [ref=e619]: Discover a platform built to connect you with the right employers, faster and smarter.
+      - generic [ref=e620]:
+        - heading "Why Join Us?" [level=3] [ref=e621]
+        - list [ref=e622]:
+          - listitem [ref=e623]: Access Diverse Opportunities across leading industries that match your skills and aspirations.
+          - listitem [ref=e624]: Apply with Ease using our intuitive, mobile-friendly interface.
+          - listitem [ref=e625]: Showcase Your Profile with a professional, standout resume.
+          - listitem [ref=e626]: Get Tailored Job Matches designed to fit your career goals.
+          - listitem [ref=e627]: Connect Directly With Employers for a faster, smoother hiring journey.
+      - button "Know More " [ref=e628] [cursor=pointer]:
+        - text: Know More
+        - generic [ref=e629]: 
+    - generic [ref=e632]:
+      - generic [ref=e634]:
+        - heading "Discover jobs across popular companies" [level=2] [ref=e635]
+        - paragraph [ref=e636]: Select a company to explore all available opportunities!
+      - generic [ref=e637]:
+        - link "Themis Automation Private Limited 10 Jobs / 19 Vacancies " [ref=e638] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e639]:
+            - heading "Themis Automation Private Limited" [level=3] [ref=e640]
+            - paragraph [ref=e641]: 10 Jobs / 19 Vacancies
+          - generic [ref=e643]: 
+        - link "Heavy Metal & Tubes (India) Pvt. Ltd. 7 Jobs / 20 Vacancies " [ref=e644] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e645]:
+            - heading "Heavy Metal & Tubes (India) Pvt. Ltd." [level=3] [ref=e646]
+            - paragraph [ref=e647]: 7 Jobs / 20 Vacancies
+          - generic [ref=e649]: 
+        - link "Siskon Ventures Pvt. Ltd. 7 Jobs / 11 Vacancies " [ref=e650] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e651]:
+            - heading "Siskon Ventures Pvt. Ltd." [level=3] [ref=e652]
+            - paragraph [ref=e653]: 7 Jobs / 11 Vacancies
+          - generic [ref=e655]: 
+        - link "Multiplast Polymer Private Limited 7 Jobs / 7 Vacancies " [ref=e656] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e657]:
+            - heading "Multiplast Polymer Private Limited" [level=3] [ref=e658]
+            - paragraph [ref=e659]: 7 Jobs / 7 Vacancies
+          - generic [ref=e661]: 
+        - link "Alteem Tech Pvt Ltd 6 Jobs / 13 Vacancies " [ref=e662] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e663]:
+            - heading "Alteem Tech Pvt Ltd" [level=3] [ref=e664]
+            - paragraph [ref=e665]: 6 Jobs / 13 Vacancies
+          - generic [ref=e667]: 
+        - link "Kanhai Foods Limited 6 Jobs / 8 Vacancies " [ref=e668] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e669]:
+            - heading "Kanhai Foods Limited" [level=3] [ref=e670]
+            - paragraph [ref=e671]: 6 Jobs / 8 Vacancies
+          - generic [ref=e673]: 
+        - link "Flavaroma Flavours & Fragrances Pvt. Ltd. 6 Jobs / 6 Vacancies " [ref=e674] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e675]:
+            - heading "Flavaroma Flavours & Fragrances Pvt. Ltd." [level=3] [ref=e676]
+            - paragraph [ref=e677]: 6 Jobs / 6 Vacancies
+          - generic [ref=e679]: 
+        - link "Ktex Nonwovens Pvt Ltd 5 Jobs / 10 Vacancies " [ref=e680] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e681]:
+            - heading "Ktex Nonwovens Pvt Ltd" [level=3] [ref=e682]
+            - paragraph [ref=e683]: 5 Jobs / 10 Vacancies
+          - generic [ref=e685]: 
+        - link "Yash Filters Private Limited 4 Jobs / 7 Vacancies " [ref=e686] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e687]:
+            - heading "Yash Filters Private Limited" [level=3] [ref=e688]
+            - paragraph [ref=e689]: 4 Jobs / 7 Vacancies
+          - generic [ref=e691]: 
+        - link "Aashi Group 3 Jobs / 6 Vacancies " [ref=e692] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e693]:
+            - heading "Aashi Group" [level=3] [ref=e694]
+            - paragraph [ref=e695]: 3 Jobs / 6 Vacancies
+          - generic [ref=e697]: 
+        - link "Conquest Engineering Private Limited 3 Jobs / 5 Vacancies " [ref=e698] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e699]:
+            - heading "Conquest Engineering Private Limited" [level=3] [ref=e700]
+            - paragraph [ref=e701]: 3 Jobs / 5 Vacancies
+          - generic [ref=e703]: 
+        - link "SHRIKE INTERNATIONAL 3 Jobs / 3 Vacancies " [ref=e704] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e705]:
+            - heading "SHRIKE INTERNATIONAL" [level=3] [ref=e706]
+            - paragraph [ref=e707]: 3 Jobs / 3 Vacancies
+          - generic [ref=e709]: 
+        - link "Akar Industries 3 Jobs / 3 Vacancies " [ref=e710] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e711]:
+            - heading "Akar Industries" [level=3] [ref=e712]
+            - paragraph [ref=e713]: 3 Jobs / 3 Vacancies
+          - generic [ref=e715]: 
+        - link "Unison Controls Pvt Ltd 2 Jobs / 35 Vacancies " [ref=e716] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e717]:
+            - heading "Unison Controls Pvt Ltd" [level=3] [ref=e718]
+            - paragraph [ref=e719]: 2 Jobs / 35 Vacancies
+          - generic [ref=e721]: 
+        - link "FUNCHILL FOODS LLP 2 Jobs / 7 Vacancies " [ref=e722] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e723]:
+            - heading "FUNCHILL FOODS LLP" [level=3] [ref=e724]
+            - paragraph [ref=e725]: 2 Jobs / 7 Vacancies
+          - generic [ref=e727]: 
+        - link "EIE Instruments Private Limited 2 Jobs / 5 Vacancies " [ref=e728] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e729]:
+            - heading "EIE Instruments Private Limited" [level=3] [ref=e730]
+            - paragraph [ref=e731]: 2 Jobs / 5 Vacancies
+          - generic [ref=e733]: 
+        - link "Navjivan Roller Flour & Pulse Mills Pvt. Ltd. 2 Jobs / 4 Vacancies " [ref=e734] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e735]:
+            - heading "Navjivan Roller Flour & Pulse Mills Pvt. Ltd." [level=3] [ref=e736]
+            - paragraph [ref=e737]: 2 Jobs / 4 Vacancies
+          - generic [ref=e739]: 
+        - link "FLUID POWER ENGINEERS 2 Jobs / 2 Vacancies " [ref=e740] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e741]:
+            - heading "FLUID POWER ENGINEERS" [level=3] [ref=e742]
+            - paragraph [ref=e743]: 2 Jobs / 2 Vacancies
+          - generic [ref=e745]: 
+        - link "Globe Star Engineers India Pvt Ltd 2 Jobs / 2 Vacancies " [ref=e746] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e747]:
+            - heading "Globe Star Engineers India Pvt Ltd" [level=3] [ref=e748]
+            - paragraph [ref=e749]: 2 Jobs / 2 Vacancies
+          - generic [ref=e751]: 
+        - link "KEC Bearings Pvt. Ltd. 2 Jobs / 2 Vacancies " [ref=e752] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e753]:
+            - heading "KEC Bearings Pvt. Ltd." [level=3] [ref=e754]
+            - paragraph [ref=e755]: 2 Jobs / 2 Vacancies
+          - generic [ref=e757]: 
+    - generic [ref=e761]:
+      - generic [ref=e762]:
+        - heading "Hire the Right Talent, Faster and Smarter" [level=2] [ref=e763]
+        - paragraph [ref=e764]: Empower your hiring with intelligent tools, targeted filters, and a pool of pre-qualified candidates ready to contribute.
+      - generic [ref=e765]:
+        - heading "Why Choose Us?" [level=3] [ref=e766]
+        - list [ref=e767]:
+          - listitem [ref=e768]: Access Qualified Talent Instantly from diverse industries and skill levels.
+          - listitem [ref=e769]: Streamline Your Hiring with an efficient, end-to-end recruitment process.
+          - listitem [ref=e770]: Boost Your Employer Brand with customizable, standout company profiles.
+          - listitem [ref=e771]: Recruit Cost-Effectively with solutions tailored to your hiring needs.
+          - listitem [ref=e772]: Simplify Communication & Scheduling for a smoother candidate experience.
+      - button "Know More " [ref=e773] [cursor=pointer]:
+        - text: Know More
+        - generic [ref=e774]: 
+    - generic [ref=e776]:
+      - heading "Top companies trust us" [level=2] [ref=e777]
+      - generic [ref=e778]:
+        - generic [ref=e780]:
+          - generic [ref=e781]:
+            - img [ref=e783]
+            - generic [ref=e785]:
+              - heading "Large Scale Industries" [level=3] [ref=e786]
+              - paragraph [ref=e787]:
+                - text: Actively hiring for
+                - text: 29 Jobs / 54 Vacancies
+            - generic [ref=e788]:
+              - img "Heavy Metal & Tubes (India) Pvt. Ltd." [ref=e790] [cursor=pointer]
+              - img "Kanhai Foods Limited" [ref=e792] [cursor=pointer]
+          - button "View All " [ref=e793] [cursor=pointer]:
+            - text: View All
+            - generic [ref=e794]: 
+        - generic [ref=e796]:
+          - generic [ref=e797]:
+            - img [ref=e799]
+            - generic [ref=e801]:
+              - heading "Medium Scale Industries" [level=3] [ref=e802]
+              - paragraph [ref=e803]:
+                - text: Actively hiring for
+                - text: 107 Jobs / 532 Vacancies
+            - generic [ref=e804]:
+              - img "Globe Star Engineers India Pvt Ltd" [ref=e806] [cursor=pointer]
+              - img "Multiplast Polymer Private Limited" [ref=e808] [cursor=pointer]
+          - button "View All " [ref=e809] [cursor=pointer]:
+            - text: View All
+            - generic [ref=e810]: 
+        - generic [ref=e812]:
+          - generic [ref=e813]:
+            - img [ref=e815]
+            - generic [ref=e822]:
+              - heading "Small Scale Industries" [level=3] [ref=e823]
+              - paragraph [ref=e824]:
+                - text: Actively hiring for
+                - text: 102 Jobs / 187 Vacancies
+            - generic [ref=e825]:
+              - img "Yash Filters Private Limited" [ref=e827] [cursor=pointer]
+              - img "Siskon Ventures Pvt. Ltd." [ref=e829] [cursor=pointer]
+          - button "View All " [ref=e830] [cursor=pointer]:
+            - text: View All
+            - generic [ref=e831]: 
+    - generic [ref=e833]:
+      - heading "What our Customers say" [level=2] [ref=e834]
+      - generic [ref=e836]:
+        - generic [ref=e838]:
+          - generic [ref=e841]:
+            - generic [ref=e842]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e843]:
+              - img [ref=e845]
+              - generic [ref=e846]:
+                - heading [level=3] [ref=e847]: Mr. Jagdish
+                - paragraph [ref=e848]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e851]:
+            - generic [ref=e852]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e853]:
+              - img [ref=e855]
+              - generic [ref=e856]:
+                - heading [level=3] [ref=e857]: Mr. Satish Prajapati
+                - paragraph [ref=e858]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e861]:
+            - generic [ref=e862]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e863]:
+              - img [ref=e865]
+              - generic [ref=e866]:
+                - heading [level=3] [ref=e867]: Mr. Manoj Gada
+                - paragraph [ref=e868]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e871]:
+            - generic [ref=e872]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e873]:
+              - img "Flavaroma Flavours & Fragrances" [ref=e875]
+              - generic [ref=e876]:
+                - heading "Mr. Gnayak Varia" [level=3] [ref=e877]
+                - paragraph [ref=e878]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - generic [ref=e881]:
+            - generic [ref=e882]: “In the steel tube and pipe manufacturing industry, finding people who understand production precision and metallurgical quality has always been challenging. Through TalentWale, we discovered professionals who had prior exposure to the steel sector and could handle our specialized machinery and QA requirements. Their platform has made our recruitment structured, faster, and industry-relevant.”
+            - generic [ref=e883]:
+              - img "Heavy Metal & Tubes" [ref=e885]
+              - generic [ref=e886]:
+                - heading "Mr. Nikhil Jain" [level=3] [ref=e887]
+                - paragraph [ref=e888]: HoD, Heavy Metal & Tubes Pvt. Ltd.
+          - generic [ref=e891]:
+            - generic [ref=e892]: “Being in the field of hydraulics and mechanical systems, our operations demand technically sound engineers and production staff with strong problem-solving skills. TalentWale helped us connect with candidates who already had domain experience in hydraulic assembly and maintenance. It’s refreshing to finally have a portal built exclusively for manufacturing companies like ours.”
+            - generic [ref=e893]:
+              - img "Siskon Ventures" [ref=e895]
+              - generic [ref=e896]:
+                - heading "Mr. Sanjay Jain" [level=3] [ref=e897]
+                - paragraph [ref=e898]: Director, Siskon Ventures Pvt. Ltd.
+          - generic [ref=e901]:
+            - generic [ref=e902]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e903]:
+              - img [ref=e905]
+              - generic [ref=e906]:
+                - heading [level=3] [ref=e907]: Mr. Jagdish
+                - paragraph [ref=e908]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e911]:
+            - generic [ref=e912]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e913]:
+              - img [ref=e915]
+              - generic [ref=e916]:
+                - heading [level=3] [ref=e917]: Mr. Satish Prajapati
+                - paragraph [ref=e918]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e921]:
+            - generic [ref=e922]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e923]:
+              - img [ref=e925]
+              - generic [ref=e926]:
+                - heading [level=3] [ref=e927]: Mr. Manoj Gada
+                - paragraph [ref=e928]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e931]:
+            - generic [ref=e932]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e933]:
+              - img [ref=e935]
+              - generic [ref=e936]:
+                - heading [level=3] [ref=e937]: Mr. Gnayak Varia
+                - paragraph [ref=e938]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - generic [ref=e941]:
+            - generic [ref=e942]: “In the steel tube and pipe manufacturing industry, finding people who understand production precision and metallurgical quality has always been challenging. Through TalentWale, we discovered professionals who had prior exposure to the steel sector and could handle our specialized machinery and QA requirements. Their platform has made our recruitment structured, faster, and industry-relevant.”
+            - generic [ref=e943]:
+              - img [ref=e945]
+              - generic [ref=e946]:
+                - heading [level=3] [ref=e947]: Mr. Nikhil Jain
+                - paragraph [ref=e948]: HoD, Heavy Metal & Tubes Pvt. Ltd.
+          - generic [ref=e951]:
+            - generic [ref=e952]: “Being in the field of hydraulics and mechanical systems, our operations demand technically sound engineers and production staff with strong problem-solving skills. TalentWale helped us connect with candidates who already had domain experience in hydraulic assembly and maintenance. It’s refreshing to finally have a portal built exclusively for manufacturing companies like ours.”
+            - generic [ref=e953]:
+              - img [ref=e955]
+              - generic [ref=e956]:
+                - heading [level=3] [ref=e957]: Mr. Sanjay Jain
+                - paragraph [ref=e958]: Director, Siskon Ventures Pvt. Ltd.
+          - generic [ref=e961]:
+            - generic [ref=e962]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e963]:
+              - img [ref=e965]
+              - generic [ref=e966]:
+                - heading [level=3] [ref=e967]: Mr. Jagdish
+                - paragraph [ref=e968]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e971]:
+            - generic [ref=e972]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e973]:
+              - img [ref=e975]
+              - generic [ref=e976]:
+                - heading [level=3] [ref=e977]: Mr. Satish Prajapati
+                - paragraph [ref=e978]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e981]:
+            - generic [ref=e982]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e983]:
+              - img [ref=e985]
+              - generic [ref=e986]:
+                - heading [level=3] [ref=e987]: Mr. Manoj Gada
+                - paragraph [ref=e988]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e991]:
+            - generic [ref=e992]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e993]:
+              - img [ref=e995]
+              - generic [ref=e996]:
+                - heading [level=3] [ref=e997]: Mr. Gnayak Varia
+                - paragraph [ref=e998]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+        - list [ref=e999]:
+          - listitem [ref=e1000] [cursor=pointer]:
+            - button "1" [ref=e1001]
+          - listitem [ref=e1002] [cursor=pointer]:
+            - button "2" [ref=e1003]
+          - listitem [ref=e1004] [cursor=pointer]:
+            - button "3" [ref=e1005]
+          - listitem [ref=e1006] [cursor=pointer]:
+            - button "4" [ref=e1007]
+          - listitem [ref=e1008] [cursor=pointer]:
+            - button "5" [ref=e1009]
+          - listitem [ref=e1010] [cursor=pointer]:
+            - button "6" [ref=e1011]
+    - generic [ref=e1015]:
+      - heading "Create your free job profile on talentwale.com today and unlock exclusive career opportunities pursued by industry peers" [level=2] [ref=e1016]
+      - button "Register Now " [ref=e1018] [cursor=pointer]:
+        - text: Register Now
+        - generic [ref=e1019]: 
+  - contentinfo [ref=e1020]:
+    - generic [ref=e1021]:
+      - generic [ref=e1022]:
+        - generic [ref=e1023]:
+          - heading "Jobs by Industries" [level=3] [ref=e1024]
+          - list [ref=e1026]:
+            - listitem [ref=e1027]:
+              - link "Engineering" [ref=e1028] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1029]:
+              - link "Metal" [ref=e1030] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1031]:
+              - link "Textile" [ref=e1032] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1033]:
+              - link "Plastic" [ref=e1034] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1035]:
+              - link "Food Processing" [ref=e1036] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1037]:
+              - link "Chemicals" [ref=e1038] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1039]:
+              - link "Electronics" [ref=e1040] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1041]:
+              - link "Pharmaceutical" [ref=e1042] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1043]:
+              - link "Packaging" [ref=e1044] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1045]:
+              - link "Electricals" [ref=e1046] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1047]:
+              - link "Casting & Foundry" [ref=e1048] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1049]:
+              - link "Cement" [ref=e1050] [cursor=pointer]:
+                - /url: javascript:void(0)
+        - generic [ref=e1051]:
+          - heading "Jobs by Locations" [level=3] [ref=e1052]
+          - list [ref=e1054]:
+            - listitem [ref=e1055]:
+              - link "Jobs in Ahmedabad" [ref=e1056] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1057]:
+              - link "Jobs in Dahod" [ref=e1058] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1059]:
+              - link "Jobs in Gandhinagar" [ref=e1060] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1061]:
+              - link "Jobs in Mumbai City" [ref=e1062] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1063]:
+              - link "Jobs in New Delhi" [ref=e1064] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1065]:
+              - link "Jobs in Raipur" [ref=e1066] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1067]:
+              - link "Jobs in Rajkot" [ref=e1068] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1069]:
+              - link "Jobs in Surat" [ref=e1070] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1071]:
+              - link "Jobs in Thane" [ref=e1072] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1073]:
+              - link "Jobs in Udaipur" [ref=e1074] [cursor=pointer]:
+                - /url: javascript:void(0)
+      - generic [ref=e1075]:
+        - generic [ref=e1076]:
+          - link "footer-logo" [ref=e1077] [cursor=pointer]:
+            - /url: /
+            - img "footer-logo" [ref=e1078]
+          - paragraph [ref=e1079]: Welcome to India’s first artificial intelligence-powered job platform designed exclusively for the manufacturing and industrial sectors.
+          - list [ref=e1080]:
+            - listitem [ref=e1081]:
+              - link [ref=e1082] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/talentwale/
+            - listitem [ref=e1083]:
+              - link [ref=e1084] [cursor=pointer]:
+                - /url: https://www.instagram.com/talentwale.official/
+            - listitem [ref=e1085]:
+              - link [ref=e1086] [cursor=pointer]:
+                - /url: https://www.facebook.com/talentwale.official
+            - listitem [ref=e1087]:
+              - link [ref=e1088] [cursor=pointer]:
+                - /url: https://www.youtube.com/@TalentwaleOfficial
+        - generic [ref=e1089]:
+          - heading "Useful Links" [level=3] [ref=e1090]
+          - list [ref=e1091]:
+            - listitem [ref=e1092]:
+              - link "About us" [ref=e1093] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e1094]:
+              - link "Terms & Conditions" [ref=e1095] [cursor=pointer]:
+                - /url: /terms-and-conditions
+            - listitem [ref=e1096]:
+              - link "Privacy Policy" [ref=e1097] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e1098]:
+              - link "Contact us" [ref=e1099] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=e1100]:
+              - link "For Agencies " [ref=e1101] [cursor=pointer]:
+                - /url: /agency-login
+                - text: For Agencies
+                - generic [ref=e1102]: 
+        - generic [ref=e1103]:
+          - generic [ref=e1104]:
+            - 'heading "For Employers : Hire on the go" [level=4] [ref=e1105]'
+            - paragraph [ref=e1106]: Get real time updates on our App
+            - generic [ref=e1107]:
+              - link "Get it on Google Play" [ref=e1108] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.employer.employer
+                - img "Get it on Google Play" [ref=e1109]
+              - link "Download on the App Store" [ref=e1110] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/talentwale-employer/id6757378998
+                - img "Download on the App Store" [ref=e1111]
+          - generic [ref=e1113]:
+            - 'heading "For Candidates : Apply on the go" [level=4] [ref=e1114]'
+            - paragraph [ref=e1115]: Get real time updates on our App
+            - generic [ref=e1116]:
+              - link "Get it on Google Play" [ref=e1117] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.jobseeker
+                - img "Get it on Google Play" [ref=e1118]
+              - link "Download on the App Store" [ref=e1119] [cursor=pointer]:
+                - /url: https://apps.apple.com/in/app/talentwale-jobseeker/id6752120066
+                - img "Download on the App Store" [ref=e1120]
+      - paragraph [ref=e1122]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - link "Open helpline" [ref=e1123] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e1125]: Helpline

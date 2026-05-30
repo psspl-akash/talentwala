@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const industries = [
   { name: "Paper", image: "/images/industries/paper.png" },
@@ -73,9 +74,10 @@ export function IndustriesSection() {
               style={{ width: "max-content" }}
             >
               {tripled.map((industry, index) => (
-                <div
+                <Link
                   key={`${industry.name}-${index}`}
-                  className="inline-flex flex-col items-center cursor-pointer"
+                  href={`/jobs-listing?i=${encodeURIComponent(industry.name)}`}
+                  className="inline-flex flex-col items-center cursor-pointer hover:opacity-80 transition-opacity"
                   style={{ gap: "8px", padding: "8px 12px" }}
                 >
                   <Image
@@ -96,7 +98,7 @@ export function IndustriesSection() {
                   >
                     {industry.name}
                   </span>
-                </div>
+                </Link>
               ))}
             </div>
 

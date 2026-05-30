@@ -1,4 +1,5 @@
 import { Navbar } from "@/components/Navbar";
+import { AuthRedirect } from "@/components/AuthRedirect";
 import { HeroSection } from "@/components/HeroSection";
 import { JobSeekerSearch } from "@/components/JobSeekerSearch";
 import { FeaturedRoles } from "@/components/FeaturedRoles";
@@ -14,6 +15,7 @@ import { Footer } from "@/components/Footer";
 export default function Home() {
   return (
     <>
+      <AuthRedirect />
       <Navbar />
       <main>
         <HeroSection />

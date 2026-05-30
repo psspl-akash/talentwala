@@ -1,0 +1,54 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "For Employers" [ref=e12] [cursor=pointer]
+          - button "For Candidates" [ref=e14] [cursor=pointer]
+        - button "Post a Job" [ref=e16] [cursor=pointer]
+  - region "Notifications Alt+T"
+  - generic [ref=e19]:
+    - generic [ref=e21]:
+      - heading "Jobs for Freshers & Professionals" [level=1] [ref=e22]
+      - generic [ref=e23]:
+        - img "banner-image" [ref=e24]
+        - img "banner-industry" [ref=e25]
+        - img "banner-applications" [ref=e26]
+        - img "banner-verified" [ref=e27]
+        - img "banner-resume" [ref=e28]
+    - generic [ref=e30]:
+      - heading "Login" [level=2] [ref=e31]
+      - tablist [ref=e32]:
+        - tab "I’m an Employer" [ref=e33] [cursor=pointer]
+        - tab "I’m a Candidate" [selected] [ref=e34] [cursor=pointer]
+      - generic [ref=e35]:
+        - text: 
+        - tabpanel "I’m a Candidate" [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - generic [ref=e39]:
+                - text: Enter your mobile number
+                - generic [ref=e40]: "*"
+              - generic [ref=e41]:
+                - textbox "Enter phone number" [ref=e42]: "+91"
+                - 'button "India: + 91" [ref=e44] [cursor=pointer]'
+            - generic [ref=e47]:
+              - generic [ref=e50] [cursor=pointer]: 
+              - spinbutton [ref=e52]
+            - generic [ref=e54]:
+              - text: By clicking "Submit", you agree to Talentwale’s
+              - link "Terms," [ref=e55] [cursor=pointer]:
+                - /url: /user-candidate-agreement
+              - link "Privacy Policy" [ref=e56] [cursor=pointer]:
+                - /url: /privacy-policy
+              - text: ","
+              - link "Data Protection & Consent Policy," [ref=e57] [cursor=pointer]:
+                - /url: /data-protection-and-consent-policy
+              - text: and the DPDP Act, 2023, and consent to receive job alerts.
+            - button "Submit" [ref=e59] [cursor=pointer]
+  - link "Open helpline" [ref=e60] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e62]: Helpline

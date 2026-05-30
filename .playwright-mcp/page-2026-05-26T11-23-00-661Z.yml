@@ -1,0 +1,707 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e4]:
+      - link "Talentwale" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Talentwale" [ref=e7]
+      - generic [ref=e8]:
+        - link "For Employers" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+          - text: For Employers
+          - img [ref=e10]
+        - link "For Candidates" [ref=e12] [cursor=pointer]:
+          - /url: "#"
+          - text: For Candidates
+          - img [ref=e13]
+        - button "Post a Job" [ref=e15] [cursor=pointer]
+        - button "Login" [ref=e16] [cursor=pointer]
+  - main [ref=e17]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - 'heading "India''s #1 AI-Powered Job Platform for Manufacturing Sector." [level=1] [ref=e22]'
+        - generic [ref=e23]:
+          - heading "In which industry you are looking for job?" [level=3] [ref=e24]
+          - generic [ref=e25]:
+            - button "Engineering" [ref=e26] [cursor=pointer]
+            - button "Metal" [ref=e27] [cursor=pointer]
+            - button "Textile" [ref=e28] [cursor=pointer]
+            - button "Plastic" [ref=e29] [cursor=pointer]
+            - button "Food Processing" [ref=e30] [cursor=pointer]
+            - button "Chemicals" [ref=e31] [cursor=pointer]
+            - button "Other" [ref=e32] [cursor=pointer]
+          - button "Next" [ref=e34]
+      - generic [ref=e41]:
+        - img "Talentwale banner" [ref=e42]
+        - generic [ref=e44]:
+          - img [ref=e45]
+          - generic [ref=e48]: Engineering
+        - generic [ref=e50]:
+          - img [ref=e51]
+          - generic [ref=e54]: 10+ Years Experience
+        - generic [ref=e55]:
+          - img [ref=e56]
+          - generic [ref=e59]: Mumbai
+        - generic [ref=e60]:
+          - img [ref=e61]
+          - generic [ref=e66]: Procurement
+    - generic [ref=e68]:
+      - heading "Your dream job in Manufacturing Industry is just a step away." [level=2] [ref=e69]
+      - generic [ref=e70]:
+        - generic [ref=e71] [cursor=pointer]:
+          - img [ref=e72]
+          - generic [ref=e75]:
+            - paragraph [ref=e76]: SKILLS / COMPANY
+            - paragraph [ref=e77]: Select companies / skills / designations
+        - generic [ref=e78] [cursor=pointer]:
+          - img [ref=e79]
+          - generic [ref=e83]:
+            - paragraph [ref=e84]: INDUSTRY
+            - paragraph [ref=e85]: Select industries
+        - generic [ref=e86] [cursor=pointer]:
+          - img [ref=e87]
+          - generic [ref=e90]:
+            - paragraph [ref=e91]: LOCATION
+            - paragraph [ref=e92]: Select locations
+        - button "Search" [ref=e94] [cursor=pointer]
+    - generic [ref=e98]:
+      - article [ref=e99] [cursor=pointer]:
+        - img [ref=e101]
+        - generic [ref=e106]:
+          - heading "Leadership" [level=3] [ref=e107]
+          - paragraph [ref=e108]: Directors, Heads, VP and other leadership positions
+        - img [ref=e110]
+      - article [ref=e113] [cursor=pointer]:
+        - img [ref=e115]
+        - generic [ref=e118]:
+          - heading "Management" [level=3] [ref=e119]
+          - paragraph [ref=e120]: Managers, Team Leads & Department management roles
+        - img [ref=e122]
+      - article [ref=e125] [cursor=pointer]:
+        - img [ref=e127]
+        - generic [ref=e131]:
+          - heading "Executive/Engineer" [level=3] [ref=e132]
+          - paragraph [ref=e133]: Technical experts, engineers & professional contributors
+        - img [ref=e135]
+      - article [ref=e138] [cursor=pointer]:
+        - img [ref=e140]
+        - generic [ref=e143]:
+          - heading "Operator/Technician" [level=3] [ref=e144]
+          - paragraph [ref=e145]: Skilled operators handling technical & field operations
+        - img [ref=e147]
+    - generic [ref=e151]:
+      - heading "Industries work for you" [level=2] [ref=e152]
+      - generic [ref=e154]:
+        - generic [ref=e155] [cursor=pointer]:
+          - img "Paper" [ref=e156]
+          - generic [ref=e157]: Paper
+        - generic [ref=e158] [cursor=pointer]:
+          - img "Leather" [ref=e159]
+          - generic [ref=e160]: Leather
+        - generic [ref=e161] [cursor=pointer]:
+          - img "Jewellery" [ref=e162]
+          - generic [ref=e163]: Jewellery
+        - generic [ref=e164] [cursor=pointer]:
+          - img "Construction" [ref=e165]
+          - generic [ref=e166]: Construction
+        - generic [ref=e167] [cursor=pointer]:
+          - img "Automobile" [ref=e168]
+          - generic [ref=e169]: Automobile
+        - generic [ref=e170] [cursor=pointer]:
+          - img "Engineering" [ref=e171]
+          - generic [ref=e172]: Engineering
+        - generic [ref=e173] [cursor=pointer]:
+          - img "Metal" [ref=e174]
+          - generic [ref=e175]: Metal
+        - generic [ref=e176] [cursor=pointer]:
+          - img "Textile" [ref=e177]
+          - generic [ref=e178]: Textile
+        - generic [ref=e179] [cursor=pointer]:
+          - img "Plastic" [ref=e180]
+          - generic [ref=e181]: Plastic
+        - generic [ref=e182] [cursor=pointer]:
+          - img "Food Processing" [ref=e183]
+          - generic [ref=e184]: Food Processing
+        - generic [ref=e185] [cursor=pointer]:
+          - img "Chemicals" [ref=e186]
+          - generic [ref=e187]: Chemicals
+        - generic [ref=e188] [cursor=pointer]:
+          - img "Electronics" [ref=e189]
+          - generic [ref=e190]: Electronics
+        - generic [ref=e191] [cursor=pointer]:
+          - img "Pharmaceutical" [ref=e192]
+          - generic [ref=e193]: Pharmaceutical
+        - generic [ref=e194] [cursor=pointer]:
+          - img "Packaging" [ref=e195]
+          - generic [ref=e196]: Packaging
+        - generic [ref=e197] [cursor=pointer]:
+          - img "Electricals" [ref=e198]
+          - generic [ref=e199]: Electricals
+        - generic [ref=e200] [cursor=pointer]:
+          - img "Casting & Foundry" [ref=e201]
+          - generic [ref=e202]: Casting & Foundry
+        - generic [ref=e203] [cursor=pointer]:
+          - img "Cement" [ref=e204]
+          - generic [ref=e205]: Cement
+        - generic [ref=e206] [cursor=pointer]:
+          - img "Mining" [ref=e207]
+          - generic [ref=e208]: Mining
+        - generic [ref=e209] [cursor=pointer]:
+          - img "Petroleum" [ref=e210]
+          - generic [ref=e211]: Petroleum
+        - generic [ref=e212] [cursor=pointer]:
+          - img "Renewable Energy" [ref=e213]
+          - generic [ref=e214]: Renewable Energy
+        - generic [ref=e215] [cursor=pointer]:
+          - img "Appliances" [ref=e216]
+          - generic [ref=e217]: Appliances
+        - generic [ref=e218] [cursor=pointer]:
+          - img "Rubber" [ref=e219]
+          - generic [ref=e220]: Rubber
+        - generic [ref=e221] [cursor=pointer]:
+          - img "Furniture" [ref=e222]
+          - generic [ref=e223]: Furniture
+        - generic [ref=e224] [cursor=pointer]:
+          - img "Ceramics" [ref=e225]
+          - generic [ref=e226]: Ceramics
+        - generic [ref=e227] [cursor=pointer]:
+          - img "Glass" [ref=e228]
+          - generic [ref=e229]: Glass
+        - generic [ref=e230] [cursor=pointer]:
+          - img "Paper" [ref=e231]
+          - generic [ref=e232]: Paper
+        - generic [ref=e233] [cursor=pointer]:
+          - img "Leather" [ref=e234]
+          - generic [ref=e235]: Leather
+        - generic [ref=e236] [cursor=pointer]:
+          - img "Jewellery" [ref=e237]
+          - generic [ref=e238]: Jewellery
+        - generic [ref=e239] [cursor=pointer]:
+          - img "Construction" [ref=e240]
+          - generic [ref=e241]: Construction
+        - generic [ref=e242] [cursor=pointer]:
+          - img "Automobile" [ref=e243]
+          - generic [ref=e244]: Automobile
+        - generic [ref=e245] [cursor=pointer]:
+          - img "Engineering" [ref=e246]
+          - generic [ref=e247]: Engineering
+        - generic [ref=e248] [cursor=pointer]:
+          - img "Metal" [ref=e249]
+          - generic [ref=e250]: Metal
+        - generic [ref=e251] [cursor=pointer]:
+          - img "Textile" [ref=e252]
+          - generic [ref=e253]: Textile
+        - generic [ref=e254] [cursor=pointer]:
+          - img "Plastic" [ref=e255]
+          - generic [ref=e256]: Plastic
+        - generic [ref=e257] [cursor=pointer]:
+          - img "Food Processing" [ref=e258]
+          - generic [ref=e259]: Food Processing
+        - generic [ref=e260] [cursor=pointer]:
+          - img "Chemicals" [ref=e261]
+          - generic [ref=e262]: Chemicals
+        - generic [ref=e263] [cursor=pointer]:
+          - img "Electronics" [ref=e264]
+          - generic [ref=e265]: Electronics
+        - generic [ref=e266] [cursor=pointer]:
+          - img "Pharmaceutical" [ref=e267]
+          - generic [ref=e268]: Pharmaceutical
+        - generic [ref=e269] [cursor=pointer]:
+          - img "Packaging" [ref=e270]
+          - generic [ref=e271]: Packaging
+        - generic [ref=e272] [cursor=pointer]:
+          - img "Electricals" [ref=e273]
+          - generic [ref=e274]: Electricals
+        - generic [ref=e275] [cursor=pointer]:
+          - img "Casting & Foundry" [ref=e276]
+          - generic [ref=e277]: Casting & Foundry
+        - generic [ref=e278] [cursor=pointer]:
+          - img "Cement" [ref=e279]
+          - generic [ref=e280]: Cement
+        - generic [ref=e281] [cursor=pointer]:
+          - img "Mining" [ref=e282]
+          - generic [ref=e283]: Mining
+        - generic [ref=e284] [cursor=pointer]:
+          - img "Petroleum" [ref=e285]
+          - generic [ref=e286]: Petroleum
+        - generic [ref=e287] [cursor=pointer]:
+          - img "Renewable Energy" [ref=e288]
+          - generic [ref=e289]: Renewable Energy
+        - generic [ref=e290] [cursor=pointer]:
+          - img "Appliances" [ref=e291]
+          - generic [ref=e292]: Appliances
+        - generic [ref=e293] [cursor=pointer]:
+          - img "Rubber" [ref=e294]
+          - generic [ref=e295]: Rubber
+        - generic [ref=e296] [cursor=pointer]:
+          - img "Furniture" [ref=e297]
+          - generic [ref=e298]: Furniture
+        - generic [ref=e299] [cursor=pointer]:
+          - img "Ceramics" [ref=e300]
+          - generic [ref=e301]: Ceramics
+        - generic [ref=e302] [cursor=pointer]:
+          - img "Glass" [ref=e303]
+          - generic [ref=e304]: Glass
+        - generic [ref=e305] [cursor=pointer]:
+          - img "Paper" [ref=e306]
+          - generic [ref=e307]: Paper
+        - generic [ref=e308] [cursor=pointer]:
+          - img "Leather" [ref=e309]
+          - generic [ref=e310]: Leather
+        - generic [ref=e311] [cursor=pointer]:
+          - img "Jewellery" [ref=e312]
+          - generic [ref=e313]: Jewellery
+        - generic [ref=e314] [cursor=pointer]:
+          - img "Construction" [ref=e315]
+          - generic [ref=e316]: Construction
+        - generic [ref=e317] [cursor=pointer]:
+          - img "Automobile" [ref=e318]
+          - generic [ref=e319]: Automobile
+        - generic [ref=e320] [cursor=pointer]:
+          - img "Engineering" [ref=e321]
+          - generic [ref=e322]: Engineering
+        - generic [ref=e323] [cursor=pointer]:
+          - img "Metal" [ref=e324]
+          - generic [ref=e325]: Metal
+        - generic [ref=e326] [cursor=pointer]:
+          - img "Textile" [ref=e327]
+          - generic [ref=e328]: Textile
+        - generic [ref=e329] [cursor=pointer]:
+          - img "Plastic" [ref=e330]
+          - generic [ref=e331]: Plastic
+        - generic [ref=e332] [cursor=pointer]:
+          - img "Food Processing" [ref=e333]
+          - generic [ref=e334]: Food Processing
+        - generic [ref=e335] [cursor=pointer]:
+          - img "Chemicals" [ref=e336]
+          - generic [ref=e337]: Chemicals
+        - generic [ref=e338] [cursor=pointer]:
+          - img "Electronics" [ref=e339]
+          - generic [ref=e340]: Electronics
+        - generic [ref=e341] [cursor=pointer]:
+          - img "Pharmaceutical" [ref=e342]
+          - generic [ref=e343]: Pharmaceutical
+        - generic [ref=e344] [cursor=pointer]:
+          - img "Packaging" [ref=e345]
+          - generic [ref=e346]: Packaging
+        - generic [ref=e347] [cursor=pointer]:
+          - img "Electricals" [ref=e348]
+          - generic [ref=e349]: Electricals
+        - generic [ref=e350] [cursor=pointer]:
+          - img "Casting & Foundry" [ref=e351]
+          - generic [ref=e352]: Casting & Foundry
+        - generic [ref=e353] [cursor=pointer]:
+          - img "Cement" [ref=e354]
+          - generic [ref=e355]: Cement
+        - generic [ref=e356] [cursor=pointer]:
+          - img "Mining" [ref=e357]
+          - generic [ref=e358]: Mining
+        - generic [ref=e359] [cursor=pointer]:
+          - img "Petroleum" [ref=e360]
+          - generic [ref=e361]: Petroleum
+        - generic [ref=e362] [cursor=pointer]:
+          - img "Renewable Energy" [ref=e363]
+          - generic [ref=e364]: Renewable Energy
+        - generic [ref=e365] [cursor=pointer]:
+          - img "Appliances" [ref=e366]
+          - generic [ref=e367]: Appliances
+        - generic [ref=e368] [cursor=pointer]:
+          - img "Rubber" [ref=e369]
+          - generic [ref=e370]: Rubber
+        - generic [ref=e371] [cursor=pointer]:
+          - img "Furniture" [ref=e372]
+          - generic [ref=e373]: Furniture
+        - generic [ref=e374] [cursor=pointer]:
+          - img "Ceramics" [ref=e375]
+          - generic [ref=e376]: Ceramics
+        - generic [ref=e377] [cursor=pointer]:
+          - img "Glass" [ref=e378]
+          - generic [ref=e379]: Glass
+    - generic [ref=e387]:
+      - generic [ref=e388]:
+        - heading "Latest Jobs" [level=2] [ref=e389]
+        - generic [ref=e391]: Popular Departments
+      - generic [ref=e392]:
+        - button "All" [ref=e393]
+        - button "Production" [ref=e394]
+        - button "Design" [ref=e395]
+        - button "Maintenance" [ref=e396]
+        - button "Store / Inventory" [ref=e397]
+        - button "Research & Development" [ref=e398]
+        - button "Sales" [ref=e399]
+        - button "Executive Management" [ref=e400]
+        - button "Warehouse" [ref=e401]
+        - button "Finance & Accounts" [ref=e402]
+        - button "Marketing" [ref=e403]
+        - button "Purchase" [ref=e404]
+        - button "Engineering" [ref=e405]
+        - button "Quality" [ref=e406]
+        - button "Automation" [ref=e407]
+        - button "Logistics & Fleet" [ref=e408]
+        - button "Supply Chain" [ref=e409]
+        - button "Human Resources" [ref=e410]
+        - button "EHS" [ref=e411]
+        - button "Tool Room" [ref=e412]
+        - button "Calibration" [ref=e413]
+        - button "EDP / IT" [ref=e414]
+        - button "Admin" [ref=e415]
+      - generic [ref=e416]:
+        - generic [ref=e417]:
+          - generic [ref=e418]:
+            - generic [ref=e419]:
+              - img "Acro Tech Centre Pvt Ltd logo" [ref=e420]
+              - generic [ref=e421]:
+                - paragraph [ref=e422]: Production Manager
+                - paragraph [ref=e423]: Acro Tech Centre Pvt Ltd
+            - generic [ref=e424]: Sponsored
+          - generic [ref=e425]:
+            - generic [ref=e426]: Ahmedabad
+            - generic [ref=e427]: 5-10 Years
+            - generic [ref=e428]: ₹4-6 LPA
+            - generic [ref=e429]: Production
+          - generic [ref=e430]:
+            - generic [ref=e431]: Posted 2 days ago
+            - generic [ref=e432]: 2 Vacancies
+        - generic [ref=e433]:
+          - generic [ref=e435]:
+            - img "Kanhai Foods Limited logo" [ref=e436]
+            - generic [ref=e437]:
+              - paragraph [ref=e438]: QA Engineer
+              - paragraph [ref=e439]: Kanhai Foods Limited
+          - generic [ref=e440]:
+            - generic [ref=e441]: Surat
+            - generic [ref=e442]: 2-5 Years
+            - generic [ref=e443]: ₹3-5 LPA
+            - generic [ref=e444]: Quality
+          - generic [ref=e445]:
+            - generic [ref=e446]: Posted 1 day ago
+            - generic [ref=e447]: 3 Vacancies
+        - generic [ref=e448]:
+          - generic [ref=e450]:
+            - img "Globe Star Engineers India Pvt Ltd logo" [ref=e451]
+            - generic [ref=e452]:
+              - paragraph [ref=e453]: Maintenance Technician
+              - paragraph [ref=e454]: Globe Star Engineers India Pvt Ltd
+          - generic [ref=e455]:
+            - generic [ref=e456]: Mumbai
+            - generic [ref=e457]: 3-7 Years
+            - generic [ref=e458]: ₹2-4 LPA
+            - generic [ref=e459]: Maintenance
+          - generic [ref=e460]:
+            - generic [ref=e461]: Posted 3 days ago
+            - generic [ref=e462]: 5 Vacancies
+        - generic [ref=e463]:
+          - generic [ref=e465]:
+            - img "Multiplast Polymer Private Limited logo" [ref=e466]
+            - generic [ref=e467]:
+              - paragraph [ref=e468]: Sales Executive
+              - paragraph [ref=e469]: Multiplast Polymer Private Limited
+          - generic [ref=e470]:
+            - generic [ref=e471]: Delhi
+            - generic [ref=e472]: 1-3 Years
+            - generic [ref=e473]: ₹2.5-4 LPA
+            - generic [ref=e474]: Sales
+          - generic [ref=e475]:
+            - generic [ref=e476]: Posted Today
+            - generic [ref=e477]: 4 Vacancies
+        - generic [ref=e478]:
+          - generic [ref=e480]:
+            - img "Heavy Metal & Tubes (India) Pvt. Ltd. logo" [ref=e481]
+            - generic [ref=e482]:
+              - paragraph [ref=e483]: Purchase Officer
+              - paragraph [ref=e484]: Heavy Metal & Tubes (India) Pvt. Ltd.
+          - generic [ref=e485]:
+            - generic [ref=e486]: Pune
+            - generic [ref=e487]: 2-4 Years
+            - generic [ref=e488]: ₹3-5 LPA
+            - generic [ref=e489]: Purchase
+          - generic [ref=e490]:
+            - generic [ref=e491]: Posted 5 days ago
+            - generic [ref=e492]: 1 Vacancy
+        - generic [ref=e493]:
+          - generic [ref=e494]:
+            - generic [ref=e495]:
+              - img "Siskon Ventures Pvt. Ltd. logo" [ref=e496]
+              - generic [ref=e497]:
+                - paragraph [ref=e498]: HR Manager
+                - paragraph [ref=e499]: Siskon Ventures Pvt. Ltd.
+            - generic [ref=e500]: Sponsored
+          - generic [ref=e501]:
+            - generic [ref=e502]: Rajkot
+            - generic [ref=e503]: 4-8 Years
+            - generic [ref=e504]: ₹4-7 LPA
+            - generic [ref=e505]: Human Resources
+          - generic [ref=e506]:
+            - generic [ref=e507]: Posted 1 week ago
+            - generic [ref=e508]: 2 Vacancies
+    - generic [ref=e512]:
+      - heading "Turn Your Skills Into Opportunities" [level=2] [ref=e513]
+      - paragraph [ref=e514]: Discover a platform built to connect you with the right employers, faster and smarter.
+      - generic [ref=e515]:
+        - heading "Why Join Us?" [level=3] [ref=e516]
+        - list [ref=e517]:
+          - listitem [ref=e518]: Access Diverse Opportunities across leading industries that match your skills and aspirations.
+          - listitem [ref=e519]: Apply with Ease using our intuitive, mobile-friendly interface.
+          - listitem [ref=e520]: Showcase Your Profile with a professional, standout resume.
+          - listitem [ref=e521]: Get Tailored Job Matches designed to fit your career goals.
+          - listitem [ref=e522]: Connect Directly With Employers for a faster, smoother hiring journey.
+      - button "Know More ↗" [ref=e523] [cursor=pointer]
+    - generic [ref=e525]:
+      - generic [ref=e526]:
+        - heading "Discover jobs across popular companies" [level=2] [ref=e527]
+        - paragraph [ref=e528]: Select a company to explore all available opportunities!
+      - generic [ref=e529]:
+        - generic [ref=e530] [cursor=pointer]:
+          - generic [ref=e533]: TH
+          - paragraph [ref=e534]: Themis Automation Private Limited
+          - paragraph [ref=e535]: 10 Jobs / 19 Vacancies
+        - generic [ref=e536] [cursor=pointer]:
+          - img "Heavy Metal & Tubes (India) Pvt. Ltd." [ref=e538]
+          - paragraph [ref=e539]: Heavy Metal & Tubes (India) Pvt. Ltd.
+          - paragraph [ref=e540]: 7 Jobs / 20 Vacancies
+        - generic [ref=e541] [cursor=pointer]:
+          - img "Siskon Ventures Pvt. Ltd." [ref=e543]
+          - paragraph [ref=e544]: Siskon Ventures Pvt. Ltd.
+          - paragraph [ref=e545]: 7 Jobs / 11 Vacancies
+        - generic [ref=e546] [cursor=pointer]:
+          - img "Multiplast Polymer Private Limited" [ref=e548]
+          - paragraph [ref=e549]: Multiplast Polymer Private Limited
+          - paragraph [ref=e550]: 7 Jobs / 7 Vacancies
+        - generic [ref=e551] [cursor=pointer]:
+          - generic [ref=e554]: AL
+          - paragraph [ref=e555]: Alteem Tech Pvt Ltd
+          - paragraph [ref=e556]: 6 Jobs / 13 Vacancies
+        - generic [ref=e557] [cursor=pointer]:
+          - img "Kanhai Foods Limited" [ref=e559]
+          - paragraph [ref=e560]: Kanhai Foods Limited
+          - paragraph [ref=e561]: 6 Jobs / 8 Vacancies
+        - generic [ref=e562] [cursor=pointer]:
+          - generic [ref=e565]: FL
+          - paragraph [ref=e566]: Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - paragraph [ref=e567]: 6 Jobs / 6 Vacancies
+        - generic [ref=e568] [cursor=pointer]:
+          - generic [ref=e571]: KT
+          - paragraph [ref=e572]: Ktex Nonwovens Pvt Ltd
+          - paragraph [ref=e573]: 5 Jobs / 10 Vacancies
+        - generic [ref=e574] [cursor=pointer]:
+          - img "Yash Filters Private Limited" [ref=e576]
+          - paragraph [ref=e577]: Yash Filters Private Limited
+          - paragraph [ref=e578]: 4 Jobs / 7 Vacancies
+        - generic [ref=e579] [cursor=pointer]:
+          - generic [ref=e582]: AA
+          - paragraph [ref=e583]: Aashi Group
+          - paragraph [ref=e584]: 3 Jobs / 6 Vacancies
+        - generic [ref=e585] [cursor=pointer]:
+          - generic [ref=e588]: CO
+          - paragraph [ref=e589]: Conquest Engineering Private Limited
+          - paragraph [ref=e590]: 3 Jobs / 5 Vacancies
+        - generic [ref=e591] [cursor=pointer]:
+          - generic [ref=e594]: SH
+          - paragraph [ref=e595]: SHRIKE INTERNATIONAL
+          - paragraph [ref=e596]: 3 Jobs / 3 Vacancies
+        - generic [ref=e597] [cursor=pointer]:
+          - generic [ref=e600]: AK
+          - paragraph [ref=e601]: Akar Industries
+          - paragraph [ref=e602]: 3 Jobs / 3 Vacancies
+        - generic [ref=e603] [cursor=pointer]:
+          - generic [ref=e606]: UN
+          - paragraph [ref=e607]: Unison Controls Pvt Ltd
+          - paragraph [ref=e608]: 2 Jobs / 35 Vacancies
+    - generic [ref=e612]:
+      - heading "Hire the Right Talent, Faster and Smarter" [level=2] [ref=e613]
+      - paragraph [ref=e614]: Empower your hiring with intelligent tools, targeted filters, and a pool of pre-qualified candidates ready to contribute.
+      - generic [ref=e615]:
+        - heading "Why Choose Us?" [level=3] [ref=e616]
+        - list [ref=e617]:
+          - listitem [ref=e618]: Access Qualified Talent Instantly from diverse industries and skill levels.
+          - listitem [ref=e619]: Streamline Your Hiring with an efficient, end-to-end recruitment process.
+          - listitem [ref=e620]: Boost Your Employer Brand with customizable, standout company profiles.
+          - listitem [ref=e621]: Recruit Cost-Effectively with solutions tailored to your hiring needs.
+          - listitem [ref=e622]: Simplify Communication & Scheduling for a smoother candidate experience.
+      - button "Know More ↗" [ref=e623] [cursor=pointer]
+    - generic [ref=e625]:
+      - heading "Top companies trust us" [level=2] [ref=e626]
+      - generic [ref=e627]:
+        - button "Large Scale Industries" [ref=e628]
+        - button "Medium Scale Industries" [ref=e629]
+        - button "Small Scale Industries" [ref=e630]
+      - paragraph [ref=e632]: Actively hiring for 29 Jobs / 54 Vacancies
+      - generic [ref=e633]:
+        - img "Agile Machineries Pvt Ltd" [ref=e635]
+        - img "Clean Combustion Pvt Ltd." [ref=e637]
+        - img "Metal Products" [ref=e639]
+        - img "Parth Equipment Ltd." [ref=e641]
+        - img "Globe Star Engineers India Pvt Ltd" [ref=e643]
+        - img "NuGen Machineries Ltd" [ref=e645]
+        - img "Acro Tech Centre Pvt Ltd" [ref=e647]
+        - img "CTM Technical Textiles Limited" [ref=e649]
+        - img "Parasmani Engineering" [ref=e651]
+        - img "Bronco Buildwell Pvt. Ltd." [ref=e653]
+    - generic [ref=e655]:
+      - heading "What our Customers say" [level=2] [ref=e656]
+      - generic [ref=e657]:
+        - generic [ref=e659]:
+          - paragraph [ref=e660]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry's unique workforce needs.”
+          - generic [ref=e661]:
+            - img "Mr. Jagdish" [ref=e663]
+            - generic [ref=e664]:
+              - paragraph [ref=e665]: Mr. Jagdish
+              - paragraph [ref=e666]: General Manager, Kanhai Foods Ltd.
+        - generic [ref=e667]:
+          - button "Previous testimonial" [ref=e668] [cursor=pointer]:
+            - img [ref=e669]
+          - generic [ref=e671]:
+            - button "Go to testimonial 1" [ref=e672] [cursor=pointer]
+            - button "Go to testimonial 2" [ref=e673] [cursor=pointer]
+            - button "Go to testimonial 3" [ref=e674] [cursor=pointer]
+            - button "Go to testimonial 4" [ref=e675] [cursor=pointer]
+            - button "Go to testimonial 5" [ref=e676] [cursor=pointer]
+            - button "Go to testimonial 6" [ref=e677] [cursor=pointer]
+          - button "Next testimonial" [ref=e678] [cursor=pointer]:
+            - img [ref=e679]
+    - generic [ref=e685]:
+      - heading "Create your free job profile on talentwale.com today and unlock exclusive career opportunities pursued by industry peers" [level=2] [ref=e686]
+      - button "Register Now" [ref=e687] [cursor=pointer]:
+        - text: Register Now
+        - img [ref=e688]
+  - contentinfo [ref=e691]:
+    - generic [ref=e692]:
+      - generic [ref=e693]:
+        - generic [ref=e694]:
+          - heading "Jobs by Industries" [level=3] [ref=e695]
+          - list [ref=e696]:
+            - listitem [ref=e697]:
+              - link "Engineering" [ref=e698] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e699]:
+              - link "Metal" [ref=e700] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e701]:
+              - link "Textile" [ref=e702] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e703]:
+              - link "Plastic" [ref=e704] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e705]:
+              - link "Food Processing" [ref=e706] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e707]:
+              - link "Chemicals" [ref=e708] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e709]:
+              - link "Electronics" [ref=e710] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e711]:
+              - link "Pharmaceutical" [ref=e712] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e713]:
+              - link "Packaging" [ref=e714] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e715]:
+              - link "Electricals" [ref=e716] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e717]:
+              - link "Casting & Foundry" [ref=e718] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e719]:
+              - link "Cement" [ref=e720] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e721]:
+          - heading "Jobs by Locations" [level=3] [ref=e722]
+          - list [ref=e723]:
+            - listitem [ref=e724]:
+              - link "Jobs in Ahmedabad" [ref=e725] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e726]:
+              - link "Jobs in Dahod" [ref=e727] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e728]:
+              - link "Jobs in Gandhinagar" [ref=e729] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e730]:
+              - link "Jobs in Mumbai City" [ref=e731] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e732]:
+              - link "Jobs in New Delhi" [ref=e733] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e734]:
+              - link "Jobs in Raipur" [ref=e735] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e736]:
+              - link "Jobs in Rajkot" [ref=e737] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e738]:
+              - link "Jobs in Surat" [ref=e739] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e740]:
+              - link "Jobs in Thane" [ref=e741] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e742]:
+              - link "Jobs in Udaipur" [ref=e743] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=e744]:
+        - generic [ref=e745]:
+          - link "Talentwale" [ref=e746] [cursor=pointer]:
+            - /url: /
+            - img "Talentwale" [ref=e747]
+          - paragraph [ref=e748]: Welcome to India's first artificial intelligence-powered job platform designed exclusively for the manufacturing and industrial sectors.
+          - list [ref=e749]:
+            - listitem [ref=e750]:
+              - link "LinkedIn" [ref=e751] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e752]
+            - listitem [ref=e754]:
+              - link "Instagram" [ref=e755] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e756]
+            - listitem [ref=e758]:
+              - link "Facebook" [ref=e759] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e760]
+            - listitem [ref=e762]:
+              - link "YouTube" [ref=e763] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e764]
+        - generic [ref=e766]:
+          - heading "Useful Links" [level=3] [ref=e767]
+          - list [ref=e768]:
+            - listitem [ref=e769]:
+              - link "About us" [ref=e770] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e771]:
+              - link "Terms & Conditions" [ref=e772] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e773]:
+              - link "Privacy Policy" [ref=e774] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e775]:
+              - link "Contact us" [ref=e776] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e777]:
+              - link "For Agencies" [ref=e778] [cursor=pointer]:
+                - /url: "#"
+                - text: For Agencies
+                - img [ref=e779]
+        - generic [ref=e781]:
+          - generic [ref=e782]:
+            - 'heading "For Employers : Hire on the go" [level=4] [ref=e783]'
+            - paragraph [ref=e784]: Get real time updates on our App
+            - generic [ref=e785]:
+              - generic [ref=e786]:
+                - img [ref=e787]
+                - generic [ref=e789]: Google Play
+              - generic [ref=e790]:
+                - img [ref=e791]
+                - generic [ref=e793]: App Store
+          - generic [ref=e794]:
+            - 'heading "For Candidates : Apply on the go" [level=4] [ref=e795]'
+            - paragraph [ref=e796]: Get real time updates on our App
+            - generic [ref=e797]:
+              - generic [ref=e798]:
+                - img [ref=e799]
+                - generic [ref=e801]: Google Play
+              - generic [ref=e802]:
+                - img [ref=e803]
+                - generic [ref=e805]: App Store
+      - paragraph [ref=e806]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - button "Open Next.js Dev Tools" [ref=e812] [cursor=pointer]:
+    - img [ref=e813]

@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "For Employers" [ref=e12] [cursor=pointer]
+          - button "For Candidates" [ref=e14] [cursor=pointer]
+        - button "Post a Job" [ref=e16] [cursor=pointer]
+  - region "Notifications Alt+T"
+  - generic [ref=e19]:
+    - generic [ref=e21]:
+      - heading "Industrial Hiring. Simplified." [level=1] [ref=e63]
+      - generic [ref=e23]:
+        - img "banner-employer" [ref=e64]
+        - img "find candidate" [ref=e65]
+        - img "job alerts" [ref=e66]
+        - img "trusted job posts" [ref=e67]
+        - img "resume access" [ref=e68]
+    - generic [ref=e30]:
+      - heading "Login" [level=2] [ref=e31]
+      - tablist [ref=e32]:
+        - tab "I’m an Employer" [active] [selected] [ref=e33] [cursor=pointer]
+        - tab "I’m a Candidate" [ref=e34] [cursor=pointer]
+      - generic [ref=e35]:
+        - tabpanel "I’m an Employer" [ref=e69]:
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - text: Email Address
+                - generic [ref=e73]: "*"
+              - textbox "Enter email" [ref=e74]
+            - generic [ref=e75]:
+              - generic [ref=e76]:
+                - text: Password
+                - generic [ref=e77]: "*"
+              - textbox "Your password" [ref=e79]
+              - generic [ref=e80]: Forgot Password?
+            - generic [ref=e82]:
+              - generic [ref=e85] [cursor=pointer]: 
+              - spinbutton [ref=e87]
+            - button "Login" [ref=e89] [cursor=pointer]
+            - paragraph [ref=e91]:
+              - text: New to talentwale.com?
+              - link "Create an employer account" [ref=e92] [cursor=pointer]:
+                - /url: /employer-signup
+        - text: 
+  - link "Open helpline" [ref=e60] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e62]: Helpline

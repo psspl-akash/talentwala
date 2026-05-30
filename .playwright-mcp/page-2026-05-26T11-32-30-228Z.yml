@@ -1,0 +1,188 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "For Employers" [ref=e12] [cursor=pointer]
+          - button "For Candidates" [ref=e14] [cursor=pointer]
+        - generic [ref=e15]:
+          - button "Post a Job" [ref=e16] [cursor=pointer]
+          - button "Login" [ref=e17] [cursor=pointer]
+  - main [ref=e18]:
+    - region "Notifications Alt+T"
+    - heading "Contact Us" [level=1] [ref=e22]
+    - generic [ref=e25]:
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - heading "Let’s Get In Touch!" [level=2] [ref=e29]
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - generic [ref=e32]:
+                - text: Full Name
+                - generic [ref=e33]: "*"
+              - textbox "Enter full name" [ref=e34]
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - text: Email Address
+                - generic [ref=e37]: "*"
+              - textbox "Enter email address" [ref=e38]
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - text: Phone Number
+                - generic [ref=e41]: "*"
+              - generic [ref=e42]: Select country flag and enter phone number.
+              - generic [ref=e43]:
+                - textbox "Enter phone number" [ref=e44]: "+91"
+                - 'button "India: + 91" [ref=e46] [cursor=pointer]'
+            - generic [ref=e49]:
+              - generic [ref=e50]: Message
+              - textbox "Write your message..." [ref=e51]
+            - button "Send Message" [ref=e53] [cursor=pointer]
+        - generic [ref=e55]:
+          - heading "We’re Here to Help!" [level=3] [ref=e56]
+          - figure [ref=e57]:
+            - img "get in touch"
+          - paragraph [ref=e58]: Our team is just a message away — whether you’re a candidate or an employer, we’ll make sure your query reaches the right person.
+      - generic [ref=e60]:
+        - generic [ref=e64]:
+          - figure [ref=e65]:
+            - generic [ref=e66]: 
+          - generic [ref=e67]:
+            - heading "Contact" [level=3] [ref=e68]
+            - paragraph [ref=e69]:
+              - generic [ref=e70]: "Helpline:"
+              - link "+91-89 89 89 66 88" [ref=e71] [cursor=pointer]:
+                - /url: "tel: +918989896688"
+            - paragraph [ref=e72]:
+              - generic [ref=e73]: "For Sales:"
+              - link "+91-89 80 866 866" [ref=e74] [cursor=pointer]:
+                - /url: "tel: +918980866866"
+        - generic [ref=e78]:
+          - figure [ref=e79]:
+            - generic [ref=e80]: 
+          - generic [ref=e81]:
+            - heading "Social Connect" [level=3] [ref=e82]
+            - list [ref=e83]:
+              - listitem [ref=e84]:
+                - link [ref=e85] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/talentwale/
+              - listitem [ref=e86]:
+                - link [ref=e87] [cursor=pointer]:
+                  - /url: https://www.instagram.com/talentwale.official/
+              - listitem [ref=e88]:
+                - link [ref=e89] [cursor=pointer]:
+                  - /url: https://www.facebook.com/talentwale.official
+              - listitem [ref=e90]:
+                - link [ref=e91] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@TalentwaleOfficial
+        - generic [ref=e95]:
+          - figure [ref=e96]:
+            - generic [ref=e97]: 
+          - generic [ref=e98]:
+            - heading "Working Hours (IST)" [level=3] [ref=e99]
+            - paragraph [ref=e100]: "Monday–Friday: 10:00 AM – 6:00 PM"
+            - paragraph [ref=e101]: "Weekends & Public Holidays: Closed"
+        - generic [ref=e105]:
+          - figure [ref=e106]:
+            - generic [ref=e107]: 
+          - generic [ref=e108]:
+            - heading "Email" [level=3] [ref=e109]
+            - paragraph [ref=e110]:
+              - text: "General Inquiries:"
+              - link "hello@talentwale.com" [ref=e111] [cursor=pointer]:
+                - /url: "mailto: hello@talentwale.com"
+            - paragraph [ref=e112]:
+              - text: "Privacy & Data Requests:"
+              - link "privacy@talentwale.com" [ref=e113] [cursor=pointer]:
+                - /url: "mailto: privacy@talentwale.com"
+            - paragraph [ref=e114]:
+              - text: "Legal & Terms:"
+              - link "legal@talentwale.com" [ref=e115] [cursor=pointer]:
+                - /url: "mailto: legal@talentwale.com"
+        - generic [ref=e119]:
+          - figure [ref=e120]:
+            - generic [ref=e121]: 
+          - generic [ref=e122]:
+            - heading "Support" [level=3] [ref=e123]
+            - paragraph [ref=e124]:
+              - text: For real-time support, click the chat icon at the bottom-right of our website during office hours, or submit a ticket at
+              - link "helpdesk@talentwale.com" [ref=e125] [cursor=pointer]:
+                - /url: "mailto: helpdesk@talentwale.com"
+  - contentinfo [ref=e126]:
+    - generic [ref=e127]:
+      - generic [ref=e128]:
+        - generic [ref=e129]:
+          - heading "Jobs by Industries" [level=3] [ref=e130]
+          - generic:
+            - list
+        - generic [ref=e131]:
+          - heading "Jobs by Locations" [level=3] [ref=e132]
+          - generic:
+            - list
+      - generic [ref=e133]:
+        - generic [ref=e134]:
+          - link "footer-logo" [ref=e135] [cursor=pointer]:
+            - /url: /
+            - img "footer-logo"
+          - paragraph [ref=e136]: Welcome to India’s first artificial intelligence-powered job platform designed exclusively for the manufacturing and industrial sectors.
+          - list [ref=e137]:
+            - listitem [ref=e138]:
+              - link [ref=e139] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/talentwale/
+            - listitem [ref=e140]:
+              - link [ref=e141] [cursor=pointer]:
+                - /url: https://www.instagram.com/talentwale.official/
+            - listitem [ref=e142]:
+              - link [ref=e143] [cursor=pointer]:
+                - /url: https://www.facebook.com/talentwale.official
+            - listitem [ref=e144]:
+              - link [ref=e145] [cursor=pointer]:
+                - /url: https://www.youtube.com/@TalentwaleOfficial
+        - generic [ref=e146]:
+          - heading "Useful Links" [level=3] [ref=e147]
+          - list [ref=e148]:
+            - listitem [ref=e149]:
+              - link "About us" [ref=e150] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e151]:
+              - link "Terms & Conditions" [ref=e152] [cursor=pointer]:
+                - /url: /terms-and-conditions
+            - listitem [ref=e153]:
+              - link "Privacy Policy" [ref=e154] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e155]:
+              - link "Contact us" [ref=e156] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=e157]:
+              - link "For Agencies " [ref=e158] [cursor=pointer]:
+                - /url: /agency-login
+                - text: For Agencies
+                - generic [ref=e159]: 
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - 'heading "For Employers : Hire on the go" [level=4] [ref=e162]'
+            - paragraph [ref=e163]: Get real time updates on our App
+            - generic [ref=e164]:
+              - link "Get it on Google Play":
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.employer.employer
+                - img "Get it on Google Play"
+              - link "Download on the App Store":
+                - /url: https://apps.apple.com/us/app/talentwale-employer/id6757378998
+                - img "Download on the App Store"
+          - generic [ref=e166]:
+            - 'heading "For Candidates : Apply on the go" [level=4] [ref=e167]'
+            - paragraph [ref=e168]: Get real time updates on our App
+            - generic [ref=e169]:
+              - link "Get it on Google Play":
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.jobseeker
+                - img "Get it on Google Play"
+              - link "Download on the App Store":
+                - /url: https://apps.apple.com/in/app/talentwale-jobseeker/id6752120066
+                - img "Download on the App Store"
+      - paragraph [ref=e171]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - link "Open helpline" [ref=e172] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e174]: Helpline

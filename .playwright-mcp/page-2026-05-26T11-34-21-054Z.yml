@@ -1,0 +1,256 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "For Employers" [ref=e12] [cursor=pointer]
+          - generic [ref=e13]:
+            - button "For Candidates" [expanded] [ref=e14] [cursor=pointer]
+            - generic "For Candidates" [ref=e15]:
+              - link "Search Job" [ref=e16] [cursor=pointer]:
+                - /url: /
+              - link "How It Works" [ref=e17] [cursor=pointer]:
+                - /url: /candidate-how-its-work
+              - text: 
+              - link "Join as a Candidate" [ref=e18] [cursor=pointer]:
+                - /url: /candidate-registration
+              - link "Join as an Intern Coming Soon" [ref=e19] [cursor=pointer]:
+                - /url: /about-us
+                - text: Join as an Intern
+                - generic [ref=e20]: Coming Soon
+        - generic [ref=e21]:
+          - button "Post a Job" [ref=e22] [cursor=pointer]
+          - button "Login" [ref=e23] [cursor=pointer]
+  - main [ref=e24]:
+    - heading "About Us" [level=1] [ref=e28]
+    - generic [ref=e31]:
+      - img "why-us" [ref=e33]
+      - generic [ref=e34]:
+        - heading "Why Us ?" [level=3] [ref=e35]
+        - heading "Why Should You Choose Talentwale.com?" [level=2] [ref=e36]
+        - paragraph [ref=e37]:
+          - link "Talentwale.com" [ref=e38] [cursor=pointer]:
+            - /url: https://talentwale.com
+          - text: is India’s exclusive recruitment portal dedicated to the manufacturing sector, specially crafted for Executive to CXO level hiring. Whether you're a growing SME or a large industrial group, we simplify your hiring process with a sharp focus on leadership and strategic roles across engineering, operations, supply chain, production, quality, R&D, finance, HR, and more.
+        - paragraph [ref=e39]: We specialize in catering to the unique hiring needs of manufacturing businesses—across verticals like metal, plastic, chemical, textile, food, pharma, auto components, machinery, and many others.
+        - paragraph [ref=e40]: With a highly curated talent pool, verified profiles, industry-aligned filters, and end-to-end recruitment support, Talentwale ensures that only relevant and qualified professionals connect with your organization.
+    - generic [ref=e42]:
+      - heading "What Makes Us Different?" [level=2] [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e47]:
+          - figure [ref=e48]:
+            - generic [ref=e49]: 
+          - heading "Industry-Exclusive Platform for Manufacturing Domain" [level=4] [ref=e50]
+        - generic [ref=e53]:
+          - figure [ref=e54]:
+            - generic [ref=e55]: 
+          - heading "Executive to CXO-Focused Talent Pool" [level=4] [ref=e56]
+        - generic [ref=e59]:
+          - figure [ref=e60]:
+            - generic [ref=e61]: 
+          - heading "Domain Expertise in Engineering & Industrial Hiring" [level=4] [ref=e62]
+        - generic [ref=e65]:
+          - figure [ref=e66]:
+            - generic [ref=e67]: 
+          - heading "Verified Profiles & Company-Matching Algorithms" [level=4] [ref=e68]
+        - generic [ref=e71]:
+          - figure [ref=e72]:
+            - generic [ref=e73]: 
+          - heading "Custom Filters for Skills, Experience, Region & Sector" [level=4] [ref=e74]
+        - generic [ref=e77]:
+          - figure [ref=e78]:
+            - generic [ref=e79]: 
+          - heading "Strong Network of Industrial HRs, Recruiters & Decision-Makers" [level=4] [ref=e80]
+    - generic [ref=e83]:
+      - generic [ref=e84]:
+        - heading "Hire Smart, Grow Faster" [level=2] [ref=e85]
+        - paragraph [ref=e86]: Our team works closely with manufacturing companies to understand their culture, growth goals, and department-specific requirements. From job posting to shortlisting to interviews, Talentwale provides personalized support to ensure faster closures and better hiring outcomes.
+        - paragraph [ref=e87]: We also assist candidates with career guidance, resume building, and industry-specific visibility to land the right leadership roles.
+        - paragraph [ref=e88]: Whether you are hiring for a Plant Head, GM of Operations, Design Manager, or Chief Financial Officer, Talentwale is your go-to destination.
+      - generic [ref=e89]:
+        - img "hire-smart" [ref=e91]
+        - generic [ref=e92]:
+          - img "hire-grow" [ref=e94]
+          - img "hire-job-posting" [ref=e96]
+    - generic [ref=e99]:
+      - img "your-vision-our-platform" [ref=e101]
+      - generic [ref=e102]:
+        - heading "Your Vision, Our Platform" [level=2] [ref=e103]
+        - generic [ref=e104]:
+          - paragraph [ref=e105]: Partner With Talentwale
+          - paragraph [ref=e106]: If you’re an industrial recruiter, staffing agency, or domain-specific consultant, Talentwale invites you to collaborate with us. We offer a smart platform to expand your reach and place talent faster—without wasting time on irrelevant profiles.
+        - list [ref=e107]:
+          - listitem [ref=e108]: Get access to genuine job opportunities and inquiries
+          - listitem [ref=e109]: Use our industrial domain filters for high-precision search
+          - listitem [ref=e110]: Build your brand visibility among factory owners and HRs
+          - listitem [ref=e111]: Manage multiple hiring mandates from a single dashboard
+        - paragraph [ref=e112]: Join us in reshaping the recruitment landscape of India's manufacturing sector.
+    - generic [ref=e114]:
+      - heading "Frequently Asked Questions" [level=3] [ref=e115]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - heading "What is Talentwale? " [level=4] [ref=e119]:
+              - button "What is Talentwale? " [expanded] [ref=e120] [cursor=pointer]
+            - generic [ref=e122]: Talentwale is a dedicated recruitment portal for the manufacturing industry, focused on mid to senior-level and leadership hiring.
+          - heading "Who can use Talentwale? " [level=4] [ref=e124]:
+            - button "Who can use Talentwale? " [ref=e125] [cursor=pointer]
+          - heading "How do I sign up for Talentwale? " [level=4] [ref=e127]:
+            - button "How do I sign up for Talentwale? " [ref=e128] [cursor=pointer]
+          - heading "What are the benefits of using Talentwale? " [level=4] [ref=e130]:
+            - button "What are the benefits of using Talentwale? " [ref=e131] [cursor=pointer]
+          - heading "How do I contact customer support? " [level=4] [ref=e133]:
+            - button "How do I contact customer support? " [ref=e134] [cursor=pointer]
+        - generic [ref=e135]:
+          - heading "How does Talentwale work? " [level=2] [ref=e137]:
+            - button "How does Talentwale work? " [ref=e138] [cursor=pointer]
+          - heading "Is Talentwale available across India? " [level=2] [ref=e140]:
+            - button "Is Talentwale available across India? " [ref=e141] [cursor=pointer]
+          - heading "Is there a fee to use Talentwale? " [level=2] [ref=e143]:
+            - button "Is there a fee to use Talentwale? " [ref=e144] [cursor=pointer]
+          - heading "Can I manage multiple job listings or companies? " [level=2] [ref=e146]:
+            - button "Can I manage multiple job listings or companies? " [ref=e147] [cursor=pointer]
+          - heading "How does Talentwale protect my data? " [level=2] [ref=e149]:
+            - button "How does Talentwale protect my data? " [ref=e150] [cursor=pointer]
+  - contentinfo [ref=e151]:
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - heading "Jobs by Industries" [level=3] [ref=e155]
+          - list [ref=e157]:
+            - listitem [ref=e158]:
+              - link "Engineering" [ref=e159] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e160]:
+              - link "Metal" [ref=e161] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e162]:
+              - link "Textile" [ref=e163] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e164]:
+              - link "Plastic" [ref=e165] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e166]:
+              - link "Food Processing" [ref=e167] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e168]:
+              - link "Chemicals" [ref=e169] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e170]:
+              - link "Electronics" [ref=e171] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e172]:
+              - link "Pharmaceutical" [ref=e173] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e174]:
+              - link "Packaging" [ref=e175] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e176]:
+              - link "Electricals" [ref=e177] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e178]:
+              - link "Casting & Foundry" [ref=e179] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e180]:
+              - link "Cement" [ref=e181] [cursor=pointer]:
+                - /url: javascript:void(0)
+        - generic [ref=e182]:
+          - heading "Jobs by Locations" [level=3] [ref=e183]
+          - list [ref=e185]:
+            - listitem [ref=e186]:
+              - link "Jobs in Ahmedabad" [ref=e187] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e188]:
+              - link "Jobs in Dahod" [ref=e189] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e190]:
+              - link "Jobs in Gandhinagar" [ref=e191] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e192]:
+              - link "Jobs in Mumbai City" [ref=e193] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e194]:
+              - link "Jobs in New Delhi" [ref=e195] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e196]:
+              - link "Jobs in Raipur" [ref=e197] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e198]:
+              - link "Jobs in Rajkot" [ref=e199] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e200]:
+              - link "Jobs in Surat" [ref=e201] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e202]:
+              - link "Jobs in Thane" [ref=e203] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e204]:
+              - link "Jobs in Udaipur" [ref=e205] [cursor=pointer]:
+                - /url: javascript:void(0)
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - link "footer-logo" [ref=e208] [cursor=pointer]:
+            - /url: /
+            - img "footer-logo" [ref=e209]
+          - paragraph [ref=e210]: Welcome to India’s first artificial intelligence-powered job platform designed exclusively for the manufacturing and industrial sectors.
+          - list [ref=e211]:
+            - listitem [ref=e212]:
+              - link [ref=e213] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/talentwale/
+            - listitem [ref=e214]:
+              - link [ref=e215] [cursor=pointer]:
+                - /url: https://www.instagram.com/talentwale.official/
+            - listitem [ref=e216]:
+              - link [ref=e217] [cursor=pointer]:
+                - /url: https://www.facebook.com/talentwale.official
+            - listitem [ref=e218]:
+              - link [ref=e219] [cursor=pointer]:
+                - /url: https://www.youtube.com/@TalentwaleOfficial
+        - generic [ref=e220]:
+          - heading "Useful Links" [level=3] [ref=e221]
+          - list [ref=e222]:
+            - listitem [ref=e223]:
+              - link "About us" [ref=e224] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e225]:
+              - link "Terms & Conditions" [ref=e226] [cursor=pointer]:
+                - /url: /terms-and-conditions
+            - listitem [ref=e227]:
+              - link "Privacy Policy" [ref=e228] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e229]:
+              - link "Contact us" [ref=e230] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=e231]:
+              - link "For Agencies " [ref=e232] [cursor=pointer]:
+                - /url: /agency-login
+                - text: For Agencies
+                - generic [ref=e233]: 
+        - generic [ref=e234]:
+          - generic [ref=e235]:
+            - 'heading "For Employers : Hire on the go" [level=4] [ref=e236]'
+            - paragraph [ref=e237]: Get real time updates on our App
+            - generic [ref=e238]:
+              - link "Get it on Google Play" [ref=e239] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.employer.employer
+                - img "Get it on Google Play" [ref=e240]
+              - link "Download on the App Store" [ref=e241] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/talentwale-employer/id6757378998
+                - img "Download on the App Store" [ref=e242]
+          - generic [ref=e244]:
+            - 'heading "For Candidates : Apply on the go" [level=4] [ref=e245]'
+            - paragraph [ref=e246]: Get real time updates on our App
+            - generic [ref=e247]:
+              - link "Get it on Google Play" [ref=e248] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.jobseeker
+                - img "Get it on Google Play" [ref=e249]
+              - link "Download on the App Store" [ref=e250] [cursor=pointer]:
+                - /url: https://apps.apple.com/in/app/talentwale-jobseeker/id6752120066
+                - img "Download on the App Store" [ref=e251]
+      - paragraph [ref=e253]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - link "Open helpline" [ref=e254] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e256]: Helpline

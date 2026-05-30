@@ -1,0 +1,1320 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "For Employers" [ref=e12] [cursor=pointer]
+          - button "For Candidates" [ref=e14] [cursor=pointer]
+        - generic [ref=e15]:
+          - button "Post a Job" [ref=e16] [cursor=pointer]
+          - button "Login" [ref=e17] [cursor=pointer]
+  - main [ref=e18]:
+    - generic [ref=e21]:
+      - 'heading "India’s #1 AI-Powered Job Platform for Manufacturing Sector." [level=1] [ref=e24]'
+      - generic [ref=e26]:
+        - img "banner-image" [ref=e27]
+        - img [ref=e30]
+        - generic [ref=e32]: 3-5 Years Experience
+        - generic [ref=e34]: Ahmedabad
+        - generic [ref=e36]: Production
+    - generic [ref=e39]:
+      - heading "Your dream job in Manufacturing Industry is just a step away." [level=2] [ref=e40]
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e44]: 
+          - generic [ref=e46]:
+            - log [ref=e48]
+            - generic [ref=e50]:
+              - generic [ref=e51]: Select companies / skills / designations
+              - combobox [ref=e53]
+        - generic [ref=e56]:
+          - log [ref=e58]
+          - generic [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e61]: Select industries
+              - combobox [ref=e63]
+            - img [ref=e66]
+        - generic [ref=e70]:
+          - log [ref=e72]
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - generic [ref=e75]: Select locations
+              - combobox [ref=e77]
+            - img [ref=e80]
+        - button "Search" [disabled]
+    - generic [ref=e85]:
+      - button " Leadership Directors, Heads, VP and other leadership positions" [ref=e86] [cursor=pointer]:
+        - generic [ref=e88]: 
+        - generic [ref=e89]:
+          - heading "Leadership" [level=3] [ref=e90]
+          - paragraph [ref=e91]: Directors, Heads, VP and other leadership positions
+        - generic [ref=e93]: 
+      - button " Management Managers, Team Leads & Department management roles" [ref=e94] [cursor=pointer]:
+        - generic [ref=e96]: 
+        - generic [ref=e97]:
+          - heading "Management" [level=3] [ref=e98]
+          - paragraph [ref=e99]: Managers, Team Leads & Department management roles
+        - generic [ref=e101]: 
+      - button " Executive/Engineer Technical experts, engineers & professional contributors" [ref=e102] [cursor=pointer]:
+        - generic [ref=e104]: 
+        - generic [ref=e105]:
+          - heading "Executive/Engineer" [level=3] [ref=e106]
+          - paragraph [ref=e107]: Technical experts, engineers & professional contributors
+        - generic [ref=e109]: 
+      - button " Operator/Technician Skilled operators handling technical & field operations" [ref=e110] [cursor=pointer]:
+        - generic [ref=e112]: 
+        - generic [ref=e113]:
+          - heading "Operator/Technician" [level=3] [ref=e114]
+          - paragraph [ref=e115]: Skilled operators handling technical & field operations
+        - generic [ref=e117]: 
+    - generic [ref=e119]:
+      - heading "Industries work for you" [level=2] [ref=e120]
+      - generic [ref=e121]: No Industries Found
+    - generic [ref=e123]:
+      - heading "Latest Jobs" [level=2] [ref=e124]
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - heading "Popular Departments" [level=6] [ref=e127]:
+            - text: Popular
+            - text: Departments
+          - generic [ref=e128] [cursor=pointer]: All
+        - generic [ref=e129]:
+          - button " Previous" [ref=e130] [cursor=pointer]
+          - generic [ref=e132]:
+            - generic [ref=e135] [cursor=pointer]: Production
+            - generic [ref=e138] [cursor=pointer]: Design
+            - generic [ref=e141] [cursor=pointer]: Maintenance
+            - generic [ref=e144] [cursor=pointer]: Store / Inventory
+            - generic [ref=e147] [cursor=pointer]: Research & Development
+            - generic [ref=e150] [cursor=pointer]: Sales
+            - generic [ref=e153] [cursor=pointer]: Executive Management
+            - generic [ref=e156] [cursor=pointer]: Warehouse
+            - generic [ref=e159] [cursor=pointer]: Finance & Accounts
+            - generic [ref=e162] [cursor=pointer]: Marketing
+            - generic [ref=e165] [cursor=pointer]: Purchase
+            - generic [ref=e168] [cursor=pointer]: Engineering
+            - generic [ref=e171] [cursor=pointer]: Quality
+            - generic [ref=e174] [cursor=pointer]: Automation
+            - generic [ref=e177] [cursor=pointer]: Logistics & Fleet
+            - generic [ref=e180] [cursor=pointer]: Supply Chain
+            - generic [ref=e183] [cursor=pointer]: Human Resources
+            - generic [ref=e186] [cursor=pointer]: EHS
+            - generic [ref=e189] [cursor=pointer]: Tool Room
+            - generic [ref=e192] [cursor=pointer]: Calibration
+            - generic [ref=e195] [cursor=pointer]: EDP / IT
+            - generic [ref=e198] [cursor=pointer]: Admin
+            - generic [ref=e201] [cursor=pointer]: Production
+            - generic [ref=e204] [cursor=pointer]: Design
+            - generic [ref=e207] [cursor=pointer]: Maintenance
+            - generic [ref=e210] [cursor=pointer]: Store / Inventory
+            - generic [ref=e213] [cursor=pointer]: Research & Development
+            - generic [ref=e216] [cursor=pointer]: Sales
+            - generic [ref=e219] [cursor=pointer]: Executive Management
+            - generic [ref=e222] [cursor=pointer]: Warehouse
+            - generic [ref=e225] [cursor=pointer]: Finance & Accounts
+            - generic [ref=e228] [cursor=pointer]: Marketing
+            - generic [ref=e231] [cursor=pointer]: Purchase
+            - generic [ref=e234] [cursor=pointer]: Engineering
+            - generic [ref=e237] [cursor=pointer]: Quality
+            - generic [ref=e240] [cursor=pointer]: Automation
+            - generic [ref=e243] [cursor=pointer]: Logistics & Fleet
+            - generic [ref=e246] [cursor=pointer]: Supply Chain
+            - generic [ref=e249] [cursor=pointer]: Human Resources
+            - generic [ref=e252] [cursor=pointer]: EHS
+            - generic [ref=e255] [cursor=pointer]: Tool Room
+            - generic [ref=e258] [cursor=pointer]: Calibration
+            - generic [ref=e261] [cursor=pointer]: EDP / IT
+            - generic [ref=e264] [cursor=pointer]: Admin
+            - generic [ref=e267] [cursor=pointer]: Production
+            - generic [ref=e270] [cursor=pointer]: Design
+            - generic [ref=e273] [cursor=pointer]: Maintenance
+            - generic [ref=e276] [cursor=pointer]: Store / Inventory
+            - generic [ref=e279] [cursor=pointer]: Research & Development
+            - generic [ref=e282] [cursor=pointer]: Sales
+            - generic [ref=e285] [cursor=pointer]: Executive Management
+            - generic [ref=e288] [cursor=pointer]: Warehouse
+            - generic [ref=e291] [cursor=pointer]: Finance & Accounts
+            - generic [ref=e294] [cursor=pointer]: Marketing
+            - generic [ref=e297] [cursor=pointer]: Purchase
+            - generic [ref=e300] [cursor=pointer]: Engineering
+            - generic [ref=e303] [cursor=pointer]: Quality
+            - generic [ref=e306] [cursor=pointer]: Automation
+            - generic [ref=e309] [cursor=pointer]: Logistics & Fleet
+            - generic [ref=e312] [cursor=pointer]: Supply Chain
+            - generic [ref=e315] [cursor=pointer]: Human Resources
+            - generic [ref=e318] [cursor=pointer]: EHS
+            - generic [ref=e321] [cursor=pointer]: Tool Room
+            - generic [ref=e324] [cursor=pointer]: Calibration
+            - generic [ref=e327] [cursor=pointer]: EDP / IT
+            - generic [ref=e330] [cursor=pointer]: Admin
+          - button " Next" [ref=e331] [cursor=pointer]
+      - generic [ref=e332]:
+        - generic [ref=e334]:
+          - button [ref=e338] [cursor=pointer]:
+            - generic [ref=e339]:
+              - generic [ref=e340]:
+                - generic [ref=e341]:
+                  - button [ref=e342]:
+                    - generic [ref=e343]: 
+                  - paragraph [ref=e344]: Posted 6 Days Ago
+                - generic [ref=e345]:
+                  - generic [ref=e346]: Full-time
+                  - generic [ref=e347]: Onsite
+              - img [ref=e349]
+              - img [ref=e351]
+            - generic [ref=e365]:
+              - link [ref=e366]:
+                - /url: /job-details?jid=JMAI261WB3E
+                - text: Engineer - Electrical Maintenance
+              - paragraph [ref=e367]: Agile Machineries Pvt Ltd
+              - generic [ref=e368]:
+                - generic [ref=e369]:
+                  - generic [ref=e370]: 
+                  - generic [ref=e371]: 0-2 Years
+                - generic [ref=e372]:
+                  - generic [ref=e373]: 
+                  - generic [ref=e374]: 16,000 – 20,000 Per Month
+                - generic [ref=e375]:
+                  - generic [ref=e376]: 
+                  - generic [ref=e377]: Ahmedabad, Gujarat, India
+              - button [ref=e378]:
+                - generic [ref=e379]: 
+                - text: Quick Apply
+          - button [ref=e383] [cursor=pointer]:
+            - generic [ref=e384]:
+              - generic [ref=e385]:
+                - generic [ref=e386]:
+                  - button [ref=e387]:
+                    - generic [ref=e388]: 
+                  - paragraph [ref=e389]: Posted 6 Days Ago
+                - generic [ref=e390]:
+                  - generic [ref=e391]: Full-time
+                  - generic [ref=e392]: Onsite
+              - img [ref=e394]
+              - img [ref=e396]
+            - generic [ref=e410]:
+              - link [ref=e411]:
+                - /url: /job-details?jid=JMAI262V8FK
+                - text: Senior Technician – Maintenance
+              - paragraph [ref=e412]: Clean Combustion Pvt Ltd.
+              - generic [ref=e413]:
+                - generic [ref=e414]:
+                  - generic [ref=e415]: 
+                  - generic [ref=e416]: 4-7 Years
+                - generic [ref=e417]:
+                  - generic [ref=e418]: 
+                  - generic [ref=e419]: Best in industry
+                - generic [ref=e420]:
+                  - generic [ref=e421]: 
+                  - generic [ref=e422]: Vatva GIDC, Ahmedabad, Gujarat
+              - button [ref=e423]:
+                - generic [ref=e424]: 
+                - text: Quick Apply
+          - button [ref=e428] [cursor=pointer]:
+            - generic [ref=e429]:
+              - generic [ref=e430]:
+                - generic [ref=e431]:
+                  - button [ref=e432]:
+                    - generic [ref=e433]: 
+                  - paragraph [ref=e434]: Posted 6 Days Ago
+                - generic [ref=e435]:
+                  - generic [ref=e436]: Full-time
+                  - generic [ref=e437]: Onsite
+              - img [ref=e439]
+              - img [ref=e441]
+            - generic [ref=e455]:
+              - link [ref=e456]:
+                - /url: /job-details?jid=JPRO2656G39
+                - text: Machine Operator
+              - paragraph [ref=e457]: Metal Products
+              - generic [ref=e458]:
+                - generic [ref=e459]:
+                  - generic [ref=e460]: 
+                  - generic [ref=e461]: 0-1 Years
+                - generic [ref=e462]:
+                  - generic [ref=e463]: 
+                  - generic [ref=e464]: 10,000 – 15,000 Per Month
+                - generic [ref=e465]:
+                  - generic [ref=e466]: 
+                  - generic [ref=e467]: Ahmedabad, Gujarat, India
+              - button [ref=e468]:
+                - generic [ref=e469]: 
+                - text: Quick Apply
+          - button [ref=e473] [cursor=pointer]:
+            - generic [ref=e474]:
+              - generic [ref=e475]:
+                - generic [ref=e476]:
+                  - button [ref=e477]:
+                    - generic [ref=e478]: 
+                  - paragraph [ref=e479]: Posted 6 Days Ago
+                - generic [ref=e480]:
+                  - generic [ref=e481]: Full-time
+                  - generic [ref=e482]: Onsite
+              - img [ref=e484]
+              - img [ref=e486]
+            - generic [ref=e500]:
+              - link [ref=e501]:
+                - /url: /job-details?jid=JPRO263W4CS
+                - text: Engineer / Executive - Production
+              - paragraph [ref=e502]: Parth Equipment Ltd.
+              - generic [ref=e503]:
+                - generic [ref=e504]:
+                  - generic [ref=e505]: 
+                  - generic [ref=e506]: 0-3 Years
+                - generic [ref=e507]:
+                  - generic [ref=e508]: 
+                  - generic [ref=e509]: 14,000 – 22,000 Per Month
+                - generic [ref=e510]:
+                  - generic [ref=e511]: 
+                  - generic [ref=e512]: Vatva GIDC, Ahmedabad, Gujarat
+              - button [ref=e513]:
+                - generic [ref=e514]: 
+                - text: Quick Apply
+          - button "Trending  Full-time Onsite Globe Star Engineers India Pvt Ltd Vice President – Sales Globe Star Engineers India Pvt Ltd  10-12 Years  12 L – 15 L Per Year  Odhav, Ahmedabad, Gujarat  Quick Apply" [ref=e518] [cursor=pointer]:
+            - paragraph [ref=e519]: Trending
+            - generic [ref=e520]:
+              - generic [ref=e521]:
+                - generic [ref=e522]:
+                  - button "" [ref=e523]:
+                    - generic [ref=e524]: 
+                  - paragraph
+                - generic [ref=e525]:
+                  - generic [ref=e526]: Full-time
+                  - generic [ref=e527]: Onsite
+              - img "Globe Star Engineers India Pvt Ltd" [ref=e529]
+              - img [ref=e531]
+            - generic [ref=e545]:
+              - link "Vice President – Sales" [ref=e546]:
+                - /url: /job-details?jid=JSAL25135N4
+              - paragraph [ref=e547]: Globe Star Engineers India Pvt Ltd
+              - generic [ref=e548]:
+                - generic [ref=e549]:
+                  - generic [ref=e550]: 
+                  - generic [ref=e551]: 10-12 Years
+                - generic [ref=e552]:
+                  - generic [ref=e553]: 
+                  - generic [ref=e554]: 12 L – 15 L Per Year
+                - generic [ref=e555]:
+                  - generic [ref=e556]: 
+                  - generic [ref=e557]: Odhav, Ahmedabad, Gujarat
+              - button " Quick Apply" [ref=e558]:
+                - generic [ref=e559]: 
+                - text: Quick Apply
+          - button " Posted 5 Days Ago Full-time Onsite NuGen Machineries Ltd Accounts Executive NuGen Machineries Ltd  3-5 Years  25,000 – 30,000 Per Month  Changodar, Gujarat, India  Quick Apply" [ref=e563] [cursor=pointer]:
+            - generic [ref=e564]:
+              - generic [ref=e565]:
+                - generic [ref=e566]:
+                  - button "" [ref=e567]:
+                    - generic [ref=e568]: 
+                  - paragraph [ref=e569]: Posted 5 Days Ago
+                - generic [ref=e570]:
+                  - generic [ref=e571]: Full-time
+                  - generic [ref=e572]: Onsite
+              - img "NuGen Machineries Ltd" [ref=e574]
+              - img [ref=e576]
+            - generic [ref=e590]:
+              - link "Accounts Executive" [ref=e591]:
+                - /url: /job-details?jid=JFIN267QDRR
+              - paragraph [ref=e592]: NuGen Machineries Ltd
+              - generic [ref=e593]:
+                - generic [ref=e594]:
+                  - generic [ref=e595]: 
+                  - generic [ref=e596]: 3-5 Years
+                - generic [ref=e597]:
+                  - generic [ref=e598]: 
+                  - generic [ref=e599]: 25,000 – 30,000 Per Month
+                - generic [ref=e600]:
+                  - generic [ref=e601]: 
+                  - generic [ref=e602]: Changodar, Gujarat, India
+              - button " Quick Apply" [ref=e603]:
+                - generic [ref=e604]: 
+                - text: Quick Apply
+          - button " Posted 6 Days Ago Full-time Onsite Acro Tech Centre Pvt Ltd HR Manager Acro Tech Centre Pvt Ltd  3-7 Years  20,000 – 30,000 Per Month  Odhav, Ahmedabad, Gujarat  Quick Apply" [ref=e608] [cursor=pointer]:
+            - generic [ref=e609]:
+              - generic [ref=e610]:
+                - generic [ref=e611]:
+                  - button "" [ref=e612]:
+                    - generic [ref=e613]: 
+                  - paragraph [ref=e614]: Posted 6 Days Ago
+                - generic [ref=e615]:
+                  - generic [ref=e616]: Full-time
+                  - generic [ref=e617]: Onsite
+              - img "Acro Tech Centre Pvt Ltd" [ref=e619]
+              - img [ref=e621]
+            - generic [ref=e635]:
+              - link "HR Manager" [ref=e636]:
+                - /url: /job-details?jid=JHUM266EN2Q
+              - paragraph [ref=e637]: Acro Tech Centre Pvt Ltd
+              - generic [ref=e638]:
+                - generic [ref=e639]:
+                  - generic [ref=e640]: 
+                  - generic [ref=e641]: 3-7 Years
+                - generic [ref=e642]:
+                  - generic [ref=e643]: 
+                  - generic [ref=e644]: 20,000 – 30,000 Per Month
+                - generic [ref=e645]:
+                  - generic [ref=e646]: 
+                  - generic [ref=e647]: Odhav, Ahmedabad, Gujarat
+              - button " Quick Apply" [ref=e648]:
+                - generic [ref=e649]: 
+                - text: Quick Apply
+          - button " Posted 6 Days Ago Full-time Onsite CTM Technical Textiles Limited Machine Operator CTM Technical Textiles Limited  2-5 Years  30,000 – 40,000 Per Month  Kadi, Gujarat, India  Quick Apply" [ref=e653] [cursor=pointer]:
+            - generic [ref=e654]:
+              - generic [ref=e655]:
+                - generic [ref=e656]:
+                  - button "" [ref=e657]:
+                    - generic [ref=e658]: 
+                  - paragraph [ref=e659]: Posted 6 Days Ago
+                - generic [ref=e660]:
+                  - generic [ref=e661]: Full-time
+                  - generic [ref=e662]: Onsite
+              - img "CTM Technical Textiles Limited" [ref=e664]
+              - img [ref=e666]
+            - generic [ref=e680]:
+              - link "Machine Operator" [ref=e681]:
+                - /url: /job-details?jid=JPRO262VAJR
+              - paragraph [ref=e682]: CTM Technical Textiles Limited
+              - generic [ref=e683]:
+                - generic [ref=e684]:
+                  - generic [ref=e685]: 
+                  - generic [ref=e686]: 2-5 Years
+                - generic [ref=e687]:
+                  - generic [ref=e688]: 
+                  - generic [ref=e689]: 30,000 – 40,000 Per Month
+                - generic [ref=e690]:
+                  - generic [ref=e691]: 
+                  - generic [ref=e692]: Kadi, Gujarat, India
+              - button " Quick Apply" [ref=e693]:
+                - generic [ref=e694]: 
+                - text: Quick Apply
+          - button [ref=e698] [cursor=pointer]:
+            - generic [ref=e699]:
+              - generic [ref=e700]:
+                - generic [ref=e701]:
+                  - button [ref=e702]:
+                    - generic [ref=e703]: 
+                  - paragraph [ref=e704]: Posted 6 Days Ago
+                - generic [ref=e705]:
+                  - generic [ref=e706]: Full-time
+                  - generic [ref=e707]: Onsite
+              - img [ref=e709]
+              - img [ref=e711]
+            - generic [ref=e725]:
+              - link [ref=e726]:
+                - /url: /job-details?jid=JPRO266BZYG
+                - text: Senior Engineer / Executive - Production
+              - paragraph [ref=e727]: Parasmani Engineering
+              - generic [ref=e728]:
+                - generic [ref=e729]:
+                  - generic [ref=e730]: 
+                  - generic [ref=e731]: 3-10 Years
+                - generic [ref=e732]:
+                  - generic [ref=e733]: 
+                  - generic [ref=e734]: 35,000 – 45,000 Per Month
+                - generic [ref=e735]:
+                  - generic [ref=e736]: 
+                  - generic [ref=e737]: Viramgam, Gujarat, India
+              - button [ref=e738]:
+                - generic [ref=e739]: 
+                - text: Quick Apply
+          - button [ref=e743] [cursor=pointer]:
+            - generic [ref=e744]:
+              - generic [ref=e745]:
+                - generic [ref=e746]:
+                  - button [ref=e747]:
+                    - generic [ref=e748]: 
+                  - paragraph [ref=e749]: Posted 6 Days Ago
+                - generic [ref=e750]:
+                  - generic [ref=e751]: Full-time
+                  - generic [ref=e752]: Onsite
+              - img [ref=e754]
+              - img [ref=e756]
+            - generic [ref=e770]:
+              - link [ref=e771]:
+                - /url: /job-details?jid=JQUA261K517
+                - text: Senior Quality Engineer
+              - paragraph [ref=e772]: Parasmani Engineering
+              - generic [ref=e773]:
+                - generic [ref=e774]:
+                  - generic [ref=e775]: 
+                  - generic [ref=e776]: 3-10 Years
+                - generic [ref=e777]:
+                  - generic [ref=e778]: 
+                  - generic [ref=e779]: 40,000 – 50,000 Per Month
+                - generic [ref=e780]:
+                  - generic [ref=e781]: 
+                  - generic [ref=e782]: Viramgam, Gujarat, India
+              - button [ref=e783]:
+                - generic [ref=e784]: 
+                - text: Quick Apply
+          - button [ref=e788] [cursor=pointer]:
+            - generic [ref=e789]:
+              - generic [ref=e790]:
+                - generic [ref=e791]:
+                  - button [ref=e792]:
+                    - generic [ref=e793]: 
+                  - paragraph [ref=e794]: Posted 6 Days Ago
+                - generic [ref=e795]:
+                  - generic [ref=e796]: Full-time
+                  - generic [ref=e797]: Onsite
+              - img [ref=e799]
+              - img [ref=e801]
+            - generic [ref=e815]:
+              - link [ref=e816]:
+                - /url: /job-details?jid=JPUR2635SJ1
+                - text: Senior Executive - Purchase
+              - paragraph [ref=e817]: Parasmani Engineering
+              - generic [ref=e818]:
+                - generic [ref=e819]:
+                  - generic [ref=e820]: 
+                  - generic [ref=e821]: 2-5 Years
+                - generic [ref=e822]:
+                  - generic [ref=e823]: 
+                  - generic [ref=e824]: 35,000 – 45,000 Per Month
+                - generic [ref=e825]:
+                  - generic [ref=e826]: 
+                  - generic [ref=e827]: Ahmedabad, Gujarat, India
+              - button [ref=e828]:
+                - generic [ref=e829]: 
+                - text: Quick Apply
+          - button [ref=e833] [cursor=pointer]:
+            - generic [ref=e834]:
+              - generic [ref=e835]:
+                - generic [ref=e836]:
+                  - button [ref=e837]:
+                    - generic [ref=e838]: 
+                  - paragraph [ref=e839]: Posted 6 Days Ago
+                - generic [ref=e840]:
+                  - generic [ref=e841]: Full-time
+                  - generic [ref=e842]: Onsite
+              - img [ref=e844]
+              - img [ref=e846]
+            - generic [ref=e860]:
+              - link [ref=e861]:
+                - /url: /job-details?jid=JSAL263REEK
+                - text: Jr. Executive - Sales Coordinator
+              - paragraph [ref=e862]: Bronco Buildwell Pvt. Ltd.
+              - generic [ref=e863]:
+                - generic [ref=e864]:
+                  - generic [ref=e865]: 
+                  - generic [ref=e866]: 1-3 Years
+                - generic [ref=e867]:
+                  - generic [ref=e868]: 
+                  - generic [ref=e869]: 20,000 – 30,000 Per Month
+                - generic [ref=e870]:
+                  - generic [ref=e871]: 
+                  - generic [ref=e872]: Ahmedabad, Gujarat, India
+              - button [ref=e873]:
+                - generic [ref=e874]: 
+                - text: Quick Apply
+          - button [ref=e878] [cursor=pointer]:
+            - generic [ref=e879]:
+              - generic [ref=e880]:
+                - generic [ref=e881]:
+                  - button [ref=e882]:
+                    - generic [ref=e883]: 
+                  - paragraph [ref=e884]: Posted 6 Days Ago
+                - generic [ref=e885]:
+                  - generic [ref=e886]: Full-time
+                  - generic [ref=e887]: Onsite
+              - img [ref=e889]
+              - img [ref=e891]
+            - generic [ref=e905]:
+              - link [ref=e906]:
+                - /url: /job-details?jid=JMAI261WB3E
+                - text: Engineer - Electrical Maintenance
+              - paragraph [ref=e907]: Agile Machineries Pvt Ltd
+              - generic [ref=e908]:
+                - generic [ref=e909]:
+                  - generic [ref=e910]: 
+                  - generic [ref=e911]: 0-2 Years
+                - generic [ref=e912]:
+                  - generic [ref=e913]: 
+                  - generic [ref=e914]: 16,000 – 20,000 Per Month
+                - generic [ref=e915]:
+                  - generic [ref=e916]: 
+                  - generic [ref=e917]: Ahmedabad, Gujarat, India
+              - button [ref=e918]:
+                - generic [ref=e919]: 
+                - text: Quick Apply
+          - button [ref=e923] [cursor=pointer]:
+            - generic [ref=e924]:
+              - generic [ref=e925]:
+                - generic [ref=e926]:
+                  - button [ref=e927]:
+                    - generic [ref=e928]: 
+                  - paragraph [ref=e929]: Posted 6 Days Ago
+                - generic [ref=e930]:
+                  - generic [ref=e931]: Full-time
+                  - generic [ref=e932]: Onsite
+              - img [ref=e934]
+              - img [ref=e936]
+            - generic [ref=e950]:
+              - link [ref=e951]:
+                - /url: /job-details?jid=JMAI262V8FK
+                - text: Senior Technician – Maintenance
+              - paragraph [ref=e952]: Clean Combustion Pvt Ltd.
+              - generic [ref=e953]:
+                - generic [ref=e954]:
+                  - generic [ref=e955]: 
+                  - generic [ref=e956]: 4-7 Years
+                - generic [ref=e957]:
+                  - generic [ref=e958]: 
+                  - generic [ref=e959]: Best in industry
+                - generic [ref=e960]:
+                  - generic [ref=e961]: 
+                  - generic [ref=e962]: Vatva GIDC, Ahmedabad, Gujarat
+              - button [ref=e963]:
+                - generic [ref=e964]: 
+                - text: Quick Apply
+          - button [ref=e968] [cursor=pointer]:
+            - generic [ref=e969]:
+              - generic [ref=e970]:
+                - generic [ref=e971]:
+                  - button [ref=e972]:
+                    - generic [ref=e973]: 
+                  - paragraph [ref=e974]: Posted 6 Days Ago
+                - generic [ref=e975]:
+                  - generic [ref=e976]: Full-time
+                  - generic [ref=e977]: Onsite
+              - img [ref=e979]
+              - img [ref=e981]
+            - generic [ref=e995]:
+              - link [ref=e996]:
+                - /url: /job-details?jid=JPRO2656G39
+                - text: Machine Operator
+              - paragraph [ref=e997]: Metal Products
+              - generic [ref=e998]:
+                - generic [ref=e999]:
+                  - generic [ref=e1000]: 
+                  - generic [ref=e1001]: 0-1 Years
+                - generic [ref=e1002]:
+                  - generic [ref=e1003]: 
+                  - generic [ref=e1004]: 10,000 – 15,000 Per Month
+                - generic [ref=e1005]:
+                  - generic [ref=e1006]: 
+                  - generic [ref=e1007]: Ahmedabad, Gujarat, India
+              - button [ref=e1008]:
+                - generic [ref=e1009]: 
+                - text: Quick Apply
+          - button [ref=e1013] [cursor=pointer]:
+            - generic [ref=e1014]:
+              - generic [ref=e1015]:
+                - generic [ref=e1016]:
+                  - button [ref=e1017]:
+                    - generic [ref=e1018]: 
+                  - paragraph [ref=e1019]: Posted 6 Days Ago
+                - generic [ref=e1020]:
+                  - generic [ref=e1021]: Full-time
+                  - generic [ref=e1022]: Onsite
+              - img [ref=e1024]
+              - img [ref=e1026]
+            - generic [ref=e1040]:
+              - link [ref=e1041]:
+                - /url: /job-details?jid=JPRO263W4CS
+                - text: Engineer / Executive - Production
+              - paragraph [ref=e1042]: Parth Equipment Ltd.
+              - generic [ref=e1043]:
+                - generic [ref=e1044]:
+                  - generic [ref=e1045]: 
+                  - generic [ref=e1046]: 0-3 Years
+                - generic [ref=e1047]:
+                  - generic [ref=e1048]: 
+                  - generic [ref=e1049]: 14,000 – 22,000 Per Month
+                - generic [ref=e1050]:
+                  - generic [ref=e1051]: 
+                  - generic [ref=e1052]: Vatva GIDC, Ahmedabad, Gujarat
+              - button [ref=e1053]:
+                - generic [ref=e1054]: 
+                - text: Quick Apply
+          - button [ref=e1058] [cursor=pointer]:
+            - paragraph [ref=e1059]: Trending
+            - generic [ref=e1060]:
+              - generic [ref=e1061]:
+                - button [ref=e1063]:
+                  - generic [ref=e1064]: 
+                - generic [ref=e1065]:
+                  - generic [ref=e1066]: Full-time
+                  - generic [ref=e1067]: Onsite
+              - img [ref=e1069]
+              - img [ref=e1071]
+            - generic [ref=e1085]:
+              - link [ref=e1086]:
+                - /url: /job-details?jid=JSAL25135N4
+                - text: Vice President – Sales
+              - paragraph [ref=e1087]: Globe Star Engineers India Pvt Ltd
+              - generic [ref=e1088]:
+                - generic [ref=e1089]:
+                  - generic [ref=e1090]: 
+                  - generic [ref=e1091]: 10-12 Years
+                - generic [ref=e1092]:
+                  - generic [ref=e1093]: 
+                  - generic [ref=e1094]: 12 L – 15 L Per Year
+                - generic [ref=e1095]:
+                  - generic [ref=e1096]: 
+                  - generic [ref=e1097]: Odhav, Ahmedabad, Gujarat
+              - button [ref=e1098]:
+                - generic [ref=e1099]: 
+                - text: Quick Apply
+          - button [ref=e1103] [cursor=pointer]:
+            - generic [ref=e1104]:
+              - generic [ref=e1105]:
+                - generic [ref=e1106]:
+                  - button [ref=e1107]:
+                    - generic [ref=e1108]: 
+                  - paragraph [ref=e1109]: Posted 5 Days Ago
+                - generic [ref=e1110]:
+                  - generic [ref=e1111]: Full-time
+                  - generic [ref=e1112]: Onsite
+              - img [ref=e1114]
+              - img [ref=e1116]
+            - generic [ref=e1130]:
+              - link [ref=e1131]:
+                - /url: /job-details?jid=JFIN267QDRR
+                - text: Accounts Executive
+              - paragraph [ref=e1132]: NuGen Machineries Ltd
+              - generic [ref=e1133]:
+                - generic [ref=e1134]:
+                  - generic [ref=e1135]: 
+                  - generic [ref=e1136]: 3-5 Years
+                - generic [ref=e1137]:
+                  - generic [ref=e1138]: 
+                  - generic [ref=e1139]: 25,000 – 30,000 Per Month
+                - generic [ref=e1140]:
+                  - generic [ref=e1141]: 
+                  - generic [ref=e1142]: Changodar, Gujarat, India
+              - button [ref=e1143]:
+                - generic [ref=e1144]: 
+                - text: Quick Apply
+          - button [ref=e1148] [cursor=pointer]:
+            - generic [ref=e1149]:
+              - generic [ref=e1150]:
+                - generic [ref=e1151]:
+                  - button [ref=e1152]:
+                    - generic [ref=e1153]: 
+                  - paragraph [ref=e1154]: Posted 6 Days Ago
+                - generic [ref=e1155]:
+                  - generic [ref=e1156]: Full-time
+                  - generic [ref=e1157]: Onsite
+              - img [ref=e1159]
+              - img [ref=e1161]
+            - generic [ref=e1175]:
+              - link [ref=e1176]:
+                - /url: /job-details?jid=JHUM266EN2Q
+                - text: HR Manager
+              - paragraph [ref=e1177]: Acro Tech Centre Pvt Ltd
+              - generic [ref=e1178]:
+                - generic [ref=e1179]:
+                  - generic [ref=e1180]: 
+                  - generic [ref=e1181]: 3-7 Years
+                - generic [ref=e1182]:
+                  - generic [ref=e1183]: 
+                  - generic [ref=e1184]: 20,000 – 30,000 Per Month
+                - generic [ref=e1185]:
+                  - generic [ref=e1186]: 
+                  - generic [ref=e1187]: Odhav, Ahmedabad, Gujarat
+              - button [ref=e1188]:
+                - generic [ref=e1189]: 
+                - text: Quick Apply
+          - button [ref=e1193] [cursor=pointer]:
+            - generic [ref=e1194]:
+              - generic [ref=e1195]:
+                - generic [ref=e1196]:
+                  - button [ref=e1197]:
+                    - generic [ref=e1198]: 
+                  - paragraph [ref=e1199]: Posted 6 Days Ago
+                - generic [ref=e1200]:
+                  - generic [ref=e1201]: Full-time
+                  - generic [ref=e1202]: Onsite
+              - img [ref=e1204]
+              - img [ref=e1206]
+            - generic [ref=e1220]:
+              - link [ref=e1221]:
+                - /url: /job-details?jid=JPRO262VAJR
+                - text: Machine Operator
+              - paragraph [ref=e1222]: CTM Technical Textiles Limited
+              - generic [ref=e1223]:
+                - generic [ref=e1224]:
+                  - generic [ref=e1225]: 
+                  - generic [ref=e1226]: 2-5 Years
+                - generic [ref=e1227]:
+                  - generic [ref=e1228]: 
+                  - generic [ref=e1229]: 30,000 – 40,000 Per Month
+                - generic [ref=e1230]:
+                  - generic [ref=e1231]: 
+                  - generic [ref=e1232]: Kadi, Gujarat, India
+              - button [ref=e1233]:
+                - generic [ref=e1234]: 
+                - text: Quick Apply
+          - button [ref=e1238] [cursor=pointer]:
+            - generic [ref=e1239]:
+              - generic [ref=e1240]:
+                - generic [ref=e1241]:
+                  - button [ref=e1242]:
+                    - generic [ref=e1243]: 
+                  - paragraph [ref=e1244]: Posted 6 Days Ago
+                - generic [ref=e1245]:
+                  - generic [ref=e1246]: Full-time
+                  - generic [ref=e1247]: Onsite
+              - img [ref=e1249]
+              - img [ref=e1251]
+            - generic [ref=e1265]:
+              - link [ref=e1266]:
+                - /url: /job-details?jid=JPRO266BZYG
+                - text: Senior Engineer / Executive - Production
+              - paragraph [ref=e1267]: Parasmani Engineering
+              - generic [ref=e1268]:
+                - generic [ref=e1269]:
+                  - generic [ref=e1270]: 
+                  - generic [ref=e1271]: 3-10 Years
+                - generic [ref=e1272]:
+                  - generic [ref=e1273]: 
+                  - generic [ref=e1274]: 35,000 – 45,000 Per Month
+                - generic [ref=e1275]:
+                  - generic [ref=e1276]: 
+                  - generic [ref=e1277]: Viramgam, Gujarat, India
+              - button [ref=e1278]:
+                - generic [ref=e1279]: 
+                - text: Quick Apply
+          - button [ref=e1283] [cursor=pointer]:
+            - generic [ref=e1284]:
+              - generic [ref=e1285]:
+                - generic [ref=e1286]:
+                  - button [ref=e1287]:
+                    - generic [ref=e1288]: 
+                  - paragraph [ref=e1289]: Posted 6 Days Ago
+                - generic [ref=e1290]:
+                  - generic [ref=e1291]: Full-time
+                  - generic [ref=e1292]: Onsite
+              - img [ref=e1294]
+              - img [ref=e1296]
+            - generic [ref=e1310]:
+              - link [ref=e1311]:
+                - /url: /job-details?jid=JQUA261K517
+                - text: Senior Quality Engineer
+              - paragraph [ref=e1312]: Parasmani Engineering
+              - generic [ref=e1313]:
+                - generic [ref=e1314]:
+                  - generic [ref=e1315]: 
+                  - generic [ref=e1316]: 3-10 Years
+                - generic [ref=e1317]:
+                  - generic [ref=e1318]: 
+                  - generic [ref=e1319]: 40,000 – 50,000 Per Month
+                - generic [ref=e1320]:
+                  - generic [ref=e1321]: 
+                  - generic [ref=e1322]: Viramgam, Gujarat, India
+              - button [ref=e1323]:
+                - generic [ref=e1324]: 
+                - text: Quick Apply
+          - button [ref=e1328] [cursor=pointer]:
+            - generic [ref=e1329]:
+              - generic [ref=e1330]:
+                - generic [ref=e1331]:
+                  - button [ref=e1332]:
+                    - generic [ref=e1333]: 
+                  - paragraph [ref=e1334]: Posted 6 Days Ago
+                - generic [ref=e1335]:
+                  - generic [ref=e1336]: Full-time
+                  - generic [ref=e1337]: Onsite
+              - img [ref=e1339]
+              - img [ref=e1341]
+            - generic [ref=e1355]:
+              - link [ref=e1356]:
+                - /url: /job-details?jid=JPUR2635SJ1
+                - text: Senior Executive - Purchase
+              - paragraph [ref=e1357]: Parasmani Engineering
+              - generic [ref=e1358]:
+                - generic [ref=e1359]:
+                  - generic [ref=e1360]: 
+                  - generic [ref=e1361]: 2-5 Years
+                - generic [ref=e1362]:
+                  - generic [ref=e1363]: 
+                  - generic [ref=e1364]: 35,000 – 45,000 Per Month
+                - generic [ref=e1365]:
+                  - generic [ref=e1366]: 
+                  - generic [ref=e1367]: Ahmedabad, Gujarat, India
+              - button [ref=e1368]:
+                - generic [ref=e1369]: 
+                - text: Quick Apply
+          - button [ref=e1373] [cursor=pointer]:
+            - generic [ref=e1374]:
+              - generic [ref=e1375]:
+                - generic [ref=e1376]:
+                  - button [ref=e1377]:
+                    - generic [ref=e1378]: 
+                  - paragraph [ref=e1379]: Posted 6 Days Ago
+                - generic [ref=e1380]:
+                  - generic [ref=e1381]: Full-time
+                  - generic [ref=e1382]: Onsite
+              - img [ref=e1384]
+              - img [ref=e1386]
+            - generic [ref=e1400]:
+              - link [ref=e1401]:
+                - /url: /job-details?jid=JSAL263REEK
+                - text: Jr. Executive - Sales Coordinator
+              - paragraph [ref=e1402]: Bronco Buildwell Pvt. Ltd.
+              - generic [ref=e1403]:
+                - generic [ref=e1404]:
+                  - generic [ref=e1405]: 
+                  - generic [ref=e1406]: 1-3 Years
+                - generic [ref=e1407]:
+                  - generic [ref=e1408]: 
+                  - generic [ref=e1409]: 20,000 – 30,000 Per Month
+                - generic [ref=e1410]:
+                  - generic [ref=e1411]: 
+                  - generic [ref=e1412]: Ahmedabad, Gujarat, India
+              - button [ref=e1413]:
+                - generic [ref=e1414]: 
+                - text: Quick Apply
+          - button [ref=e1418] [cursor=pointer]:
+            - generic [ref=e1419]:
+              - generic [ref=e1420]:
+                - generic [ref=e1421]:
+                  - button [ref=e1422]:
+                    - generic [ref=e1423]: 
+                  - paragraph [ref=e1424]: Posted 6 Days Ago
+                - generic [ref=e1425]:
+                  - generic [ref=e1426]: Full-time
+                  - generic [ref=e1427]: Onsite
+              - img [ref=e1429]
+              - img [ref=e1431]
+            - generic [ref=e1445]:
+              - link [ref=e1446]:
+                - /url: /job-details?jid=JMAI261WB3E
+                - text: Engineer - Electrical Maintenance
+              - paragraph [ref=e1447]: Agile Machineries Pvt Ltd
+              - generic [ref=e1448]:
+                - generic [ref=e1449]:
+                  - generic [ref=e1450]: 
+                  - generic [ref=e1451]: 0-2 Years
+                - generic [ref=e1452]:
+                  - generic [ref=e1453]: 
+                  - generic [ref=e1454]: 16,000 – 20,000 Per Month
+                - generic [ref=e1455]:
+                  - generic [ref=e1456]: 
+                  - generic [ref=e1457]: Ahmedabad, Gujarat, India
+              - button [ref=e1458]:
+                - generic [ref=e1459]: 
+                - text: Quick Apply
+          - button [ref=e1463] [cursor=pointer]:
+            - generic [ref=e1464]:
+              - generic [ref=e1465]:
+                - generic [ref=e1466]:
+                  - button [ref=e1467]:
+                    - generic [ref=e1468]: 
+                  - paragraph [ref=e1469]: Posted 6 Days Ago
+                - generic [ref=e1470]:
+                  - generic [ref=e1471]: Full-time
+                  - generic [ref=e1472]: Onsite
+              - img [ref=e1474]
+              - img [ref=e1476]
+            - generic [ref=e1490]:
+              - link [ref=e1491]:
+                - /url: /job-details?jid=JMAI262V8FK
+                - text: Senior Technician – Maintenance
+              - paragraph [ref=e1492]: Clean Combustion Pvt Ltd.
+              - generic [ref=e1493]:
+                - generic [ref=e1494]:
+                  - generic [ref=e1495]: 
+                  - generic [ref=e1496]: 4-7 Years
+                - generic [ref=e1497]:
+                  - generic [ref=e1498]: 
+                  - generic [ref=e1499]: Best in industry
+                - generic [ref=e1500]:
+                  - generic [ref=e1501]: 
+                  - generic [ref=e1502]: Vatva GIDC, Ahmedabad, Gujarat
+              - button [ref=e1503]:
+                - generic [ref=e1504]: 
+                - text: Quick Apply
+          - button [ref=e1508] [cursor=pointer]:
+            - generic [ref=e1509]:
+              - generic [ref=e1510]:
+                - generic [ref=e1511]:
+                  - button [ref=e1512]:
+                    - generic [ref=e1513]: 
+                  - paragraph [ref=e1514]: Posted 6 Days Ago
+                - generic [ref=e1515]:
+                  - generic [ref=e1516]: Full-time
+                  - generic [ref=e1517]: Onsite
+              - img [ref=e1519]
+              - img [ref=e1521]
+            - generic [ref=e1535]:
+              - link [ref=e1536]:
+                - /url: /job-details?jid=JPRO2656G39
+                - text: Machine Operator
+              - paragraph [ref=e1537]: Metal Products
+              - generic [ref=e1538]:
+                - generic [ref=e1539]:
+                  - generic [ref=e1540]: 
+                  - generic [ref=e1541]: 0-1 Years
+                - generic [ref=e1542]:
+                  - generic [ref=e1543]: 
+                  - generic [ref=e1544]: 10,000 – 15,000 Per Month
+                - generic [ref=e1545]:
+                  - generic [ref=e1546]: 
+                  - generic [ref=e1547]: Ahmedabad, Gujarat, India
+              - button [ref=e1548]:
+                - generic [ref=e1549]: 
+                - text: Quick Apply
+          - button [ref=e1553] [cursor=pointer]:
+            - generic [ref=e1554]:
+              - generic [ref=e1555]:
+                - generic [ref=e1556]:
+                  - button [ref=e1557]:
+                    - generic [ref=e1558]: 
+                  - paragraph [ref=e1559]: Posted 6 Days Ago
+                - generic [ref=e1560]:
+                  - generic [ref=e1561]: Full-time
+                  - generic [ref=e1562]: Onsite
+              - img [ref=e1564]
+              - img [ref=e1566]
+            - generic [ref=e1580]:
+              - link [ref=e1581]:
+                - /url: /job-details?jid=JPRO263W4CS
+                - text: Engineer / Executive - Production
+              - paragraph [ref=e1582]: Parth Equipment Ltd.
+              - generic [ref=e1583]:
+                - generic [ref=e1584]:
+                  - generic [ref=e1585]: 
+                  - generic [ref=e1586]: 0-3 Years
+                - generic [ref=e1587]:
+                  - generic [ref=e1588]: 
+                  - generic [ref=e1589]: 14,000 – 22,000 Per Month
+                - generic [ref=e1590]:
+                  - generic [ref=e1591]: 
+                  - generic [ref=e1592]: Vatva GIDC, Ahmedabad, Gujarat
+              - button [ref=e1593]:
+                - generic [ref=e1594]: 
+                - text: Quick Apply
+        - list [ref=e1595]:
+          - listitem [ref=e1596] [cursor=pointer]:
+            - button "1" [ref=e1597]
+          - listitem [ref=e1598] [cursor=pointer]:
+            - button "2" [ref=e1599]
+          - listitem [ref=e1600] [cursor=pointer]:
+            - button "3" [ref=e1601]
+          - listitem [ref=e1602] [cursor=pointer]:
+            - button "4" [ref=e1603]
+          - listitem [ref=e1604] [cursor=pointer]:
+            - button "5" [ref=e1605]
+          - listitem [ref=e1606] [cursor=pointer]:
+            - button "6" [ref=e1607]
+          - listitem [ref=e1608] [cursor=pointer]:
+            - button "7" [ref=e1609]
+          - listitem [ref=e1610] [cursor=pointer]:
+            - button "8" [ref=e1611]
+          - listitem [ref=e1612] [cursor=pointer]:
+            - button "9" [ref=e1613]
+          - listitem [ref=e1614] [cursor=pointer]:
+            - button "10" [ref=e1615]
+          - listitem [ref=e1616] [cursor=pointer]:
+            - button "11" [ref=e1617]
+          - listitem [ref=e1618] [cursor=pointer]:
+            - button "12" [ref=e1619]
+    - generic [ref=e1623]:
+      - generic [ref=e1624]:
+        - heading "Turn Your Skills Into Opportunities" [level=2] [ref=e1625]
+        - paragraph [ref=e1626]: Discover a platform built to connect you with the right employers, faster and smarter.
+      - generic [ref=e1627]:
+        - heading "Why Join Us?" [level=3] [ref=e1628]
+        - list [ref=e1629]:
+          - listitem [ref=e1630]: Access Diverse Opportunities across leading industries that match your skills and aspirations.
+          - listitem [ref=e1631]: Apply with Ease using our intuitive, mobile-friendly interface.
+          - listitem [ref=e1632]: Showcase Your Profile with a professional, standout resume.
+          - listitem [ref=e1633]: Get Tailored Job Matches designed to fit your career goals.
+          - listitem [ref=e1634]: Connect Directly With Employers for a faster, smoother hiring journey.
+      - button "Know More " [ref=e1635] [cursor=pointer]:
+        - text: Know More
+        - generic [ref=e1636]: 
+    - generic [ref=e1640]:
+      - generic [ref=e1641]:
+        - heading "Hire the Right Talent, Faster and Smarter" [level=2] [ref=e1642]
+        - paragraph [ref=e1643]: Empower your hiring with intelligent tools, targeted filters, and a pool of pre-qualified candidates ready to contribute.
+      - generic [ref=e1644]:
+        - heading "Why Choose Us?" [level=3] [ref=e1645]
+        - list [ref=e1646]:
+          - listitem [ref=e1647]: Access Qualified Talent Instantly from diverse industries and skill levels.
+          - listitem [ref=e1648]: Streamline Your Hiring with an efficient, end-to-end recruitment process.
+          - listitem [ref=e1649]: Boost Your Employer Brand with customizable, standout company profiles.
+          - listitem [ref=e1650]: Recruit Cost-Effectively with solutions tailored to your hiring needs.
+          - listitem [ref=e1651]: Simplify Communication & Scheduling for a smoother candidate experience.
+      - button "Know More " [ref=e1652] [cursor=pointer]:
+        - text: Know More
+        - generic [ref=e1653]: 
+    - heading "Top companies trust us" [level=2] [ref=e1656]
+    - generic [ref=e1663]:
+      - heading "What our Customers say" [level=2] [ref=e1664]
+      - generic [ref=e1666]:
+        - generic [ref=e1668]:
+          - generic [ref=e1671]:
+            - generic [ref=e1672]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e1673]:
+              - img [ref=e1675]
+              - generic [ref=e1676]:
+                - heading [level=3] [ref=e1677]: Mr. Jagdish
+                - paragraph [ref=e1678]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e1681]:
+            - generic [ref=e1682]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e1683]:
+              - img [ref=e1685]
+              - generic [ref=e1686]:
+                - heading [level=3] [ref=e1687]: Mr. Satish Prajapati
+                - paragraph [ref=e1688]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e1691]:
+            - generic [ref=e1692]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e1693]:
+              - img [ref=e1695]
+              - generic [ref=e1696]:
+                - heading [level=3] [ref=e1697]: Mr. Manoj Gada
+                - paragraph [ref=e1698]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e1701]:
+            - generic [ref=e1702]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e1703]:
+              - img "Flavaroma Flavours & Fragrances" [ref=e1705]
+              - generic [ref=e1706]:
+                - heading "Mr. Gnayak Varia" [level=3] [ref=e1707]
+                - paragraph [ref=e1708]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - generic [ref=e1711]:
+            - generic [ref=e1712]: “In the steel tube and pipe manufacturing industry, finding people who understand production precision and metallurgical quality has always been challenging. Through TalentWale, we discovered professionals who had prior exposure to the steel sector and could handle our specialized machinery and QA requirements. Their platform has made our recruitment structured, faster, and industry-relevant.”
+            - generic [ref=e1713]:
+              - img "Heavy Metal & Tubes" [ref=e1715]
+              - generic [ref=e1716]:
+                - heading "Mr. Nikhil Jain" [level=3] [ref=e1717]
+                - paragraph [ref=e1718]: HoD, Heavy Metal & Tubes Pvt. Ltd.
+          - generic [ref=e1721]:
+            - generic [ref=e1722]: “Being in the field of hydraulics and mechanical systems, our operations demand technically sound engineers and production staff with strong problem-solving skills. TalentWale helped us connect with candidates who already had domain experience in hydraulic assembly and maintenance. It’s refreshing to finally have a portal built exclusively for manufacturing companies like ours.”
+            - generic [ref=e1723]:
+              - img "Siskon Ventures" [ref=e1725]
+              - generic [ref=e1726]:
+                - heading "Mr. Sanjay Jain" [level=3] [ref=e1727]
+                - paragraph [ref=e1728]: Director, Siskon Ventures Pvt. Ltd.
+          - generic [ref=e1731]:
+            - generic [ref=e1732]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e1733]:
+              - img [ref=e1735]
+              - generic [ref=e1736]:
+                - heading [level=3] [ref=e1737]: Mr. Jagdish
+                - paragraph [ref=e1738]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e1741]:
+            - generic [ref=e1742]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e1743]:
+              - img [ref=e1745]
+              - generic [ref=e1746]:
+                - heading [level=3] [ref=e1747]: Mr. Satish Prajapati
+                - paragraph [ref=e1748]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e1751]:
+            - generic [ref=e1752]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e1753]:
+              - img [ref=e1755]
+              - generic [ref=e1756]:
+                - heading [level=3] [ref=e1757]: Mr. Manoj Gada
+                - paragraph [ref=e1758]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e1761]:
+            - generic [ref=e1762]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e1763]:
+              - img [ref=e1765]
+              - generic [ref=e1766]:
+                - heading [level=3] [ref=e1767]: Mr. Gnayak Varia
+                - paragraph [ref=e1768]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+          - generic [ref=e1771]:
+            - generic [ref=e1772]: “In the steel tube and pipe manufacturing industry, finding people who understand production precision and metallurgical quality has always been challenging. Through TalentWale, we discovered professionals who had prior exposure to the steel sector and could handle our specialized machinery and QA requirements. Their platform has made our recruitment structured, faster, and industry-relevant.”
+            - generic [ref=e1773]:
+              - img [ref=e1775]
+              - generic [ref=e1776]:
+                - heading [level=3] [ref=e1777]: Mr. Nikhil Jain
+                - paragraph [ref=e1778]: HoD, Heavy Metal & Tubes Pvt. Ltd.
+          - generic [ref=e1781]:
+            - generic [ref=e1782]: “Being in the field of hydraulics and mechanical systems, our operations demand technically sound engineers and production staff with strong problem-solving skills. TalentWale helped us connect with candidates who already had domain experience in hydraulic assembly and maintenance. It’s refreshing to finally have a portal built exclusively for manufacturing companies like ours.”
+            - generic [ref=e1783]:
+              - img [ref=e1785]
+              - generic [ref=e1786]:
+                - heading [level=3] [ref=e1787]: Mr. Sanjay Jain
+                - paragraph [ref=e1788]: Director, Siskon Ventures Pvt. Ltd.
+          - generic [ref=e1791]:
+            - generic [ref=e1792]: “As a large-scale bakery and food manufacturing company, we needed people with a blend of production discipline and food safety awareness. TalentWale helped us identify candidates who had hands-on experience in bakery product manufacturing, packaging, and quality assurance. The portal made hiring much smoother and truly understands the food industry’s unique workforce needs.”
+            - generic [ref=e1793]:
+              - img [ref=e1795]
+              - generic [ref=e1796]:
+                - heading [level=3] [ref=e1797]: Mr. Jagdish
+                - paragraph [ref=e1798]: General Manager, Kanhai Foods Ltd.
+          - generic [ref=e1801]:
+            - generic [ref=e1802]: “Our company is involved in precision engineering and fabrication work, where accuracy and on-site experience matter the most. TalentWale made it easy to find candidates who were skilled in machine assembly, welding, and toolroom operations. It’s a powerful platform that aligns engineering manpower with the exact technical requirements of our industry.”
+            - generic [ref=e1803]:
+              - img [ref=e1805]
+              - generic [ref=e1806]:
+                - heading [level=3] [ref=e1807]: Mr. Satish Prajapati
+                - paragraph [ref=e1808]: Director, Conquest Engineering Pvt. Ltd.
+          - generic [ref=e1811]:
+            - generic [ref=e1812]: “In the injection moulding and plastic component industry, we constantly face manpower challenges — from mould designers to quality supervisors. TalentWale connected us with candidates who had direct experience in polymer processing, mould setup, and production optimization. The platform’s understanding of our domain saved us significant time and hiring cost.”
+            - generic [ref=e1813]:
+              - img [ref=e1815]
+              - generic [ref=e1816]:
+                - heading [level=3] [ref=e1817]: Mr. Manoj Gada
+                - paragraph [ref=e1818]: Managing Director, Multiplast Polymers Pvt. Ltd.
+          - generic [ref=e1821]:
+            - generic [ref=e1822]: “Our flavour and fragrance production requires skilled professionals who understand chemistry, formulation, and production hygiene. Through TalentWale, we found candidates who had direct experience in the flavour blending and food additive industry. It’s impressive to see a recruitment platform so focused on matching technical talent with specialized manufacturing segments.”
+            - generic [ref=e1823]:
+              - img [ref=e1825]
+              - generic [ref=e1826]:
+                - heading [level=3] [ref=e1827]: Mr. Gnayak Varia
+                - paragraph [ref=e1828]: Director, Flavaroma Flavours & Fragrances Pvt. Ltd.
+        - list [ref=e1829]:
+          - listitem [ref=e1830] [cursor=pointer]:
+            - button "1" [ref=e1831]
+          - listitem [ref=e1832] [cursor=pointer]:
+            - button "2" [ref=e1833]
+          - listitem [ref=e1834] [cursor=pointer]:
+            - button "3" [ref=e1835]
+          - listitem [ref=e1836] [cursor=pointer]:
+            - button "4" [ref=e1837]
+          - listitem [ref=e1838] [cursor=pointer]:
+            - button "5" [ref=e1839]
+          - listitem [ref=e1840] [cursor=pointer]:
+            - button "6" [ref=e1841]
+    - generic [ref=e1845]:
+      - heading "Create your free job profile on talentwale.com today and unlock exclusive career opportunities pursued by industry peers" [level=2] [ref=e1846]
+      - button "Register Now " [ref=e1848] [cursor=pointer]:
+        - text: Register Now
+        - generic [ref=e1849]: 
+  - contentinfo [ref=e1850]:
+    - generic [ref=e1851]:
+      - generic [ref=e1852]:
+        - generic [ref=e1853]:
+          - heading "Jobs by Industries" [level=3] [ref=e1854]
+          - list [ref=e1856]:
+            - listitem [ref=e1857]:
+              - link "Engineering" [ref=e1858] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1859]:
+              - link "Metal" [ref=e1860] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1861]:
+              - link "Textile" [ref=e1862] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1863]:
+              - link "Plastic" [ref=e1864] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1865]:
+              - link "Food Processing" [ref=e1866] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1867]:
+              - link "Chemicals" [ref=e1868] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1869]:
+              - link "Electronics" [ref=e1870] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1871]:
+              - link "Pharmaceutical" [ref=e1872] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1873]:
+              - link "Packaging" [ref=e1874] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1875]:
+              - link "Electricals" [ref=e1876] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1877]:
+              - link "Casting & Foundry" [ref=e1878] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1879]:
+              - link "Cement" [ref=e1880] [cursor=pointer]:
+                - /url: javascript:void(0)
+        - generic [ref=e1881]:
+          - heading "Jobs by Locations" [level=3] [ref=e1882]
+          - list [ref=e1884]:
+            - listitem [ref=e1885]:
+              - link "Jobs in Ahmedabad" [ref=e1886] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1887]:
+              - link "Jobs in Dahod" [ref=e1888] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1889]:
+              - link "Jobs in Gandhinagar" [ref=e1890] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1891]:
+              - link "Jobs in Mumbai City" [ref=e1892] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1893]:
+              - link "Jobs in New Delhi" [ref=e1894] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1895]:
+              - link "Jobs in Raipur" [ref=e1896] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1897]:
+              - link "Jobs in Rajkot" [ref=e1898] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1899]:
+              - link "Jobs in Surat" [ref=e1900] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1901]:
+              - link "Jobs in Thane" [ref=e1902] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - listitem [ref=e1903]:
+              - link "Jobs in Udaipur" [ref=e1904] [cursor=pointer]:
+                - /url: javascript:void(0)
+      - generic [ref=e1905]:
+        - generic [ref=e1906]:
+          - link "footer-logo" [ref=e1907] [cursor=pointer]:
+            - /url: /
+            - img "footer-logo" [ref=e1908]
+          - paragraph [ref=e1909]: Welcome to India’s first artificial intelligence-powered job platform designed exclusively for the manufacturing and industrial sectors.
+          - list [ref=e1910]:
+            - listitem [ref=e1911]:
+              - link [ref=e1912] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/talentwale/
+            - listitem [ref=e1913]:
+              - link [ref=e1914] [cursor=pointer]:
+                - /url: https://www.instagram.com/talentwale.official/
+            - listitem [ref=e1915]:
+              - link [ref=e1916] [cursor=pointer]:
+                - /url: https://www.facebook.com/talentwale.official
+            - listitem [ref=e1917]:
+              - link [ref=e1918] [cursor=pointer]:
+                - /url: https://www.youtube.com/@TalentwaleOfficial
+        - generic [ref=e1919]:
+          - heading "Useful Links" [level=3] [ref=e1920]
+          - list [ref=e1921]:
+            - listitem [ref=e1922]:
+              - link "About us" [ref=e1923] [cursor=pointer]:
+                - /url: /about-us
+            - listitem [ref=e1924]:
+              - link "Terms & Conditions" [ref=e1925] [cursor=pointer]:
+                - /url: /terms-and-conditions
+            - listitem [ref=e1926]:
+              - link "Privacy Policy" [ref=e1927] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e1928]:
+              - link "Contact us" [ref=e1929] [cursor=pointer]:
+                - /url: /contact-us
+            - listitem [ref=e1930]:
+              - link "For Agencies " [ref=e1931] [cursor=pointer]:
+                - /url: /agency-login
+                - text: For Agencies
+                - generic [ref=e1932]: 
+        - generic [ref=e1933]:
+          - generic [ref=e1934]:
+            - 'heading "For Employers : Hire on the go" [level=4] [ref=e1935]'
+            - paragraph [ref=e1936]: Get real time updates on our App
+            - generic [ref=e1937]:
+              - link "Get it on Google Play" [ref=e1938] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.employer.employer
+                - img "Get it on Google Play" [ref=e1939]
+              - link "Download on the App Store" [ref=e1940] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/talentwale-employer/id6757378998
+                - img "Download on the App Store" [ref=e1941]
+          - generic [ref=e1943]:
+            - 'heading "For Candidates : Apply on the go" [level=4] [ref=e1944]'
+            - paragraph [ref=e1945]: Get real time updates on our App
+            - generic [ref=e1946]:
+              - link "Get it on Google Play" [ref=e1947] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.talentwale.jobseeker
+                - img "Get it on Google Play" [ref=e1948]
+              - link "Download on the App Store" [ref=e1949] [cursor=pointer]:
+                - /url: https://apps.apple.com/in/app/talentwale-jobseeker/id6752120066
+                - img "Download on the App Store" [ref=e1950]
+      - paragraph [ref=e1952]: © 2026 talentwale.com. All rights reserved by BIZBNI Ventures Pvt. Ltd.
+  - link "Open helpline" [ref=e1953] [cursor=pointer]:
+    - /url: tel:+918989896688
+    - generic [ref=e1955]: Helpline

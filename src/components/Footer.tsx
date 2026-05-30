@@ -75,10 +75,11 @@ const locations = [
 ];
 
 const usefulLinks = [
-  { label: "About us", href: "#" },
+  { label: "About us", href: "/about-us" },
   { label: "Terms & Conditions", href: "#" },
   { label: "Privacy Policy", href: "#" },
-  { label: "Contact us", href: "#" },
+  { label: "Contact us", href: "/contact-us" },
+  { label: "Pricing", href: "/pricing" },
   { label: "For Agencies", href: "#", external: true },
 ];
 
